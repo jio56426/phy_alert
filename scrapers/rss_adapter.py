@@ -184,7 +184,7 @@ def fetch_rss_source(source: dict[str, Any]) -> tuple[list[dict[str, Any]], dict
 
     events: list[dict[str, Any]] = []
     try:
-        if not is_allowed_by_robots(url):
+        if source.get("source_tier") != 4 and not is_allowed_by_robots(url):
             health["status"] = "skipped"
             health["error"] = "Disallowed by robots.txt"
             return [], health

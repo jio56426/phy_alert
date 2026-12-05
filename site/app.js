@@ -68,10 +68,16 @@
 
   function escapeIcsText(str) {
     return String(str || "")
+      .replace(/\r/g, "")
       .replace(/\\/g, "\\\\")
       .replace(/\n/g, "\\n")
       .replace(/,/g, "\\,")
       .replace(/;/g, "\\;");
+  }
+
+  function safeHref(url) {
+    const raw = String(url || "").trim();
+    return /^https?:\/\//i.test(raw) ? escapeHtml(raw) : "#";
   }
 
   function nextIsoDate(isoDate) {
@@ -100,7 +106,7 @@
       `SUMMARY:${escapeIcsText(ev.title)}`,
       `LOCATION:${escapeIcsText(ev.location_text || ev.source_name || "")}`,
       `DESCRIPTION:${escapeIcsText(`Source: ${ev.source_name || ""}\\nURL: ${ev.url || ""}`)}`,
-      `URL:${ev.url || ""}`,
+      `URL:${/^https?:\/\//i.test(String(ev.url || "").trim()) ? String(ev.url).trim() : ""}`,
       "END:VEVENT",
       "END:VCALENDAR",
     ];
@@ -354,7 +360,7 @@
             </div>
             <span class="card-date ${ev.start_date ? "" : "tba"}">${escapeHtml(formatDates(ev))}</span>
             <h3 class="card-title">
-              <a href="${escapeHtml(ev.url)}" target="_blank" rel="noopener noreferrer">
+              <a href="${safeHref(ev.url)}" target="_blank" rel="noopener noreferrer">
                 ${escapeHtml(ev.title)}
               </a>
             </h3>

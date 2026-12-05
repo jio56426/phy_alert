@@ -23,6 +23,9 @@ def test_url_canonicalization():
     raw_slash = "https://www.bose.res.in/InfoAnnouncements/"
     assert canonicalize_url(raw_slash) == "https://www.bose.res.in/InfoAnnouncements"
 
+    assert canonicalize_url("javascript:alert(1)") == ""
+    assert canonicalize_url("data:text/html,<script>alert(1)</script>") == ""
+
 
 def test_date_parsing_ist():
     assert parse_date_ist("2026-02-15") == "2026-02-15"

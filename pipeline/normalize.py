@@ -41,6 +41,8 @@ def canonicalize_url(url: str | None) -> str:
 
     parts = urlsplit(raw)
     scheme = (parts.scheme or "https").lower()
+    if scheme not in {"http", "https"} or not parts.netloc:
+        return ""
     netloc = parts.netloc.lower()
     path = parts.path or ""
     if path != "/":

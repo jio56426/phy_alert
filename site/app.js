@@ -13,6 +13,7 @@
   const state = {
     workshops: [],
     health: {},
+    loadError: false,
     tab: "all",
     topic: "all",
     cost: "all",
@@ -35,13 +36,18 @@
     hidePast: document.getElementById("hide-past"),
     datedOnly: document.getElementById("dated-only"),
     workshopsOnly: document.getElementById("workshops-only"),
+    resetBtn: document.getElementById("reset-filters"),
     loadMoreWrap: document.getElementById("load-more-wrap"),
     loadMoreBtn: document.getElementById("load-more-btn"),
-    healthToggle: document.getElementById("health-toggle"),
-    healthDrawer: document.getElementById("health-drawer"),
+    healthJump: document.getElementById("health-jump"),
+    sourcesPanel: document.getElementById("sources-panel"),
+    ledgerRows: document.getElementById("ledger-rows"),
     healthSummary: document.getElementById("health-summary"),
     healthGrid: document.getElementById("health-grid"),
   };
+
+  const CALENDAR_SVG =
+    '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>';
 
   function getTodayIST() {
     const now = new Date();
@@ -115,12 +121,12 @@
     URL.revokeObjectURL(url);
   }
 
-  function matchesTab(ev) {
-    if (state.tab === "all") return true;
-    if (state.tab === "online_global") {
+  function matchesTab(ev, tabName) {
+    if (tabName === "all") return true;
+    if (tabName === "online_global") {
       return (ev.mode === "online" || ev.mode === "hybrid") && ev.region_bucket === "global";
     }
-    if (state.tab === "online_india") {
+    if (tabName === "online_india") {
       return (
         (ev.mode === "online" || ev.mode === "hybrid") &&
         (ev.region_bucket === "india_other" ||
@@ -128,62 +134,131 @@
           ev.region_bucket === "west_bengal")
       );
     }
-    if (state.tab === "kolkata_howrah") {
+    if (tabName === "kolkata_howrah") {
       return ev.region_bucket === "kolkata_howrah";
     }
-    if (state.tab === "west_bengal") {
+    if (tabName === "west_bengal") {
       return ev.region_bucket === "west_bengal";
     }
     return true;
   }
 
+  function matchesNonTabFilters(ev, todayIST, query) {
+    if (state.topic !== "all") {
+      const topics = Array.isArray(ev.topics) ? ev.topics : [];
+      if (!topics.includes(state.topic)) return false;
+    }
+
+    if (state.cost !== "all") {
+      if ((ev.cost_hint || "unknown") !== state.cost) return false;
+    }
+
+    if (state.datedOnly && !ev.start_date) {
+      return false;
+    }
+
+    if (state.workshopsOnly) {
+      const src = (ev.source_name || "").toLowerCase();
+      const title = (ev.title || "").toLowerCase();
+      const isWorkshopLike =
+        /(workshop|school|conference|symposium|summit|congress|jwebbinar|forum|course)/.test(title);
+      const isSeminarLike = src.includes("seminar") || /(seminar|colloquium|^espos:)/.test(title);
+      if (isSeminarLike && !isWorkshopLike) return false;
+    }
+
+    if (state.hidePast) {
+      const refDate = ev.end_date || ev.start_date;
+      if (refDate && refDate < todayIST) return false;
+    }
+
+    if (query) {
+      const haystack = [
+        ev.title,
+        ev.source_name,
+        ev.location_text,
+        ...(ev.topics || []),
+      ]
+        .join(" ")
+        .toLowerCase();
+      if (!haystack.includes(query)) return false;
+    }
+
+    return true;
+  }
+
+  function updateTabCounts(todayIST, query) {
+    const counts = {
+      all: 0,
+      online_global: 0,
+      online_india: 0,
+      kolkata_howrah: 0,
+      west_bengal: 0,
+    };
+    for (const ev of state.workshops) {
+      if (!matchesNonTabFilters(ev, todayIST, query)) continue;
+      for (const tab of Object.keys(counts)) {
+        if (matchesTab(ev, tab)) counts[tab] += 1;
+      }
+    }
+    document.querySelectorAll("[data-count-for]").forEach((el) => {
+      const key = el.getAttribute("data-count-for");
+      el.textContent = key in counts ? String(counts[key]) : "";
+    });
+  }
+
+  function setTab(tabName) {
+    state.tab = tabName;
+    document.querySelectorAll("[data-tab]").forEach((btn) => {
+      const active = btn.dataset.tab === tabName;
+      btn.classList.toggle("active", active);
+      if (btn.hasAttribute("aria-selected")) {
+        btn.setAttribute("aria-selected", String(active));
+      }
+    });
+    renderWorkshops(true);
+  }
+
+  function hasActiveFilters() {
+    return (
+      state.tab !== "all" ||
+      state.topic !== "all" ||
+      state.cost !== "all" ||
+      state.search.trim() !== "" ||
+      !state.hidePast ||
+      state.datedOnly ||
+      state.workshopsOnly
+    );
+  }
+
+  function resetAllFilters() {
+    state.topic = "all";
+    state.cost = "all";
+    state.search = "";
+    state.hidePast = true;
+    state.datedOnly = false;
+    state.workshopsOnly = false;
+
+    els.search.value = "";
+    els.cost.value = "all";
+    els.hidePast.checked = true;
+    els.datedOnly.checked = false;
+    els.workshopsOnly.checked = false;
+
+    document.querySelectorAll(".pill").forEach((b) => {
+      b.classList.toggle("active", b.dataset.topic === "all");
+    });
+
+    setTab("all");
+  }
+
   function filterAndSort() {
     const todayIST = getTodayIST();
     const query = state.search.trim().toLowerCase();
+    updateTabCounts(todayIST, query);
 
-    const filtered = state.workshops.filter((ev) => {
-      if (!matchesTab(ev)) return false;
-
-      if (state.topic !== "all") {
-        const topics = Array.isArray(ev.topics) ? ev.topics : [];
-        if (!topics.includes(state.topic)) return false;
-      }
-
-      if (state.cost !== "all") {
-        if ((ev.cost_hint || "unknown") !== state.cost) return false;
-      }
-
-      if (state.datedOnly && !ev.start_date) {
-        return false;
-      }
-
-      if (state.workshopsOnly) {
-        const src = (ev.source_name || "").toLowerCase();
-        const title = (ev.title || "").toLowerCase();
-        const isWorkshopLike = /(workshop|school|conference|symposium|summit|congress|jwebbinar|forum|course)/.test(title);
-        const isSeminarLike = src.includes("seminar") || /(seminar|colloquium|^espos:)/.test(title);
-        if (isSeminarLike && !isWorkshopLike) return false;
-      }
-
-      if (state.hidePast) {
-        const refDate = ev.end_date || ev.start_date;
-        if (refDate && refDate < todayIST) return false;
-      }
-
-      if (query) {
-        const haystack = [
-          ev.title,
-          ev.source_name,
-          ev.location_text,
-          ...(ev.topics || []),
-        ]
-          .join(" ")
-          .toLowerCase();
-        if (!haystack.includes(query)) return false;
-      }
-
-      return true;
-    });
+    const filtered = state.workshops.filter(
+      (ev) => matchesTab(ev, state.tab) && matchesNonTabFilters(ev, todayIST, query)
+    );
 
     filtered.sort((a, b) => {
       if (state.sort === "newest") {
@@ -199,7 +274,7 @@
   }
 
   function formatDates(ev) {
-    if (!ev.start_date) return "Date TBA";
+    if (!ev.start_date) return "DATE TBA";
     if (ev.end_date && ev.end_date !== ev.start_date) {
       return `${ev.start_date} → ${ev.end_date}`;
     }
@@ -210,64 +285,81 @@
     if (resetPagination) {
       state.visibleCount = PAGE_SIZE;
     }
+
+    if (state.loadError) {
+      els.badge.textContent = "OFFLINE";
+      els.meta.textContent = "";
+      els.list.innerHTML =
+        '<div class="empty-state"><p>Could not load workshop data. Refresh the page or check the local server.</p></div>';
+      els.loadMoreWrap.classList.add("hidden");
+      return;
+    }
+
     const items = filterAndSort();
     state.currentItems = items;
     const shown = items.slice(0, state.visibleCount);
 
-    els.meta.textContent = `Showing ${shown.length} of ${items.length} matching (${state.workshops.length} total tracked)`;
-    els.badge.textContent = `${state.workshops.length} workshops`;
+    els.meta.textContent = `SHOWING ${shown.length} OF ${items.length} MATCHING (${state.workshops.length} TRACKED)`;
+    els.badge.textContent = `${state.workshops.length} TRACKED`;
+    els.resetBtn.classList.toggle("hidden", !hasActiveFilters());
 
     if (items.length === 0) {
-      els.list.innerHTML =
-        '<div class="empty-state">No workshops match your current filters.</div>';
+      els.list.innerHTML = `
+        <div class="empty-state">
+          <p>No workshops match the current filters.</p>
+          <button class="btn-secondary" type="button" id="empty-reset-btn">Reset filters</button>
+        </div>
+      `;
+      const emptyBtn = document.getElementById("empty-reset-btn");
+      if (emptyBtn) emptyBtn.addEventListener("click", resetAllFilters);
       els.loadMoreWrap.classList.add("hidden");
       return;
     }
 
     els.list.innerHTML = shown
       .map((ev, idx) => {
+        const num = String(idx + 1).padStart(2, "0");
         const modeClass =
           ev.mode === "online"
-            ? "mode-online"
+            ? "flag-online"
             : ev.mode === "hybrid"
-              ? "mode-hybrid"
-              : "";
+              ? "flag-hybrid"
+              : "flag-offline";
         const regionLabel = REGION_LABELS[ev.region_bucket] || ev.region_bucket;
-        const costTag =
+        const costFlag =
           ev.cost_hint === "free"
-            ? '<span class="tag cost-free">Free</span>'
+            ? '<span class="flag flag-free">Free</span>'
             : ev.cost_hint === "paid"
-              ? '<span class="tag cost-paid">Paid</span>'
+              ? '<span class="flag flag-paid">Paid</span>'
               : "";
         const topicsHtml = (ev.topics || [])
           .map((t) => `<span class="topic-chip">${escapeHtml(t)}</span>`)
           .join("");
         const deadlineHtml = ev.registration_deadline
-          ? `<div>Deadline: ${escapeHtml(ev.registration_deadline)}</div>`
+          ? `<div class="card-deadline">DEADLINE ${escapeHtml(ev.registration_deadline)}</div>`
           : "";
-        const locationHtml = ev.location_text
-          ? `<div>${escapeHtml(ev.location_text)}</div>`
-          : "";
+        const locPart = ev.location_text ? ` · ${escapeHtml(ev.location_text)}` : "";
         const icsBtn = ev.start_date
-          ? `<button class="btn-ics" type="button" data-ics-idx="${idx}">+ .ics</button>`
+          ? `<button class="btn-ics" type="button" data-ics-idx="${idx}" title="Add to calendar">${CALENDAR_SVG}<span>.ICS</span></button>`
           : "";
 
         return `
           <article class="card">
-            <div class="card-badges">
-              <span class="tag ${modeClass}">${escapeHtml(ev.mode || "offline")}</span>
-              <span class="tag region">${escapeHtml(regionLabel)}</span>
-              ${costTag}
-              <span class="tag">Tier ${escapeHtml(ev.source_tier)}</span>
+            <div class="card-index-row">
+              <span class="card-num">${num}</span>
+              <div class="card-flags">
+                <span class="flag ${modeClass}">${escapeHtml(ev.mode || "offline")}</span>
+                ${costFlag}
+              </div>
             </div>
+            <span class="card-date ${ev.start_date ? "" : "tba"}">${escapeHtml(formatDates(ev))}</span>
             <h3 class="card-title">
               <a href="${escapeHtml(ev.url)}" target="_blank" rel="noopener noreferrer">
                 ${escapeHtml(ev.title)}
               </a>
             </h3>
-            <div class="card-details">
-              <div><strong>${escapeHtml(formatDates(ev))}</strong> • ${escapeHtml(ev.source_name)}</div>
-              ${locationHtml}
+            <div class="card-meta">
+              <div>${escapeHtml(ev.source_name)}${locPart} · ${escapeHtml(regionLabel)}</div>
               ${deadlineHtml}
             </div>
             ${
@@ -289,7 +381,32 @@
     }
   }
 
-  function renderHealth() {
+  function renderCoverageAndHealth() {
+    const ws = state.workshops;
+    const dated = ws.filter((w) => w.start_date).length;
+    const kolkata = ws.filter((w) => w.region_bucket === "kolkata_howrah").length;
+    const wb = ws.filter((w) => w.region_bucket === "west_bengal").length;
+    const onlineGlobal = ws.filter((w) => matchesTab(w, "online_global")).length;
+    const onlineIndia = ws.filter((w) => matchesTab(w, "online_india")).length;
+    const freeCount = ws.filter((w) => w.cost_hint === "free").length;
+
+    const ledgerData = [
+      ["Total Tracked", ws.length],
+      ["With Confirmed Dates", dated],
+      ["Kolkata & Howrah", kolkata],
+      ["West Bengal (80km+)", wb],
+      ["Online (Global)", onlineGlobal],
+      ["Online (India)", onlineIndia],
+      ["Free / Open Access", freeCount],
+    ];
+
+    els.ledgerRows.innerHTML = ledgerData
+      .map(
+        ([label, val]) =>
+          `<div class="ledger-row"><span>${escapeHtml(label)}</span><span>${escapeHtml(val)}</span></div>`
+      )
+      .join("");
+
     const entries = Object.values(state.health || {});
     if (entries.length === 0) {
       els.healthSummary.textContent = "No health data yet.";
@@ -299,7 +416,8 @@
 
     const okCount = entries.filter((e) => e.status === "ok").length;
     const skippedCount = entries.filter((e) => e.status === "skipped").length;
-    els.healthSummary.textContent = `${okCount} ok • ${skippedCount} skipped • ${entries.length} total`;
+    const errorCount = entries.length - okCount - skippedCount;
+    els.healthSummary.textContent = `${okCount} OK · ${skippedCount} SKIPPED · ${errorCount} ERROR`;
 
     els.healthGrid.innerHTML = entries
       .sort((a, b) => (a.source_name || "").localeCompare(b.source_name || ""))
@@ -315,7 +433,7 @@
               <span>${escapeHtml(h.source_name)}</span>
             </div>
             <div class="health-meta">
-              Status: ${escapeHtml(h.status)} • Items: ${escapeHtml(h.count)} • Last OK: ${escapeHtml(lastOk)}
+              ${escapeHtml(h.status)} · ${escapeHtml(h.count)} items · ${escapeHtml(lastOk)}
             </div>
             ${errLine}
           </div>
@@ -325,16 +443,9 @@
   }
 
   function bindEvents() {
-    document.querySelectorAll(".tab").forEach((btn) => {
+    document.querySelectorAll("[data-tab]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll(".tab").forEach((b) => {
-          b.classList.remove("active");
-          b.setAttribute("aria-selected", "false");
-        });
-        btn.classList.add("active");
-        btn.setAttribute("aria-selected", "true");
-        state.tab = btn.dataset.tab;
-        renderWorkshops(true);
+        setTab(btn.dataset.tab);
       });
     });
 
@@ -377,6 +488,8 @@
       renderWorkshops(true);
     });
 
+    els.resetBtn.addEventListener("click", resetAllFilters);
+
     els.loadMoreBtn.addEventListener("click", () => {
       state.visibleCount += PAGE_SIZE;
       renderWorkshops(false);
@@ -390,9 +503,18 @@
       if (ev) downloadIcs(ev);
     });
 
-    els.healthToggle.addEventListener("click", () => {
-      const isHidden = els.healthDrawer.classList.toggle("hidden");
-      els.healthToggle.setAttribute("aria-expanded", String(!isHidden));
+    els.healthJump.addEventListener("click", () => {
+      els.sourcesPanel.scrollIntoView({ behavior: "smooth" });
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "/" && document.activeElement !== els.search) {
+        const tag = (document.activeElement && document.activeElement.tagName) || "";
+        if (tag !== "INPUT" && tag !== "TEXTAREA" && tag !== "SELECT") {
+          e.preventDefault();
+          els.search.focus();
+        }
+      }
     });
   }
 
@@ -403,7 +525,9 @@
         fetch("./data/workshops.json", { cache: "no-store" }),
         fetch("./data/health.json", { cache: "no-store" }),
       ]);
-      if (wsRes.ok) {
+      if (!wsRes.ok) {
+        state.loadError = true;
+      } else {
         state.workshops = await wsRes.json();
       }
       if (healthRes.ok) {
@@ -411,9 +535,10 @@
       }
     } catch (err) {
       console.error("Failed to load dashboard data:", err);
+      state.loadError = true;
     }
     renderWorkshops(true);
-    renderHealth();
+    renderCoverageAndHealth();
   }
 
   init();

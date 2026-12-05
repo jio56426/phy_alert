@@ -1,111 +1,175 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>phy_alert — Astrophysics &amp; Physics Workshop Tracker</title>
+  <title>PHY_ALERT — Astrophysics &amp; Physics Workshop Tracker</title>
   <link rel="alternate" type="application/rss+xml" title="phy_alert RSS Feed" href="./feed.xml" />
-  <link rel="stylesheet" href="style.css?v=4" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=6" />
 </head>
-
 <body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <div class="brand">
-        <span class="brand-mark" aria-hidden="true">✦</span>
-        <div>
-          <h1>phy_alert</h1>
-          <p class="subtitle">Astrophysics &amp; Physics Workshops</p>
+  <div class="page-frame">
+    <!-- Panel 1: Architectural Masthead -->
+    <header class="panel masthead">
+      <div class="masthead-bg" aria-hidden="true">
+        <svg class="observatory-reticle" viewBox="0 0 600 260" fill="none">
+          <circle cx="440" cy="145" r="170" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+          <circle cx="440" cy="145" r="115" stroke="rgba(216,155,82,0.14)" stroke-width="1" />
+          <circle cx="440" cy="145" r="52" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+          <line x1="230" y1="145" x2="600" y2="145" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+          <line x1="440" y1="0" x2="440" y2="260" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+        </svg>
+      </div>
+
+      <div class="masthead-top">
+        <div class="brand-id">
+          <svg class="brand-mark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <circle cx="12" cy="12" r="3" />
+            <ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-28 12 12)" />
+            <ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(28 12 12)" />
+          </svg>
+          <span class="mono" id="summary-badge">LOADING</span>
         </div>
-      </div>
-      <div class="topbar-actions">
-        <span id="summary-badge" class="badge">Loading…</span>
-        <button id="health-toggle" class="btn-secondary" type="button" aria-expanded="false"
-          aria-controls="health-drawer">
-          Source Health
-        </button>
-      </div>
-    </div>
-  </header>
 
-  <main class="container">
-    <section id="health-drawer" class="health-drawer hidden" aria-label="Source Health Status">
-      <div class="health-header">
-        <h2>Scraper Health</h2>
-        <span id="health-summary" class="muted"></span>
-      </div>
-      <div id="health-grid" class="health-grid"></div>
-    </section>
-
-    <section class="controls" aria-label="Filters and Sorting">
-      <div class="tabs" role="tablist" aria-label="Location and Mode">
-        <button class="tab active" data-tab="all" role="tab" aria-selected="true">All</button>
-        <button class="tab" data-tab="online_global" role="tab" aria-selected="false">Online (Global)</button>
-        <button class="tab" data-tab="online_india" role="tab" aria-selected="false">Online (India)</button>
-        <button class="tab" data-tab="kolkata_howrah" role="tab" aria-selected="false">Kolkata &amp; Howrah</button>
-        <button class="tab" data-tab="west_bengal" role="tab" aria-selected="false">West Bengal</button>
+        <nav class="top-nav" aria-label="Primary">
+          <button class="nav-link active" data-tab="all" type="button">ALL</button>
+          <button class="nav-link" data-tab="online_global" type="button">ONLINE GLOBAL</button>
+          <button class="nav-link" data-tab="online_india" type="button">ONLINE INDIA</button>
+          <button class="nav-link" data-tab="kolkata_howrah" type="button">KOLKATA</button>
+          <button class="nav-link" data-tab="west_bengal" type="button">WEST BENGAL</button>
+          <a class="nav-link" href="./feed.xml">RSS</a>
+          <button class="nav-link" id="health-jump" type="button">SOURCES</button>
+        </nav>
       </div>
 
-      <div class="search-sort-row">
-        <input id="search-input" type="search" placeholder="Search title, institute, or location…"
-          aria-label="Search workshops" />
+      <div class="masthead-title-wrap">
+        <h1 class="masthead-title">PHY_ALERT</h1>
+      </div>
 
-        <div class="sort-controls">
-          <select id="cost-select" aria-label="Filter by cost">
-            <option value="all">All Costs</option>
-            <option value="free">Free Only</option>
-            <option value="paid">Paid Only</option>
-          </select>
+      <div class="masthead-bottom">
+        <p class="masthead-tagline">
+          ASTROPHYSICS &amp; PHYSICS WORKSHOPS<br />
+          ONLINE + KOLKATA &amp; WEST BENGAL
+        </p>
+        <span class="masthead-coords mono">KOLKATA · 22.57°N 88.36°E</span>
+      </div>
+    </header>
 
-          <select id="sort-select" aria-label="Sort workshops">
-            <option value="upcoming">Upcoming Soonest</option>
-            <option value="newest">Newly Added</option>
-          </select>
-
-          <label class="checkbox-label">
-            <input id="hide-past" type="checkbox" checked />
-            <span>Hide past events (IST)</span>
-          </label>
-
-          <label class="checkbox-label">
-            <input id="dated-only" type="checkbox" />
-            <span>Dated only</span>
-          </label>
-
-          <label class="checkbox-label">
-            <input id="workshops-only" type="checkbox" />
-            <span>Workshops &amp; Schools only</span>
-          </label>
+    <!-- Panel 2: Directory & Filter Grid -->
+    <main class="panel directory-panel">
+      <div class="section-head">
+        <h2>WORKSHOPS &amp; SEMINARS</h2>
+        <div class="tabs-inline" role="tablist" aria-label="Region and Mode">
+          <button class="tab active" data-tab="all" role="tab" aria-selected="true">All <span class="tab-count" data-count-for="all"></span></button>
+          <button class="tab" data-tab="online_global" role="tab" aria-selected="false">Online (Global) <span class="tab-count" data-count-for="online_global"></span></button>
+          <button class="tab" data-tab="online_india" role="tab" aria-selected="false">Online (India) <span class="tab-count" data-count-for="online_india"></span></button>
+          <button class="tab" data-tab="kolkata_howrah" role="tab" aria-selected="false">Kolkata &amp; Howrah <span class="tab-count" data-count-for="kolkata_howrah"></span></button>
+          <button class="tab" data-tab="west_bengal" role="tab" aria-selected="false">West Bengal <span class="tab-count" data-count-for="west_bengal"></span></button>
         </div>
       </div>
 
-      <div class="topic-pills" role="group" aria-label="Topic filters">
-        <button class="pill active" data-topic="all" type="button">All Topics</button>
-        <button class="pill" data-topic="astrophysics" type="button">Astrophysics</button>
-        <button class="pill" data-topic="solar-space" type="button">Solar &amp; Space</button>
-        <button class="pill" data-topic="gravitational-waves" type="button">Gravitational Waves</button>
-        <button class="pill" data-topic="high-energy-physics" type="button">HEP</button>
-        <button class="pill" data-topic="quantum-condensed" type="button">Quantum/Condensed</button>
-        <button class="pill" data-topic="computing-ml" type="button">Computing/ML</button>
+      <section class="controls" aria-label="Filters and Sorting">
+        <div class="toolbar">
+          <div class="search-wrap">
+            <svg class="search-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Search title, institute, or city… (press /)"
+              aria-label="Search workshops"
+            />
+          </div>
+
+          <div class="toolbar-selects">
+            <select id="cost-select" aria-label="Filter by cost">
+              <option value="all">All costs</option>
+              <option value="free">Free only</option>
+              <option value="paid">Paid only</option>
+            </select>
+
+            <select id="sort-select" aria-label="Sort workshops">
+              <option value="upcoming">Upcoming soonest</option>
+              <option value="newest">Newly added</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="subbar">
+          <div class="topic-pills" role="group" aria-label="Topic filters">
+            <button class="pill active" data-topic="all" type="button">All topics</button>
+            <button class="pill" data-topic="astrophysics" type="button">Astrophysics</button>
+            <button class="pill" data-topic="solar-space" type="button">Solar &amp; Space</button>
+            <button class="pill" data-topic="gravitational-waves" type="button">Gravitational Waves</button>
+            <button class="pill" data-topic="high-energy-physics" type="button">HEP</button>
+            <button class="pill" data-topic="quantum-condensed" type="button">Quantum &amp; Condensed</button>
+            <button class="pill" data-topic="computing-ml" type="button">Computing &amp; ML</button>
+          </div>
+
+          <div class="toggles">
+            <label class="checkbox-label">
+              <input id="hide-past" type="checkbox" checked />
+              <span>Hide past (IST)</span>
+            </label>
+            <label class="checkbox-label">
+              <input id="dated-only" type="checkbox" />
+              <span>Dated only</span>
+            </label>
+            <label class="checkbox-label">
+              <input id="workshops-only" type="checkbox" />
+              <span>Workshops &amp; Schools</span>
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <div class="results-bar">
+        <section id="results-meta" class="results-meta mono"></section>
+        <button id="reset-filters" class="btn-link hidden" type="button">Reset filters</button>
+      </div>
+
+      <section id="workshop-list" class="workshop-grid" aria-live="polite">
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+      </section>
+
+      <div id="load-more-wrap" class="load-more-wrap hidden">
+        <button id="load-more-btn" class="btn-secondary" type="button">Show more</button>
+      </div>
+    </main>
+
+    <!-- Panel 3: Coverage Ledger & Source Health (inspired by HOUSE PLAN table) -->
+    <section id="sources-panel" class="panel coverage-panel" aria-label="Coverage Summary and Source Health">
+      <div class="coverage-split">
+        <div class="coverage-ledger">
+          <h2>INDEX COVERAGE</h2>
+          <p class="ledger-sub" id="ledger-sub">LIVE TRACKER METRICS</p>
+          <div class="ledger-rows" id="ledger-rows"></div>
+        </div>
+
+        <div class="health-box">
+          <div class="health-head">
+            <h3>SOURCE HEALTH</h3>
+            <span id="health-summary" class="mono muted"></span>
+          </div>
+          <div id="health-grid" class="health-grid"></div>
+        </div>
       </div>
     </section>
 
-    <section id="results-meta" class="results-meta"></section>
-    <section id="workshop-list" class="workshop-grid" aria-live="polite"></section>
-    <div id="load-more-wrap" class="load-more-wrap hidden">
-      <button id="load-more-btn" class="btn-secondary" type="button">Show more</button>
-    </div>
-  </main>
+    <footer class="footer">
+      <span>PHY_ALERT · NON-COMMERCIAL ACADEMIC AGGREGATOR</span>
+      <a href="./feed.xml">RSS FEED</a>
+    </footer>
+  </div>
 
-  <footer class="footer container">
-    <p>
-      Data sourced from verified academic Indico portals, RSS feeds, and institutional noticeboards.
-      • <a href="./feed.xml" class="muted">RSS Feed</a>
-    </p>
-  </footer>
-
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=6"></script>
 </body>
-
 </html>

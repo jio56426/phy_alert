@@ -171,10 +171,12 @@ def fetch_rss_source(source: dict[str, Any]) -> tuple[list[dict[str, Any]], dict
     """Fetch and parse a single RSS/Atom or iCalendar feed."""
     name = source["name"]
     url = source["url"]
+    is_private = source.get("source_tier") == 4
+    safe_url = "[private-feed]" if is_private else url
     headers = {"User-Agent": USER_AGENT}
     health: dict[str, Any] = {
         "source_name": name,
-        "url": url,
+        "url": safe_url,
         "status": "error",
         "http_status": None,
         "count": 0,
@@ -184,7 +186,7 @@ def fetch_rss_source(source: dict[str, Any]) -> tuple[list[dict[str, Any]], dict
 
     events: list[dict[str, Any]] = []
     try:
-        if source.get("source_tier") != 4 and not is_allowed_by_robots(url):
+        if not is_private and not is_allowed_by_robots(url):
             health["status"] = "skipped"
             health["error"] = "Disallowed by robots.txt"
             return [], health
@@ -202,7 +204,10 @@ def fetch_rss_source(source: dict[str, Any]) -> tuple[list[dict[str, Any]], dict
         health["status"] = "ok"
         health["count"] = len(events)
     except Exception as exc:
-        health["error"] = f"{type(exc).__name__}: {exc}"
+        err_msg = f"{type(exc).__name__}: {exc}"
+        if is_private:
+            err_msg = err_msg.replace(url, "[private-feed]")
+        health["error"] = err_msg
 
     return events, health
 

@@ -802,6 +802,24 @@
     "first_seen_utc": "2026-12-05T12:33:29Z"
   },
   {
+    "id": "b9c01b88ef418335",
+    "title": "The View from Within: What Can Embedded Observers (Not) Learn? (Virtual)",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2781",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/3-301",
+    "topics": [
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "e3863d92a9a88294",
     "title": "A quantum quantum Monte Carlo method",
     "source_name": "IACS Kolkata (Seminars)",
@@ -818,6 +836,25 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "98665af84bd16830",
+    "title": "Beyond Black Hole Spectroscopy: Decomposition of Black Hole Green’s Functions (VIRTUAL)",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/415",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-10",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, Virtual Only",
+    "topics": [
+      "gravitational-waves",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "4a3e03a2bd9ab58e",
@@ -1010,6 +1047,25 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:33:29Z"
+  },
+  {
+    "id": "49a5cb3bbd8c9f31",
+    "title": "Strong Gravity at the Frontiers of Observation and Computation",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2745",
+    "start_date": "2027-11-01",
+    "end_date": "2027-11-06",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics",
+    "topics": [
+      "gravitational-waves",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "27b2d0e3886ea0f2",

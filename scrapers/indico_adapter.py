@@ -31,12 +31,6 @@ INDICO_SOURCES = [
         "strict_filter": False,
     },
     {
-        "name": "ICTP Trieste (Indico)",
-        "base_url": "https://indico.ictp.it",
-        "region_bucket": "global",
-        "strict_filter": False,
-    },
-    {
         "name": "Perimeter Institute (Indico)",
         "base_url": "https://events.perimeterinstitute.ca",
         "region_bucket": "global",

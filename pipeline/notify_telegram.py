@@ -65,7 +65,7 @@ def format_health_alert(health_map: dict[str, dict[str, Any]]) -> str | None:
     if not failing:
         return None
 
-    lines = ["<b>[MAINTAINER ALERT]</b> Sources failing &ge;3 runs:"]
+    lines = ["<b>[MAINTAINER ALERT]</b> Sources failing ≥3 runs:"]
     for h in failing[:10]:
         name = html.escape(h.get("source_name") or "Unknown")
         fails = int(h.get("consecutive_failures", 0))

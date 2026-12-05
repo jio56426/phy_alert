@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>phy_alert — Astrophysics &amp; Physics Workshop Tracker</title>
+  <link rel="alternate" type="application/rss+xml" title="phy_alert RSS Feed" href="./feed.xml" />
+  <link rel="stylesheet" href="style.css?v=4" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <div>
+          <h1>phy_alert</h1>
+          <p class="subtitle">Astrophysics &amp; Physics Workshops</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="summary-badge" class="badge">Loading…</span>
+        <button id="health-toggle" class="btn-secondary" type="button" aria-expanded="false"
+          aria-controls="health-drawer">
+          Source Health
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="health-drawer" class="health-drawer hidden" aria-label="Source Health Status">
+      <div class="health-header">
+        <h2>Scraper Health</h2>
+        <span id="health-summary" class="muted"></span>
+      </div>
+      <div id="health-grid" class="health-grid"></div>
+    </section>
+
+    <section class="controls" aria-label="Filters and Sorting">
+      <div class="tabs" role="tablist" aria-label="Location and Mode">
+        <button class="tab active" data-tab="all" role="tab" aria-selected="true">All</button>
+        <button class="tab" data-tab="online_global" role="tab" aria-selected="false">Online (Global)</button>
+        <button class="tab" data-tab="online_india" role="tab" aria-selected="false">Online (India)</button>
+        <button class="tab" data-tab="kolkata_howrah" role="tab" aria-selected="false">Kolkata &amp; Howrah</button>
+        <button class="tab" data-tab="west_bengal" role="tab" aria-selected="false">West Bengal</button>
+      </div>
+
+      <div class="search-sort-row">
+        <input id="search-input" type="search" placeholder="Search title, institute, or location…"
+          aria-label="Search workshops" />
+
+        <div class="sort-controls">
+          <select id="cost-select" aria-label="Filter by cost">
+            <option value="all">All Costs</option>
+            <option value="free">Free Only</option>
+            <option value="paid">Paid Only</option>
+          </select>
+
+          <select id="sort-select" aria-label="Sort workshops">
+            <option value="upcoming">Upcoming Soonest</option>
+            <option value="newest">Newly Added</option>
+          </select>
+
+          <label class="checkbox-label">
+            <input id="hide-past" type="checkbox" checked />
+            <span>Hide past events (IST)</span>
+          </label>
+
+          <label class="checkbox-label">
+            <input id="dated-only" type="checkbox" />
+            <span>Dated only</span>
+          </label>
+
+          <label class="checkbox-label">
+            <input id="workshops-only" type="checkbox" />
+            <span>Workshops &amp; Schools only</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="topic-pills" role="group" aria-label="Topic filters">
+        <button class="pill active" data-topic="all" type="button">All Topics</button>
+        <button class="pill" data-topic="astrophysics" type="button">Astrophysics</button>
+        <button class="pill" data-topic="solar-space" type="button">Solar &amp; Space</button>
+        <button class="pill" data-topic="gravitational-waves" type="button">Gravitational Waves</button>
+        <button class="pill" data-topic="high-energy-physics" type="button">HEP</button>
+        <button class="pill" data-topic="quantum-condensed" type="button">Quantum/Condensed</button>
+        <button class="pill" data-topic="computing-ml" type="button">Computing/ML</button>
+      </div>
+    </section>
+
+    <section id="results-meta" class="results-meta"></section>
+    <section id="workshop-list" class="workshop-grid" aria-live="polite"></section>
+    <div id="load-more-wrap" class="load-more-wrap hidden">
+      <button id="load-more-btn" class="btn-secondary" type="button">Show more</button>
+    </div>
+  </main>
+
+  <footer class="footer container">
+    <p>
+      Data sourced from verified academic Indico portals, RSS feeds, and institutional noticeboards.
+      • <a href="./feed.xml" class="muted">RSS Feed</a>
+    </p>
+  </footer>
+
+  <script src="app.js?v=4"></script>
+</body>
+
+</html>

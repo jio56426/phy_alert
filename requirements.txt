@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+feedparser
+icalendar
+python-dateutil
+python-dotenv
+pytest

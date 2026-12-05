@@ -288,22 +288,6 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
-    "id": "8aabc7551ea1e02b",
-    "title": "scientific activity 13 Aug 2026 17 Dec 2026 PWF Central America: Journal Club and Seminars in Field Theory Online",
-    "source_name": "ICTP Trieste (Events)",
-    "source_tier": 2,
-    "url": "https://indico.ictp.it/event/11343",
-    "start_date": "2026-08-13",
-    "end_date": "2026-08-13",
-    "registration_deadline": null,
-    "mode": "online",
-    "region_bucket": "global",
-    "location_text": "ICTP, Trieste (Public Events)",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:36:06Z"
-  },
-  {
     "id": "1e0fbaff4749942d",
     "title": "An Introduction to Generalized Symmetries in Quantum Field Theory",
     "source_name": "IACS Kolkata (Seminars)",
@@ -608,22 +592,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "3a8787f4646a0816",
-    "title": "scientific activity 26 Oct 2026 30 Dec 2026 PWF Yemen: School for Young Medical Physicists (SYMP) in Yemen and Con... Online",
-    "source_name": "ICTP Trieste (Events)",
-    "source_tier": 2,
-    "url": "https://indico.ictp.it/event/11530",
-    "start_date": "2026-10-26",
-    "end_date": "2026-10-26",
-    "registration_deadline": null,
-    "mode": "online",
-    "region_bucket": "global",
-    "location_text": "ICTP, Trieste (Public Events)",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:36:06Z"
-  },
-  {
     "id": "1ab23e91dc3ba904",
     "title": "JSTUC Community Forum 3 October 28, 2026",
     "source_name": "STScI JWebbinars",
@@ -768,22 +736,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T16:26:54Z"
-  },
-  {
-    "id": "ca44393be2f5f0a8",
-    "title": "seminars 04 Dec 2026 26 Feb 2027 Earth System Physics Current Weather - Fridays 14:30 CET Hybrid",
-    "source_name": "ICTP Trieste (Events)",
-    "source_tier": 2,
-    "url": "https://indico.ictp.it/event/11291",
-    "start_date": "2026-12-04",
-    "end_date": "2026-12-04",
-    "registration_deadline": null,
-    "mode": "hybrid",
-    "region_bucket": "global",
-    "location_text": "ICTP, Trieste (Public Events)",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:36:06Z"
   },
   {
     "id": "07a92fe387a0da78",

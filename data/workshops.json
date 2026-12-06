@@ -3646,6 +3646,130 @@
     "first_seen_utc": "2026-12-06T15:57:10Z"
   },
   {
+    "id": "b9c01b88ef418335",
+    "title": "The View from Within: What Can Embedded Observers (Not) Learn? (Virtual)",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2781",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/3-301",
+    "topics": [
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "4f0566a342184ac8",
+    "title": "Tutorial - Quantum Field Theory I (Core), Phys 601",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2518",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "e5d6050dfcd632f9",
+    "title": "Beyond the Explicit Likelihood: Novel Methods for Simulation-Based Cosmology",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2857",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-09",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/3-394",
+    "topics": [
+      "astrophysics",
+      "computing-ml"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T16:26:59Z"
+  },
+  {
+    "id": "648afeea9754d786",
+    "title": "Interactive Talk on Quadratic Estimators",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2775",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-400",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "94d48765eab6a243",
+    "title": "Lecture - Statistics for Cosmological Surveys, AMATH 900",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2644",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-09",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/3-301",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "34b100c9197bb4b6",
+    "title": "Machine Learning-based Wiener Filtering for CMB polarization maps and power spectrum estimation: flat and curve sky",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2856",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-405",
+    "topics": [
+      "computing-ml"
+    ],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "d023a19bf35cca4a",
+    "title": "Microlocal perverse schobers",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2868",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/3-301",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "c10a46be157a2fe4",
     "title": "Speaker & Affiliation",
     "source_name": "IUCAA Colloquia & Seminars",
@@ -3662,6 +3786,24 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "99166e47c4887413",
+    "title": "Tutorial - Relativity (Core), PHYS 604",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2542",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "e3863d92a9a88294",
@@ -3682,6 +3824,59 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "f3a09719c3c5132d",
+    "title": "From Z to a",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2779",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-400",
+    "topics": [],
+    "cost_hint": "free",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "fda7bcdba1107877",
+    "title": "TBA - Quantum Information Seminar",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2784",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-405",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "98665af84bd16830",
+    "title": "Beyond Black Hole Spectroscopy: Decomposition of Black Hole Green’s Functions (VIRTUAL)",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/415",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-10",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, Virtual Only",
+    "topics": [
+      "gravitational-waves",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "4a3e03a2bd9ab58e",
     "title": "Cutting And Gluing Cosmological Correlators",
     "source_name": "IACS Kolkata (Seminars)",
@@ -3696,6 +3891,40 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "0489669b606732a7",
+    "title": "The nature of error correction",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2761",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-10",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "017405bbc91c6099",
+    "title": "Transformers from the Ground Up",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2914",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-10",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-405",
+    "topics": [],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-06T16:26:59Z"
   },
   {
     "id": "85dec30e4a291273",
@@ -3752,6 +3981,25 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
+    "id": "299537f402f56251",
+    "title": "Quantum theory of inhomogeneous dust cosmology",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2926",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-11",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-405",
+    "topics": [
+      "astrophysics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T16:26:59Z"
+  },
+  {
     "id": "231d6ccebb2c68b2",
     "title": "Shaping global behaviour by local dynamical interventions: Classical and Quantum",
     "source_name": "IACS Kolkata (Seminars)",
@@ -3806,6 +4054,24 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "3137979ccde8e74f",
+    "title": "TBA - Quantum Information Seminar",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2785",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-405",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "3b31d35adeda79f5",
     "title": "15th Aditya-L1 Support Cell Workshop from 17 - 19 Dec, 2026 at Tezpur University, Assam",
     "source_name": "ASI Announcements",
@@ -3822,6 +4088,25 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "a2920a34e2ac5669",
+    "title": "The quantum fabric of the SM and beyond",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2869",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-17",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "computing-ml",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "a036df867e63a5dc",
@@ -3861,6 +4146,238 @@
     "first_seen_utc": "2026-12-06T15:57:10Z"
   },
   {
+    "id": "4631830dbab3b27e",
+    "title": "Lecture - Statistical Physics (Core), PHYS 602",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2871",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-07",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "2c0025da2d22d96f",
+    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2898",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "2d4ae3525a7bbae6",
+    "title": "Lecture - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2833",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "1789d8d70487863d",
+    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2899",
+    "start_date": "2027-01-12",
+    "end_date": "2027-01-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "e65d38d1018a57df",
+    "title": "Lecture - Statistical Physics (Core), PHYS 602",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2873",
+    "start_date": "2027-01-14",
+    "end_date": "2027-01-14",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "ef0be35acd4ef244",
+    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2901",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "9b28e36f9d6c1d61",
+    "title": "Lecture - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2837",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "614d01da5c5c2a9f",
+    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2916",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "254c82d1a2dd9bdb",
+    "title": "Tutorial - Statistical Physics (Core)",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2886",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "e90dadbf9a3e4c41",
+    "title": "Tutorial - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2859",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-16",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "bb89a717b9251801",
+    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2902",
+    "start_date": "2027-01-18",
+    "end_date": "2027-01-18",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "93ba3e09ab831223",
+    "title": "Lecture - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2839",
+    "start_date": "2027-01-18",
+    "end_date": "2027-01-18",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "bbc732bdb06ad809",
+    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2917",
+    "start_date": "2027-01-19",
+    "end_date": "2027-01-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "b0bb2c7d64a3f0fa",
     "title": "Jan 20-22, 2027 - International Meeting on Curation of Samples Returned by Space Missions",
     "source_name": "cres2027mnhn.sciencesconf.org · USRA / LPI Planetary Sciences (RSS)",
@@ -3875,6 +4392,184 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:33:29Z"
+  },
+  {
+    "id": "2819edff75c6bcd0",
+    "title": "Tutorial - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2860",
+    "start_date": "2027-01-20",
+    "end_date": "2027-01-20",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "0156a4ec70ef174e",
+    "title": "Lecture - Statistical Physics (Core), PHYS 602",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2875",
+    "start_date": "2027-01-21",
+    "end_date": "2027-01-21",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "b657c5ca011af473",
+    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2904",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-22",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "ff38cd92081df88e",
+    "title": "Lecture - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2843",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-22",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "ddc79c36355d94c2",
+    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2918",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-22",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "1696ff05d4590346",
+    "title": "Tutorial - Statistical Physics (Core)",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2887",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-22",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "f89c43200a7380a9",
+    "title": "Tutorial - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2861",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-23",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "1ec9355b3e39cf17",
+    "title": "Lecture - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2845",
+    "start_date": "2027-01-25",
+    "end_date": "2027-01-25",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "40576efb256263c0",
+    "title": "Lecture - Statistical Physics (Core), PHYS 602",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2876",
+    "start_date": "2027-01-26",
+    "end_date": "2027-01-26",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "77e65c3cac49dafe",
+    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2919",
+    "start_date": "2027-01-26",
+    "end_date": "2027-01-26",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "772b05e9c9d0899c",
@@ -3895,6 +4590,217 @@
     "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
+    "id": "ff2819d482ae5e63",
+    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2906",
+    "start_date": "2027-01-27",
+    "end_date": "2027-01-27",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "337bc2124a8efd70",
+    "title": "Tutorial - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2862",
+    "start_date": "2027-01-27",
+    "end_date": "2027-01-27",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "f09357933d30ba85",
+    "title": "Lecture - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2849",
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-29",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "e389907078a0d5df",
+    "title": "Lecture - Statistical Physics (Core), PHYS 602",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2878",
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-29",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "3da601f491be028b",
+    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2920",
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-29",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "35d8e12b36fbaaa6",
+    "title": "Tutorial - Statistical Physics (Core)",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2888",
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-29",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "ddc0aa9d2f023f76",
+    "title": "Tutorial - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2863",
+    "start_date": "2027-01-30",
+    "end_date": "2027-01-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "1d07d12035686a38",
+    "title": "Integrability in Dimensions 2, 3, and 4",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2646",
+    "start_date": "2027-02-01",
+    "end_date": "2027-02-06",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/3-394",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "0a95ced3eb2669c5",
+    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2907",
+    "start_date": "2027-02-01",
+    "end_date": "2027-02-01",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "1babeb4fc84bdfb5",
+    "title": "Lecture - Statistical Physics (Core), PHYS 602",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2879",
+    "start_date": "2027-02-01",
+    "end_date": "2027-02-01",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "2ec89a427f80f317",
+    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2921",
+    "start_date": "2027-02-02",
+    "end_date": "2027-02-02",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "473e1f4996580d6b",
+    "title": "Lecture - Statistical Physics (Core), PHYS 602",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2881",
+    "start_date": "2027-02-04",
+    "end_date": "2027-02-04",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "39508bd816414ba6",
     "title": "Southern Regional Astronomy Meeting (RAM XII) from 4-6 Feb 2027 at University College, Trivandrum",
     "source_name": "ASI Announcements",
@@ -3911,6 +4817,96 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "b0aff0ed2b3e19de",
+    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2909",
+    "start_date": "2027-02-05",
+    "end_date": "2027-02-05",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "ee88c7e25c39a6e4",
+    "title": "Lecture - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2851",
+    "start_date": "2027-02-05",
+    "end_date": "2027-02-05",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "95d5e72e9492938e",
+    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2922",
+    "start_date": "2027-02-05",
+    "end_date": "2027-02-05",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "80cef0dcb6c483da",
+    "title": "Tutorial - Statistical Physics (Core)",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2890",
+    "start_date": "2027-02-05",
+    "end_date": "2027-02-05",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "7f5d3f03849ffa0c",
+    "title": "Tutorial - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2864",
+    "start_date": "2027-02-06",
+    "end_date": "2027-02-06",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "b49f9d21a4a4820f",
@@ -3965,6 +4961,41 @@
     "first_seen_utc": "2026-12-06T15:57:10Z"
   },
   {
+    "id": "9a6931e3213153ee",
+    "title": "Lecture - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2852",
+    "start_date": "2027-02-08",
+    "end_date": "2027-02-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "3f2111ea635b570e",
+    "title": "Lecture - Statistical Physics (Core), PHYS 602",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2882",
+    "start_date": "2027-02-08",
+    "end_date": "2027-02-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "cf5642705dc2b844",
     "title": "Feb 9-10, 2027 - First Landing Site Workshop for the SkyFall Mission",
     "source_name": "science.nasa.gov · USRA / LPI Planetary Sciences (RSS)",
@@ -3981,6 +5012,144 @@
     "first_seen_utc": "2026-12-05T12:33:29Z"
   },
   {
+    "id": "94dd4c553140a2ec",
+    "title": "Tutorial - Statistical Physics (Core)",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2891",
+    "start_date": "2027-02-09",
+    "end_date": "2027-02-09",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "16733656e90a4687",
+    "title": "Tutorial - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2865",
+    "start_date": "2027-02-10",
+    "end_date": "2027-02-10",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "369f0ced2e0c5500",
+    "title": "Lecture - Statistical Physics (Core), PHYS 602",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2884",
+    "start_date": "2027-02-11",
+    "end_date": "2027-02-11",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "6b3032cced6efa07",
+    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2911",
+    "start_date": "2027-02-12",
+    "end_date": "2027-02-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "db548a74453c05a6",
+    "title": "Lecture - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2854",
+    "start_date": "2027-02-12",
+    "end_date": "2027-02-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "a1f9017ace384891",
+    "title": "Tutorial - Statistical Physics (Core)",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2892",
+    "start_date": "2027-02-12",
+    "end_date": "2027-02-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "05872398026e12c7",
+    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2923",
+    "start_date": "2027-02-13",
+    "end_date": "2027-02-13",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "dfa74c0c84f817f3",
+    "title": "Tutorial - Statistical Physics (Core)",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2893",
+    "start_date": "2027-02-16",
+    "end_date": "2027-02-16",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "c0dca985f27590f3",
     "title": "25th National Conference on Atomic and Molecular Physics (NCAMP2027)",
     "source_name": "SINP Kolkata (Indico)",
@@ -3994,6 +5163,44 @@
     "location_text": "Saha Institute of Nuclear Physics, Kolkata, Meghnad Saha Auditorium, Sector 1, Block AF, Bidhannagar, Kolkata 700064, India.",
     "topics": [
       "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "729400b7a8aa5ce7",
+    "title": "Tutorial - Quantum Field Theory II (Core), PHYS 603",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2866",
+    "start_date": "2027-02-17",
+    "end_date": "2027-02-17",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "060d4d51bce453ba",
+    "title": "Tropical Methods in Quantum Field Theory",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2666",
+    "start_date": "2027-02-22",
+    "end_date": "2027-02-27",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-405",
+    "topics": [
+      "high-energy-physics",
+      "quantum-condensed"
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
@@ -4156,6 +5363,25 @@
     "first_seen_utc": "2026-12-06T15:57:10Z"
   },
   {
+    "id": "7d4e2ed97544933f",
+    "title": "Artificial Quantum Intelligence (AQI)",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2686",
+    "start_date": "2027-06-07",
+    "end_date": "2027-06-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/1-100",
+    "topics": [
+      "computing-ml",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "79e6dfb5b052496c",
     "title": "Jun 11-12, 2027 - 6th International Conference on Artificial Intelligence, Data Science & Machine Learning",
     "source_name": "hkconferences.com · USRA / LPI Planetary Sciences (RSS)",
@@ -4172,6 +5398,27 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:33:29Z"
+  },
+  {
+    "id": "e72cad310b61a6eb",
+    "title": "Emergent Reasoning: LLMs and Agents in Physics",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2767",
+    "start_date": "2027-06-14",
+    "end_date": "2027-06-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics",
+    "topics": [
+      "astrophysics",
+      "computing-ml",
+      "high-energy-physics",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "711c184aea9a1204",
@@ -4261,6 +5508,25 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "49a5cb3bbd8c9f31",
+    "title": "Strong Gravity at the Frontiers of Observation and Computation",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2745",
+    "start_date": "2027-11-01",
+    "end_date": "2027-11-06",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics",
+    "topics": [
+      "gravitational-waves",
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "9d7f3f31005fde32",

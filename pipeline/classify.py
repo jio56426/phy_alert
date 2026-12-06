@@ -5,6 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 import re
 from typing import Any
+from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 IST = ZoneInfo("Asia/Kolkata")
@@ -362,6 +363,73 @@ _PAID_PATTERNS = (
 )
 
 
+_INSTITUTE_PATTERNS: tuple[tuple[str, tuple[str, ...]], ...] = (
+    ("ICTS-TIFR", ("icts-tifr", "icts.res.in", "international centre for theoretical sciences")),
+    ("HBCSE-TIFR", ("hbcse", "hbcse.tifr.res.in", "homi bhabha centre")),
+    ("NCRA-TIFR", ("ncra", "ncra.tifr.res.in", "gmrt")),
+    ("TIFR", ("tifr", "tifr.res.in", "tata institute of fundamental research")),
+    ("IIA", ("iiap.res.in", "indian institute of astrophysics")),
+    ("IUCAA", ("iucaa", "iucaa.in")),
+    ("ARIES", ("aries.res.in", "aditya-l1 support cell")),
+    ("ISRO / IIRS", ("isro", "iirs.gov.in")),
+    ("IISER Kolkata", ("iiser kolkata", "iiser-k", "iiserkol.ac.in", "cessi")),
+    ("SINP Kolkata", ("sinp", "saha.ac.in", "saha institute")),
+    ("IACS Kolkata", ("iacs", "iacs.res.in")),
+    ("SNBNCBS Kolkata", ("snbncbs", "bose.res.in", "s. n. bose")),
+    ("Bose Institute", ("bose institute", "jcbose.ac.in")),
+    ("VECC Kolkata", ("vecc", "vecc.gov.in")),
+    ("ICSP Kolkata", ("icsp", "csp.res.in")),
+    ("IIEST Shibpur", ("iiest", "iiests.ac.in")),
+    ("Jadavpur University", ("jadavpur university", "jadavpuruniversity.in")),
+    ("Presidency University", ("presidency university", "presiuniv.ac.in")),
+    ("Calcutta University", ("calcutta university", "university of calcutta", "caluniv.ac.in")),
+    ("RKMVERI Belur", ("rkmveri", "rkmvu.ac.in")),
+    ("St. Xavier's Kolkata", ("st. xavier", "sxccal.edu")),
+    ("IIT Kharagpur", ("iit kharagpur", "iitkgp.ac.in")),
+    ("University of Kalyani", ("kalyani", "klyuniv.ac.in")),
+    ("Visva-Bharati", ("visva-bharati", "visva bharati", "visvabharati.ac.in")),
+    ("M.P. Birla Planetarium", ("birla planetarium", "mpbirlaplanetarium")),
+    ("Science City Kolkata", ("science city", "sciencecitykolkata")),
+    ("Perimeter Institute", ("perimeter institute", "perimeterinstitute.ca")),
+    ("ICTP Trieste", ("ictp", "ictp.it")),
+    ("STScI", ("stsci", "stsci.edu", "jwebbinar")),
+    ("LIGO / GWOSC", ("ligo", "gwosc")),
+    ("ESO", ("eso.org", "european southern observatory")),
+    ("AAS", ("american astronomical society", "aas.org")),
+)
+
+
+def detect_institute(text: str, url: str = "") -> str | None:
+    """Identify an institute name from text or URL domain."""
+    combined = f"{text or ''} {url or ''}".lower()
+    for label, keywords in _INSTITUTE_PATTERNS:
+        if any(_contains_term(combined, kw) for kw in keywords):
+            return label
+    return None
+
+
+def enrich_aggregator_source(source_name: str, text: str, url: str) -> str:
+    """Include the detected institute (or domain) in source_name for RSS/Alert/KTN feeds."""
+    is_feed = any(
+        tag in (source_name or "").lower()
+        for tag in ("rss", "alert", "ktn", "feed", "newsletter")
+    )
+    if not is_feed:
+        return source_name
+
+    institute = detect_institute(text, url)
+    if institute and institute.lower() not in (source_name or "").lower():
+        return f"{institute} · {source_name}"
+
+    netloc = urlsplit(url or "").netloc.lower()
+    if netloc.startswith("www."):
+        netloc = netloc[4:]
+    if netloc and netloc not in {"google.com", "kill-the-newsletter.com"} and netloc not in (source_name or "").lower():
+        return f"{netloc} · {source_name}"
+
+    return source_name
+
+
 def detect_cost_hint(text: str, default_cost: str = "unknown") -> str:
     """Classify workshop cost as free, paid, or unknown."""
     lowered = (text or "").lower()
@@ -416,6 +484,9 @@ def classify_event(
         return None
 
     updated = dict(event)
+    updated["source_name"] = enrich_aggregator_source(
+        updated.get("source_name", ""), combined_text, updated.get("url", "")
+    )
     updated["mode"] = detect_mode(combined_text, default_mode=event.get("mode", "offline"))
     updated["region_bucket"] = detect_region_bucket(
         combined_text, default_bucket=event.get("region_bucket", "global")

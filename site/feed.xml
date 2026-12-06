@@ -5,24 +5,6 @@
     <link>./</link>
     <description>Verified astrophysics and physics workshops across Online, Kolkata/Howrah, and West Bengal.</description>
     <item>
-      <title>Quantum theory of inhomogeneous dust cosmology</title>
-      <link>https://events.perimeterinstitute.ca/event/2926</link>
-      <guid isPermaLink="false">299537f402f56251</guid>
-      <description>2026-12-11 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Transformers from the Ground Up</title>
-      <link>https://events.perimeterinstitute.ca/event/2914</link>
-      <guid isPermaLink="false">017405bbc91c6099</guid>
-      <description>2026-12-10 | offline | global | Perimeter Institute (Indico) | cost: paid</description>
-    </item>
-    <item>
-      <title>Beyond the Explicit Likelihood: Novel Methods for Simulation-Based Cosmology</title>
-      <link>https://events.perimeterinstitute.ca/event/2857</link>
-      <guid isPermaLink="false">e5d6050dfcd632f9</guid>
-      <description>2026-12-08 to 2026-12-09 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
-    </item>
-    <item>
       <title>BRICS Astronomy Working Group Meeting 2026</title>
       <link>https://web.iucaa.in/ws/~BRICS-2026</link>
       <guid isPermaLink="false">cd759a8a13956da4</guid>
@@ -303,6 +285,24 @@
       <link>https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1104</link>
       <guid isPermaLink="false">08fbca71d3dac3c6</guid>
       <description>2026-06-01 | offline | india_other | IUCAA Colloquia &amp; Seminars | cost: unknown</description>
+    </item>
+    <item>
+      <title>Look Beyond the Higgs Boson: Decoding the Invisible Universe using AI on a Chip</title>
+      <link>https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1105</link>
+      <guid isPermaLink="false">0146bfa44b88baf4</guid>
+      <description>2026-05-29 | offline | india_other | IUCAA Colloquia &amp; Seminars | cost: unknown</description>
+    </item>
+    <item>
+      <title>Exploring the Restless Sky with the Next Generation of Wide-Field Observatories</title>
+      <link>https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1101</link>
+      <guid isPermaLink="false">686369886eb69d9e</guid>
+      <description>2026-05-12 | offline | india_other | IUCAA Colloquia &amp; Seminars | cost: unknown</description>
+    </item>
+    <item>
+      <title>Finding the one: identifying the host of compact binary mergers</title>
+      <link>https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1100</link>
+      <guid isPermaLink="false">42f7330334b2ba6d</guid>
+      <description>2026-05-11 | offline | india_other | IUCAA Colloquia &amp; Seminars | cost: unknown</description>
     </item>
   </channel>
 </rss>

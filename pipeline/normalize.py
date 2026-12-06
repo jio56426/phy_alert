@@ -44,6 +44,14 @@ def canonicalize_url(url: str | None) -> str:
     if scheme not in {"http", "https"} or not parts.netloc:
         return ""
     netloc = parts.netloc.lower()
+
+    # Unwrap Google Alerts / Google redirect URLs (?url=... or ?q=...)
+    if netloc in {"www.google.com", "google.com"} and parts.path == "/url":
+        params = dict(parse_qsl(parts.query, keep_blank_values=False))
+        target = params.get("url") or params.get("q")
+        if target and target.startswith(("http://", "https://")):
+            return canonicalize_url(target)
+
     path = parts.path or ""
     if path != "/":
         path = path.rstrip("/")

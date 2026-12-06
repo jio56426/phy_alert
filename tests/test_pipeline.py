@@ -26,6 +26,9 @@ def test_url_canonicalization():
     assert canonicalize_url("javascript:alert(1)") == ""
     assert canonicalize_url("data:text/html,<script>alert(1)</script>") == ""
 
+    g_redirect = "https://www.google.com/url?rct=j&sa=t&url=https%3A%2F%2Fwww.icts.res.in%2Fprogram%2Ftest%2F%3Futm_source%3Dga"
+    assert canonicalize_url(g_redirect) == "https://www.icts.res.in/program/test"
+
 
 def test_date_parsing_ist():
     assert parse_date_ist("2026-02-15") == "2026-02-15"
@@ -333,4 +336,29 @@ def test_date_range_and_deadline_extraction():
     assert res_spec is not None
     assert "quantum-condensed" in res_spec["topics"]
     assert "astrophysics" not in res_spec["topics"]
+
+
+def test_rss_and_ktn_institute_enrichment():
+    ktn_ev = normalize_event({
+        "title": "Online School on String Theory and Quantum Gravity",
+        "url": "https://www.icts.res.in/program/stqg2027",
+        "start_date": "2027-01-10",
+        "source_name": "KTN Feed #1",
+        "source_tier": 4,
+    })
+    res = classify_event(ktn_ev, strict_filter=True)
+    assert res is not None
+    assert res["source_name"] == "ICTS-TIFR · KTN Feed #1"
+
+    alert_ev = normalize_event({
+        "title": "Astronomy Workshop at M.P. Birla Planetarium",
+        "url": "https://www.google.com/url?url=https%3A%2F%2Fexample.org%2Fnews",
+        "start_date": "2027-02-01",
+        "source_name": "Birla & Science City Alert",
+        "source_tier": 4,
+    })
+    res_alert = classify_event(alert_ev, strict_filter=True)
+    assert res_alert is not None
+    assert res_alert["url"] == "https://example.org/news"
+    assert res_alert["source_name"] == "M.P. Birla Planetarium · Birla & Science City Alert"
 

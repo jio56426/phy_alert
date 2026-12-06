@@ -593,7 +593,6 @@ _SCRAPERS: list[tuple[str, str, Callable[[], tuple[list[dict[str, Any]], dict[st
     ("IISER Kolkata Physics (Seminars)", "https://physics.iiserkol.ac.in/seminar.php", scrape_iiserk_physics_seminars),
     ("IIT Kharagpur CTS", "http://www.cts.iitkgp.ac.in/", scrape_iitkgp_cts),
     ("IIT Kharagpur SATHI", "https://sathi.iitkgp.ac.in/news/", scrape_iitkgp_sathi),
-    ("Visva-Bharati", "https://www.visvabharati.ac.in/home/all-workshops/", scrape_visva_bharati),
     ("University of Kalyani", "https://klyuniv.ac.in/conference/", scrape_kalyani),
 ]
 

@@ -58,9 +58,11 @@ def format_digest(header: str, events: list[dict[str, Any]]) -> str:
 
 
 def format_health_alert(health_map: dict[str, dict[str, Any]]) -> str | None:
-    """Return a maintainer alert message if any source has >= 3 consecutive failures."""
+    """Return a maintainer alert message when a source hits 3, 10, or 30 consecutive failures."""
     failing = [
-        h for h in health_map.values() if int(h.get("consecutive_failures", 0)) >= 3
+        h
+        for h in health_map.values()
+        if int(h.get("consecutive_failures", 0)) in {3, 10, 30}
     ]
     if not failing:
         return None

@@ -164,10 +164,11 @@ input[type="checkbox"] {
   margin: 0;
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(2.2rem, 5.6vw, 4.1rem);
-  line-height: 0.95;
-  letter-spacing: 0.04em;
+  font-size: clamp(1.65rem, 6vw, 4.1rem);
+  line-height: 0.98;
+  letter-spacing: 0.03em;
   color: var(--text);
+  overflow-wrap: anywhere;
 }
 
 .masthead-bottom {
@@ -276,8 +277,8 @@ input[type="checkbox"] {
 
 .search-wrap {
   position: relative;
-  flex: 1;
-  min-width: 240px;
+  flex: 1 1 220px;
+  min-width: 0;
 }
 
 .search-icon {
@@ -312,6 +313,7 @@ input[type="checkbox"] {
 .toolbar-selects {
   display: flex;
   gap: 8px;
+  flex-wrap: wrap;
 }
 
 select {
@@ -407,7 +409,7 @@ select {
 /* Architectural 4-col / responsive cards (like OUR SERVICES 01..04) */
 .workshop-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
   gap: 14px;
 }
 
@@ -416,6 +418,7 @@ select {
   border: 1px solid var(--border);
   border-radius: 4px;
   padding: 16px;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -497,6 +500,7 @@ select {
   font-size: 0.92rem;
   font-weight: 600;
   line-height: 1.38;
+  overflow-wrap: anywhere;
 }
 
 .card-title a {
@@ -670,7 +674,7 @@ select {
 
 .health-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr));
   gap: 8px;
 }
 
@@ -679,7 +683,9 @@ select {
   border: 1px solid var(--border);
   border-radius: 4px;
   padding: 8px 10px;
+  min-width: 0;
   font-size: 0.76rem;
+  overflow-wrap: anywhere;
 }
 
 .health-card-top {
@@ -747,11 +753,45 @@ select {
 
 @media (max-width: 640px) {
   .page-frame {
-    padding: 12px 12px 24px;
+    padding: 10px 10px 24px;
+    gap: 14px;
   }
   .masthead,
   .directory-panel,
   .coverage-panel {
-    padding: 18px 16px;
+    padding: 16px 14px;
+  }
+  .masthead {
+    min-height: 185px;
+  }
+  .top-nav {
+    gap: 8px 12px;
+  }
+  .nav-link {
+    padding: 5px 0;
+    font-size: 0.68rem;
+  }
+  .tab {
+    padding: 7px 10px;
+    font-size: 0.76rem;
+  }
+  .toolbar-selects {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .toolbar-selects select {
+    width: 100%;
+    min-width: 0;
+  }
+  #sort-select {
+    grid-column: 1 / -1;
+  }
+  .toggles {
+    gap: 10px 14px;
+  }
+  .checkbox-label {
+    min-height: 32px;
   }
 }

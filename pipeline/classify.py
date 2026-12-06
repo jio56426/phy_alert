@@ -283,8 +283,8 @@ def _is_contact_or_non_title(title: str, url: str) -> bool:
     return False
 
 
-def _is_stale_archive(title: str, start_date: str | None) -> bool:
-    """Reject undated archive entries whose title only references a past year (< current IST year)."""
+def _is_stale_archive(title: str, start_date: str | None, url: str = "") -> bool:
+    """Reject archive entries whose date, title, or URL references a past year or archive path."""
     current_year = datetime.now(IST).year
     if start_date:
         try:
@@ -295,6 +295,14 @@ def _is_stale_archive(title: str, start_date: str | None) -> bool:
     years = [int(y) for y in re.findall(r"\b(19\d{2}|20\d{2})\b", title or "")]
     if years and max(years) < current_year:
         return True
+
+    lower_url = (url or "").lower()
+    if not start_date:
+        if any(seg in lower_url for seg in ("/previous/", "/archive/", "/archived/", "/past-events/", "/past_events/")):
+            return True
+        url_years = [int(y) for y in re.findall(r"(?:^|[/\-_])(19\d{2}|20\d{2})(?:[/\-_]|$)", lower_url)]
+        if url_years and max(url_years) < current_year:
+            return True
     return False
 
 
@@ -477,7 +485,7 @@ def classify_event(
     if _is_contact_or_non_title(event.get("title", ""), event.get("url", "")):
         return None
 
-    if _is_stale_archive(event.get("title", ""), event.get("start_date")):
+    if _is_stale_archive(event.get("title", ""), event.get("start_date"), event.get("url", "")):
         return None
 
     if is_noise(combined_text, strict_filter=strict_filter):

@@ -157,6 +157,13 @@ def test_classify_noise_rejection():
     })
     assert classify_event(stale_archive, strict_filter=False) is None
 
+    stale_prev_url = normalize_event({
+        "title": "Winter School on AstroParticle Physics",
+        "url": "https://jcbose.ac.in/conference/previous/wapp11",
+        "region_bucket": "kolkata_howrah",
+    })
+    assert classify_event(stale_prev_url, strict_filter=False) is None
+
     presub = normalize_event({
         "title": "[Presubmission Open Seminar] Ria Kar (PhD Research Scholar)",
         "url": "https://calendar.iiserkol.ac.in/event/1",

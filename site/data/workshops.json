@@ -5895,25 +5895,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "945de666aca73072",
-    "title": "Winter School on AstroParticle Physics",
-    "source_name": "Bose Institute (CAPSS)",
-    "source_tier": 2,
-    "url": "https://jcbose.ac.in/conference/previous/wapp11",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Kolkata",
-    "topics": [
-      "astrophysics",
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "36e0fa73d0bc8964",
     "title": "[DPS Colloquium] Prof. Arindam Ghosh (IISc, Bangalore) -- Charge and Heat Flow in Quantum Critical Matter – The Case of Graphene",
     "source_name": "IISER Kolkata Physics (Seminars)",

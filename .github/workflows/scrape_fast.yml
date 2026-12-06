@@ -1,6 +1,10 @@
 name: Scrape & Deploy PhyAlert
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
   schedule:
     - cron: '17 7,19 * * *'
       timezone: 'Asia/Kolkata'

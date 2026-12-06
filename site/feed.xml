@@ -287,12 +287,6 @@
       <description>2026-12-07 to 2026-12-12 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
     </item>
     <item>
-      <title>Bangkok School on Cosmology</title>
-      <link>https://indico.ictp.it/event/11129</link>
-      <guid isPermaLink="false">1fdb1003cc1403f3</guid>
-      <description>2026-12-06 to 2026-12-12 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
-    </item>
-    <item>
       <title>Cosmic Dawn: Black Holes, First Galaxies, and the Invisible Universe</title>
       <link>https://www.rri.res.in/events/cosmic-dawn-black-holes-first-galaxies-and-invisible-universe</link>
       <guid isPermaLink="false">b34f2624d16c2ad7</guid>
@@ -302,6 +296,12 @@
       <title>Exploring Supermassive Black Holes and Their Environments through AGN Variability</title>
       <link>https://www.rri.res.in/events/exploring-supermassive-black-holes-and-their-environments-through-agn-variability</link>
       <guid isPermaLink="false">4e8d7c2dc4bc9e09</guid>
+      <description>Date TBA | offline | india_other | RRI Bengaluru (Events) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Forging stars in the early universe</title>
+      <link>https://www.rri.res.in/events/forging-stars-early-universe</link>
+      <guid isPermaLink="false">d3f371168695bb3b</guid>
       <description>Date TBA | offline | india_other | RRI Bengaluru (Events) | cost: unknown</description>
     </item>
   </channel>

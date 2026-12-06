@@ -8,6 +8,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from typing import Any
 from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
 
 import requests
 import urllib3
@@ -48,6 +49,7 @@ _NAV_NOISE = {
     "click here",
     "read more",
     "discover more",
+    "registration link",
     "course material",
 }
 
@@ -197,6 +199,35 @@ GLOBAL_INDIA_SOURCES = [
         "parser": "generic",
         "selectors": (".view-content a", "main a"),
         "require_event_keyword": False,
+    },
+    {
+        "name": "RRI Bengaluru (Events)",
+        "url": "https://www.rri.res.in/events",
+        "region_bucket": "india_other",
+        "location_text": "RRI, Bengaluru",
+        "mode": "offline",
+        "strict_filter": False,
+        "parser": "generic",
+        "selectors": ("main a", ".view-content a"),
+        "require_event_keyword": False,
+    },
+    {
+        "name": "INSPIRE-HEP Conferences (India)",
+        "url": "https://inspirehep.net/api/conferences",
+        "region_bucket": "india_other",
+        "location_text": "India",
+        "mode": "offline",
+        "strict_filter": False,
+        "parser": "inspire_india",
+    },
+    {
+        "name": "INSPIRE-HEP Conferences (Global)",
+        "url": "https://inspirehep.net/api/conferences",
+        "region_bucket": "global",
+        "location_text": "Global",
+        "mode": "offline",
+        "strict_filter": False,
+        "parser": "inspire_global",
     },
 ]
 
@@ -440,8 +471,72 @@ def _parse_generic(soup: BeautifulSoup, source: dict[str, Any]) -> list[dict[str
     return items
 
 
+def _fetch_inspire(source: dict[str, Any], india_only: bool) -> tuple[list[dict[str, Any]], int]:
+    """Query the official INSPIRE-HEP Conferences JSON API for upcoming events."""
+    today_ist = datetime.now(ZoneInfo("Asia/Kolkata")).date().isoformat()
+    query = f"opening_date:>={today_ist}"
+    if india_only:
+        query += " and address.country_code:IN"
+
+    api_url = "https://inspirehep.net/api/conferences"
+    if not is_allowed_by_robots(api_url):
+        raise PermissionError("Disallowed by robots.txt")
+
+    resp = requests.get(
+        api_url,
+        params={"q": query, "size": 50, "sort": "mostrecent"},
+        headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
+        timeout=REQUEST_TIMEOUT,
+    )
+    resp.raise_for_status()
+    hits = (resp.json().get("hits") or {}).get("hits") or []
+
+    items: list[dict[str, Any]] = []
+    for hit in hits:
+        meta = hit.get("metadata") or {}
+        titles = meta.get("titles") or []
+        title = _clean(titles[0].get("title")) if titles else ""
+        if not title:
+            continue
+
+        urls = meta.get("urls") or []
+        event_url = (urls[0].get("value") if urls else None) or f"https://inspirehep.net/conferences/{hit.get('id')}"
+
+        addrs = meta.get("addresses") or []
+        loc_parts: list[str] = []
+        if addrs:
+            addr = addrs[0]
+            cities = addr.get("cities") or []
+            if cities:
+                loc_parts.append(str(cities[0]))
+            if addr.get("place_name"):
+                loc_parts.append(str(addr["place_name"]))
+            if addr.get("country"):
+                loc_parts.append(str(addr["country"]))
+        location_text = ", ".join(p for p in loc_parts if p) or source["location_text"]
+
+        short_desc = _clean((meta.get("short_description") or {}).get("value"))
+        items.append({
+            "title": title,
+            "source_name": source["name"],
+            "source_tier": 1,
+            "url": event_url,
+            "start_date": meta.get("opening_date"),
+            "end_date": meta.get("closing_date"),
+            "registration_deadline": None,
+            "mode": "offline",
+            "region_bucket": source["region_bucket"],
+            "location_text": location_text,
+            "topics": [],
+            "cost_hint": "unknown",
+            "_strict_filter": False,
+            "_extra_text": f"{title} {location_text} {short_desc}"[:500],
+        })
+    return items, resp.status_code
+
+
 def fetch_source(source: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
-    """Fetch and parse one Pan-India or Global HTML source."""
+    """Fetch and parse one Pan-India or Global HTML/API source."""
     name = source["name"]
     url = source["url"]
     health: dict[str, Any] = {
@@ -456,19 +551,23 @@ def fetch_source(source: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str
 
     items: list[dict[str, Any]] = []
     try:
-        soup, status = _fetch_soup(url)
-        health["http_status"] = status
         parser_kind = source.get("parser", "generic")
-        if parser_kind == "jwebbinars":
-            items = _parse_jwebbinars(soup, source)
-        elif parser_kind == "gwosc":
-            items = _parse_gwosc(soup, source)
-        elif parser_kind == "hsf":
-            items = _parse_hsf(soup, source)
-        elif parser_kind == "iucaa_colloquia":
-            items = _parse_iucaa_colloquia(soup, source)
+        if parser_kind in {"inspire_india", "inspire_global"}:
+            items, status = _fetch_inspire(source, india_only=(parser_kind == "inspire_india"))
+            health["http_status"] = status
         else:
-            items = _parse_generic(soup, source)
+            soup, status = _fetch_soup(url)
+            health["http_status"] = status
+            if parser_kind == "jwebbinars":
+                items = _parse_jwebbinars(soup, source)
+            elif parser_kind == "gwosc":
+                items = _parse_gwosc(soup, source)
+            elif parser_kind == "hsf":
+                items = _parse_hsf(soup, source)
+            elif parser_kind == "iucaa_colloquia":
+                items = _parse_iucaa_colloquia(soup, source)
+            else:
+                items = _parse_generic(soup, source)
 
         health["status"] = "ok"
         health["count"] = len(items)

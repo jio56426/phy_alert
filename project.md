@@ -234,6 +234,8 @@ You are building this project **one atomic task at a time**. Follow these rules 
 * IUCAA Events & Outside-IUCAA: `https://www.iucaa.in/en/iucaa-events` and `https://www.iucaa.in/en/16-english`
 * Astronomical Society of India (ASI): `https://www.astron-soc.in/meetings` and `https://www.astron-soc.in/announcement`
 * ICTP Trieste (Public Events): `https://www.ictp.it/home/events`
+* RRI Bengaluru (Events): `https://www.rri.res.in/events`
+* INSPIRE-HEP Conferences API (India & Global): `https://inspirehep.net/api/conferences`
 * ARIES Aditya-L1 Support Cell: `https://al1ssc.aries.res.in/`
 * STScI JWebbinars: `https://www.stsci.edu/jwst/science-execution/jwebbinars`
 * LIGO GWOSC Workshops: `https://gwosc.org/workshops/`

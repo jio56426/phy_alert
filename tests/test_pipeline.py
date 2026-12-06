@@ -218,7 +218,7 @@ def test_classify_region_and_mode():
     assert "astrophysics" in res_wb["topics"]
 
 
-def test_classify_local_only_offline_rule():
+def test_classify_offline_all_regions_kept():
     offline_global = normalize_event({
         "title": "ICTP School on Cosmology",
         "url": "https://indico.ictp.it/event/1",
@@ -227,7 +227,10 @@ def test_classify_local_only_offline_rule():
         "mode": "offline",
         "region_bucket": "global",
     })
-    assert classify_event(offline_global) is None
+    res_global = classify_event(offline_global)
+    assert res_global is not None
+    assert res_global["mode"] == "offline"
+    assert res_global["region_bucket"] == "global"
 
     offline_india = normalize_event({
         "title": "IUCAA Workshop on Radio Astronomy",
@@ -237,7 +240,10 @@ def test_classify_local_only_offline_rule():
         "mode": "offline",
         "region_bucket": "india_other",
     })
-    assert classify_event(offline_india) is None
+    res_india = classify_event(offline_india)
+    assert res_india is not None
+    assert res_india["mode"] == "offline"
+    assert res_india["region_bucket"] == "india_other"
 
     offline_kolkata = normalize_event({
         "title": "SINP Workshop on Astroparticle Physics",

@@ -1,5 +1,39 @@
 [
   {
+    "id": "7acd9629b356da67",
+    "title": "The 7th Workshop on Extremely Precise Radial Velocities",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://eprv7.github.io",
+    "start_date": "2026-02-08",
+    "end_date": "2026-02-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "0a4311e753a66992",
+    "title": "Large-scale structure of the Universe: from galaxies to cosmology",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://excosm2027.ut.ee",
+    "start_date": "2026-02-17",
+    "end_date": "2026-02-17",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "ca062e18c09d76d1",
     "title": "Recent Trends in Condensed Matter Physics” on 19th February, 2026.",
     "source_name": "IACS Kolkata (Events)",
@@ -16,6 +50,22 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "14cf512844e43726",
+    "title": "Low-Metallicity ISM and Star Formation at All Redshifts",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://lowz-ism-sf27.sciencesconf.org",
+    "start_date": "2026-02-25",
+    "end_date": "2026-02-25",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "7f0bcd31ac4c008d",
@@ -107,6 +157,22 @@
     "first_seen_utc": "2026-12-05T13:01:49Z"
   },
   {
+    "id": "35afe5ff822aaee6",
+    "title": "ImBaSE2027: The Impact of Binaries on Stellar Evolution",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://meetings.iac.es/imbase2027",
+    "start_date": "2026-03-18",
+    "end_date": "2026-03-18",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "f0bec6a6e48414ea",
     "title": "47 - NIRCam and MIRI Calibration Update March 24, 2026",
     "source_name": "STScI JWebbinars",
@@ -161,6 +227,40 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "fca45ef7295780fd",
+    "title": "45th International Workshop on Bayesian Inference and Maximum Entropy Methods in Science and Engineering",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://indico.dzastro.de/e/maxent-2027",
+    "start_date": "2026-04-18",
+    "end_date": "2026-04-18",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "1f1712c96d55fc47",
+    "title": "Solvay-Torino XV Workshop on AGB Stars",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://fys.kuleuven.be/ster/events/conferences/2027/solvay-torino-workshop",
+    "start_date": "2026-04-18",
+    "end_date": "2026-04-18",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "9d8cfd4e930ffa1d",
     "title": "48 – NIRSpec and NIRISS Calibration Update April 22, 2026",
     "source_name": "STScI JWebbinars",
@@ -177,6 +277,300 @@
     ],
     "cost_hint": "free",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "ed9e7e2f22af02c0",
+    "title": "GW Open Data Workshop Study Hub",
+    "source_name": "IUCAA Events",
+    "source_tier": 2,
+    "url": "https://forms.gle/WxPHXkRCqFgYBc5t9",
+    "start_date": "2026-04-25",
+    "end_date": "2026-04-25",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "3f799e4fd02c9ddd",
+    "title": "Cosmology and galaxy astrophysics with simulations and machine learning 2027",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.simonsfoundation.org/event/cosmology-and-galaxy-astrophysics-with-simulations-and-machine-learning-2027",
+    "start_date": "2026-04-30",
+    "end_date": "2026-04-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "computing-ml"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "197807bca5a9f541",
+    "title": "Magnetism in Tassie: Magnetic fields in the diffuse and nearby universe with Faraday tomography",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://gmims.ok.ubc.ca/magnetism-tassie",
+    "start_date": "2026-05-04",
+    "end_date": "2026-05-04",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "42f7330334b2ba6d",
+    "title": "Finding the one: identifying the host of compact binary mergers",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1100",
+    "start_date": "2026-05-11",
+    "end_date": "2026-05-11",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "686369886eb69d9e",
+    "title": "Exploring the Restless Sky with the Next Generation of Wide-Field Observatories",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1101",
+    "start_date": "2026-05-12",
+    "end_date": "2026-05-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "e8e217901551d2dd",
+    "title": "From Gaia to GaiaNIR - Science from Precision Astrometry Across the Universe and Beyond the Extinction Barrier",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://conferences.uoa.gr/event/126",
+    "start_date": "2026-05-15",
+    "end_date": "2026-05-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "b51b85fd1ebefcf7",
+    "title": "Shanghai International Symposium on Relativistic Astrophysics",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://indico-tdli.sjtu.edu.cn/event/5006",
+    "start_date": "2026-05-21",
+    "end_date": "2026-05-21",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "0146bfa44b88baf4",
+    "title": "Look Beyond the Higgs Boson: Decoding the Invisible Universe using AI on a Chip",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1105",
+    "start_date": "2026-05-29",
+    "end_date": "2026-05-29",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "08fbca71d3dac3c6",
+    "title": "Unsheathing Zangetsu: The Blade-Like Galaxy Defying Evolution Models",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1104",
+    "start_date": "2026-06-01",
+    "end_date": "2026-06-01",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "91b7227c86969470",
+    "title": "The Enigma of black hole horizons",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1103",
+    "start_date": "2026-06-02",
+    "end_date": "2026-06-02",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "c4cb6109f6db520f",
+    "title": "Connecting the Little Red Dots",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://connect-the-dots.www3.mpia.de",
+    "start_date": "2026-06-05",
+    "end_date": "2026-06-05",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "7dc7c45511d02a83",
+    "title": "ALMA at 15 years: Science, Synergies, and the Road Ahead",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://2027alma.org",
+    "start_date": "2026-06-16",
+    "end_date": "2026-06-16",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "12bd8114794ba3c7",
+    "title": "GWTC-5.0: Population Properties of Merging Compact Binaries",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1107",
+    "start_date": "2026-06-17",
+    "end_date": "2026-06-17",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "b42cdc9368e48859",
+    "title": "Morphology in Motion: Linking Angular Momentum to Galactic Structure in the SAMI Galaxy Survey",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1106",
+    "start_date": "2026-06-18",
+    "end_date": "2026-06-18",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "856bb28e4ed569de",
+    "title": "Rubin Community Workshop 2027",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://rubinobservatory.org/for-scientists/events-deadlines/events-rcw",
+    "start_date": "2026-06-22",
+    "end_date": "2026-06-22",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "7b5664aa5bc139a5",
+    "title": "Black Hole Growth in the Early Universe",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1108",
+    "start_date": "2026-06-23",
+    "end_date": "2026-06-23",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "0c48421fbf0624f1",
+    "title": "Imaging spectroscopy reveals spike-like repeating radio burst pairs in the solar corona",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1110",
+    "start_date": "2026-06-24",
+    "end_date": "2026-06-24",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "quantum-condensed",
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
     "id": "384ad559c3e014b2",
@@ -197,6 +591,151 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "381049b3dfeec017",
+    "title": "Exploring the hot and energetic universe from the ground and the sky",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1109",
+    "start_date": "2026-06-25",
+    "end_date": "2026-06-25",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "dbeba94f87b4a2b9",
+    "title": "AGN Jets from Gamsberg to the Multi-Messenger Frontier",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://indico.global/event/18038/overview",
+    "start_date": "2026-06-26",
+    "end_date": "2026-06-26",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "b5afd9784f2d5a43",
+    "title": "Break-Game-Set: Settling the long-standing debate on the disk evolution mechanisms and their impact on planet formation",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://tinyurl.com/bgss2027",
+    "start_date": "2026-06-26",
+    "end_date": "2026-06-26",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "64c342b0d572b8c0",
+    "title": "The Galactic Journey of the Solar System: Astronomical, Geological, and Paleo-Climatological Perspectives",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.munich-iapbp.de/activities/activities-2027/solar-system",
+    "start_date": "2026-06-26",
+    "end_date": "2026-06-26",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "high-energy-physics",
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "d61600f55ab7c8d9",
+    "title": "RR Lyrae and Cepheid Stars 2026: The Rubin Era",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://noirlab.edu/science/events/websites/rrl-cep-2026",
+    "start_date": "2026-07-01",
+    "end_date": "2026-07-01",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "a21ded4c922229b5",
+    "title": "SDSS+JWST Census of Stellar and Nebular Dust Attenuation at z~0-7",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1114",
+    "start_date": "2026-07-01",
+    "end_date": "2026-07-01",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "1d04e80a6e6c3c94",
+    "title": "IAU Symposium 414: High-z Galaxies and Black Holes: The JWST/ALMA/GRAVITY Frontier",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "http://www.iaus414patagonia.cl",
+    "start_date": "2026-07-06",
+    "end_date": "2026-07-06",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "6bb7abe9222016b6",
+    "title": "Star formation in the Aegean: From Clouds to Protostars",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://derekfest.wordpress.com",
+    "start_date": "2026-07-06",
+    "end_date": "2026-07-06",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "65b22e3adb297454",
     "title": "50 - Hands-on Demo, Viewing, and Analyzing JWST Data with Jdaviz 5.0 July 7, 2026",
     "source_name": "STScI JWebbinars",
@@ -213,6 +752,459 @@
     ],
     "cost_hint": "free",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "702fa1916fb35f91",
+    "title": "COSMOGOLD IAP 2026",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://indico.iap.fr/e/cosmogold2026",
+    "start_date": "2026-07-07",
+    "end_date": "2026-07-07",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "d5d12c6ef2b4ee5b",
+    "title": "Identifying the Host Galaxies of Binary Black Hole Mergers in the Era of Next-Generation Gravitational Wave Detectors",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1111",
+    "start_date": "2026-07-07",
+    "end_date": "2026-07-07",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics",
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "f695c58135c42671",
+    "title": "Eccentricity as a signature of hierarchical subsolar-mass mergers in collapsar disks",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1115",
+    "start_date": "2026-07-08",
+    "end_date": "2026-07-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "b58353de06e6cd0f",
+    "title": "Gravitational-Wave Instrumentation Workshop, Summer Edition",
+    "source_name": "IUCAA Events",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/ws/~GWIWSE-2026",
+    "start_date": "2026-07-10",
+    "end_date": "2026-07-10",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "fdd03fff95241127",
+    "title": "IAU Symposium 418: Planet Formation in the ALMA, JWST and ELT Era",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://iaus418.fisica.unimi.it",
+    "start_date": "2026-07-13",
+    "end_date": "2026-07-13",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "ed9c4133ad1706c9",
+    "title": "Towards Advanced LIGOs full astrophysical sensitivity",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1112",
+    "start_date": "2026-07-14",
+    "end_date": "2026-07-14",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "64114e4c91999bf5",
+    "title": "Circumgalactic Medium as a Laboratory to Study Galaxy Evolution",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1113",
+    "start_date": "2026-07-16",
+    "end_date": "2026-07-16",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "4478d82fdb15f064",
+    "title": "Linking long-term switchback variability at 1 au to solar-surface mechanisms: A 27-year statistical study",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1118",
+    "start_date": "2026-07-22",
+    "end_date": "2026-07-22",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "fac67ac6c34229d6",
+    "title": "Shock Induced Chemical Evolution of Lunar Analogues",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1116",
+    "start_date": "2026-07-23",
+    "end_date": "2026-07-23",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "79df471a4e0815ff",
+    "title": "Massive Black Holes in the First Billion Years II",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.ucc.ie/en/astro/mbhconference2",
+    "start_date": "2026-07-27",
+    "end_date": "2026-07-27",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "500d4463697192fd",
+    "title": "The PeV photons from Cyg X-3",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1120",
+    "start_date": "2026-07-27",
+    "end_date": "2026-07-27",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "47b9a1a2bf1b856c",
+    "title": "Galactic Gastronomy: Blueberries and Green Peas as local analogues of the First Galaxies",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1117",
+    "start_date": "2026-07-28",
+    "end_date": "2026-07-28",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "bf2620e5856a7002",
+    "title": "Southern massive stars at high angular resolution: WR 25 is a massive hierarchical triple system",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1121",
+    "start_date": "2026-07-29",
+    "end_date": "2026-07-29",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "3b97dea3437fd765",
+    "title": "2027 Sagan Summer Workshop - Exoplanet Masses: In the Era of Gaia and Extreme Precision Radial Velocities",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://nexsci.caltech.edu/workshop/2027",
+    "start_date": "2026-07-30",
+    "end_date": "2026-07-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "b40b5db95381aca8",
+    "title": "Microlensing Detection of Exoplanets and Black Holes with the Roman Space Telescope and Synergies with Euclid Bulge Survey",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1119",
+    "start_date": "2026-07-30",
+    "end_date": "2026-07-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics",
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "21b74b6513ee4e60",
+    "title": "XRISM 2027: 2nd International Conference",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://sites.lsa.umich.edu/xrism2027",
+    "start_date": "2026-07-30",
+    "end_date": "2026-07-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "12dc69f9d0ce81e4",
+    "title": "Cosmological Signals from the Dark Ages to the Present",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "http://wise-obs.tau.ac.il/~barkana/darkages.html",
+    "start_date": "2026-08-02",
+    "end_date": "2026-08-02",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "97feb8ef1d4580e7",
+    "title": "Unveiling the Universe in the JWST Era - A COSPAR Capacity Building Workshop",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://colombianjwstworks.wixsite.com/macondo-cospar",
+    "start_date": "2026-08-02",
+    "end_date": "2026-08-02",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "2d0f609d65a98aad",
+    "title": "The unexpected majority: products of stellar mergers and their dominance among evolved massive-star populations across cosmic time",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1122",
+    "start_date": "2026-08-04",
+    "end_date": "2026-08-04",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "7ec7541980f51e11",
+    "title": "Before its time: A remarkably evolved protocluster core at z = 7.88",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1123",
+    "start_date": "2026-08-05",
+    "end_date": "2026-08-05",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "a2817b11d1ec7265",
+    "title": "Simulation-Driven Cosmology and Large-Scale Structure: Emulators, Fields, and Galaxy Catalogs",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://web.gravity.sjtu.edu.cn/event/12",
+    "start_date": "2026-08-05",
+    "end_date": "2026-08-05",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "computing-ml"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "df2a0e1211a24970",
+    "title": "Building Smarter, Safer Aerospace Technologies with Nanoscale Materials",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1124",
+    "start_date": "2026-08-06",
+    "end_date": "2026-08-06",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "ff816bee4766e1a5",
+    "title": "30 Years of STIS and the Future of UV Astronomy",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.stsci.edu/events/stis30workshop",
+    "start_date": "2026-08-10",
+    "end_date": "2026-08-10",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "109aec5b8c3c8f25",
+    "title": "4th NewAthena conference",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://newathena.avcr.cz",
+    "start_date": "2026-08-10",
+    "end_date": "2026-08-10",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "ef900f22e72ffe7b",
+    "title": "Celebrating Georges Lemaître groundbreaking contributions to cosmology and modern science",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://indico.hpc.uevora.pt/event/188",
+    "start_date": "2026-08-10",
+    "end_date": "2026-08-10",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "computing-ml"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "bf43febb515da9ac",
+    "title": "SKA Regional Centres: Preparing for Scientific Discovery",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://indico.hpc.uevora.pt/event/189",
+    "start_date": "2026-08-10",
+    "end_date": "2026-08-10",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "computing-ml"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "f436579812b1c3ac",
@@ -269,6 +1261,24 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "d95c4eca745494da",
+    "title": "Tidal Love Numbers of Black Holes",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1126",
+    "start_date": "2026-08-12",
+    "end_date": "2026-08-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
     "id": "42ed44487f7b234b",
     "title": "Gravitational Waves from Mergers as a Probe of Particle Dark Matter",
     "source_name": "IACS Kolkata (Seminars)",
@@ -304,6 +1314,94 @@
     "first_seen_utc": "2026-12-05T12:36:06Z"
   },
   {
+    "id": "6dd805fd2a23f286",
+    "title": "12th Annual Science at Low Frequencies (SALF XII) conference - 2026",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://salfconference.org",
+    "start_date": "2026-08-15",
+    "end_date": "2026-08-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "f904b23de430b133",
+    "title": "ASC 2027: From the sonata of Kepler and TESS to the symphony of future missions",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://cadiz-meeting2027.ugr.es",
+    "start_date": "2026-08-15",
+    "end_date": "2026-08-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "956419c2b0f08fd8",
+    "title": "Lighting up the Dark — Understanding Dark Matter from Particles to Galaxies",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.sexten-cfa.eu/event/lud27",
+    "start_date": "2026-08-15",
+    "end_date": "2026-08-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "6dd8ab04b6d0c601",
+    "title": "Probing the cosmos with white dwarf binaries",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.eso.org/sci/meetings/2027/whitedwarfbinaries.html",
+    "start_date": "2026-08-15",
+    "end_date": "2026-08-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "6cc41003827e081d",
+    "title": "eSPACE 2027: International Conference on Astrophysics, Space Science and Converging Disciplines",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.e-space2027.com",
+    "start_date": "2026-08-15",
+    "end_date": "2026-08-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "1e0fbaff4749942d",
     "title": "An Introduction to Generalized Symmetries in Quantum Field Theory",
     "source_name": "IACS Kolkata (Seminars)",
@@ -321,6 +1419,25 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "c81574968522523c",
+    "title": "Cosmology in an extended parameter space: new constraints on dark energy and neutrino masses with DESI BAO",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1127",
+    "start_date": "2026-08-18",
+    "end_date": "2026-08-18",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics",
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
     "id": "b29b1d917cbddaa2",
@@ -341,6 +1458,40 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "2535d1a37f2e4a7c",
+    "title": "Little Red Dots: An Abundant Population of Faint Active Galactic Nuclei at z~5 Revealed by the EIGER and FRESCO JWST Surveys",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1128",
+    "start_date": "2026-08-19",
+    "end_date": "2026-08-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "d087d6a9c2bf62c6",
+    "title": "Stellar Ages as Cosmic Clocks: From the Milky Way to the Universe",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://benasque.org/2027stellar",
+    "start_date": "2026-08-19",
+    "end_date": "2026-08-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "4174f063a51cd926",
     "title": "Supersymmetry and Attractors in N=4 supergravity: Superconformal Approach",
     "source_name": "IACS Kolkata (Seminars)",
@@ -357,6 +1508,25 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "b58751e0af31ec9b",
+    "title": "The Super Conference: Super-Eddington Accretion onto Super-Massive Black Holes",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.sexten-cfa.eu/event/scon27",
+    "start_date": "2026-08-19",
+    "end_date": "2026-08-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "23bca6a9878dec49",
@@ -377,6 +1547,24 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "a3d336422dfbd0c6",
+    "title": "International Astronomical Union: Pioneering Research, Inspiring People, Transforming Society",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1125",
+    "start_date": "2026-08-20",
+    "end_date": "2026-08-20",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
     "id": "d4e913107550add9",
     "title": "Refractive neutrino masses in the solar DM halo: Can the dark-LMA solution be revived?",
     "source_name": "IACS Kolkata (Seminars)",
@@ -394,6 +1582,24 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "40dfabb4f825fa1a",
+    "title": "Quenched, or just Napping? Mass Assembly in Post-Starburst Galaxies at Cosmic Dawn with JWST",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1129",
+    "start_date": "2026-08-25",
+    "end_date": "2026-08-25",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
     "id": "38b502a7ac196f0f",
@@ -451,6 +1657,76 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "894171cae4a07db2",
+    "title": "Modeling the matter under extreme magnetic fields",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1130",
+    "start_date": "2026-08-27",
+    "end_date": "2026-08-27",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "21d54897ac1715a2",
+    "title": "Deepdish-Baguette: Stars, Black Holes, and Feedback From Cosmic Dawn to Cosmic Noon",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://deepdish-baguette.com",
+    "start_date": "2026-08-31",
+    "end_date": "2026-08-31",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "bd4828824ceab34f",
+    "title": "Supernovae near and far, celebrating the achievements of Brian Schmidt and the 40th anniversary of SN1987A",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.mso.anu.edu.au/supernovae-near-and-far",
+    "start_date": "2026-08-31",
+    "end_date": "2026-08-31",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "e8fcc30550d87d03",
+    "title": "Texas Down Under: 34th Texas Symposium on Relativistic Astrophysics",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.ozgrav.org/34th-texas-symposium",
+    "start_date": "2026-08-31",
+    "end_date": "2026-08-31",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "fee0d387e702a783",
     "title": "Detecting and Localizing Gravitational-Wave Sources, in Present and Next Generation of Ground-based Detectors",
     "source_name": "IACS Kolkata (Seminars)",
@@ -469,6 +1745,143 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "f4c68fac93faa015",
+    "title": "Limits on the number of spacetime dimensions from GW170817",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1131",
+    "start_date": "2026-09-02",
+    "end_date": "2026-09-02",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "2a21fbd2193e40a2",
+    "title": "Dense Compact Star Clusters in the Early Universe",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1132",
+    "start_date": "2026-09-03",
+    "end_date": "2026-09-03",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "0cedd527b68226ca",
+    "title": "Forging Light: Interpreting Observations of High-Redshift Galaxies with Theoretical Models and Simulations",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.forging-light.com",
+    "start_date": "2026-09-08",
+    "end_date": "2026-09-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "computing-ml"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "d1f57eb5d3d4dfc5",
+    "title": "Fundamental Physics from the Primordial Era with Galaxy Surveys (Aspen Winter Conference 2027)",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://aspenphys.org/winter-conferences",
+    "start_date": "2026-09-08",
+    "end_date": "2026-09-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "5a49e991b6b4600f",
+    "title": "Mapping the X-ray Sky: Survey Science with XMM-Newton and SVOM mission",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1133",
+    "start_date": "2026-09-08",
+    "end_date": "2026-09-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "f18fe2dd7d145e87",
+    "title": "Rogue Worlds 3",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://rogueworldsconference.github.io",
+    "start_date": "2026-09-08",
+    "end_date": "2026-09-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "3f03116dea953d8d",
+    "title": "The Threshold of Galaxy Formation: A Tinsley Workshop",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://tinsleyworkshop.yale.edu",
+    "start_date": "2026-09-08",
+    "end_date": "2026-09-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "2ccc48239e06f78c",
+    "title": "Toward Sub-micro-arcsecond Astrometry: Scientific Opportunities and Measurement Pathways",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://conf.koushare.com/conf/casfis-smastro2026",
+    "start_date": "2026-09-08",
+    "end_date": "2026-09-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "6f6bc2e1d493720c",
     "title": "Quarkonia Production in Modified NRQCD",
     "source_name": "IACS Kolkata (Seminars)",
@@ -485,6 +1898,131 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "c3bfb1ad0ce99a9a",
+    "title": "Understanding AGN feedback via spatially-resolved spectroscopy: Winds, Molecular gas and star formation",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1134",
+    "start_date": "2026-09-10",
+    "end_date": "2026-09-10",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "fc77de66dfa8ad61",
+    "title": "Saas Fee Advanced Doctoral Workshop 2027: From Astrophysics to Particle Physics: Cold Dark Matter and Beyond.",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://saasfee2027.ch",
+    "start_date": "2026-09-12",
+    "end_date": "2026-09-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "3d9713638f4fce40",
+    "title": "Continuous Gravitational Waves 2026 Workshop",
+    "source_name": "IUCAA Events",
+    "source_tier": 2,
+    "url": "https://jaspermartins.github.io/cw-satellite-workshop-2026-iucaa",
+    "start_date": "2026-09-14",
+    "end_date": "2026-09-18",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "gravitational-waves",
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "4b88b38dbb76431c",
+    "title": "Bulges and Nuclear Discs in Nearby Galaxies: Bar-Driven Secular Evolution Across Morphologies and Environments",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1135",
+    "start_date": "2026-09-22",
+    "end_date": "2026-09-22",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics",
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "0f478478ad39f7ae",
+    "title": "ML4GW+Controls Workshop @ LVK",
+    "source_name": "IUCAA Events",
+    "source_tier": 2,
+    "url": "https://ml4gw.github.io/iucaa-workshop-2026",
+    "start_date": "2026-09-25",
+    "end_date": "2026-09-25",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "e4a30ab1573fcbf8",
+    "title": "Registration deadline for the XPOCO Conference has been extended till 27th Sep 2026",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1122",
+    "start_date": "2026-09-27",
+    "end_date": "2026-09-27",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "9e5d500aa3e4231b",
+    "title": "Astronomical Data Analysis Software & Systems 2027",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.adass2027.org",
+    "start_date": "2026-09-28",
+    "end_date": "2026-09-28",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "computing-ml"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "04755dee13ac841b",
     "title": "Atomically Engineered Interfaces for CMOS and Beyond-CMOS Devices",
     "source_name": "IACS Kolkata (Seminars)",
@@ -499,6 +2037,260 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "3d13ed92b25934ad",
+    "title": "Few-body dynamics as a gravitational-wave merger channel: The role of binary-single encounters",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://ras.ac.uk/events-and-meetings/ras-meetings/few-body-dynamics-gravitational-wave-mergers-channel-role-binary",
+    "start_date": "2026-09-28",
+    "end_date": "2026-09-28",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "aca3311e5df7cfdf",
+    "title": "Forming Stars in Cardiff",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://sites.google.com/view/formingstarsincardiff/home",
+    "start_date": "2026-09-28",
+    "end_date": "2026-09-28",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "12a30806380a2b6d",
+    "title": "A Multi-wavelength View of X-ray Binaries: Disks, Jets, and Bursts",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1136",
+    "start_date": "2026-09-29",
+    "end_date": "2026-09-29",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "1b379dd8e8873fdd",
+    "title": "S3 Seminar: Investigating the performance of the stereoscopic disambiguation method under various observational configurations (Xiang Li)",
+    "source_name": "MPS Solar System Seminars (RSS)",
+    "source_tier": 1,
+    "url": "https://www.mps.mpg.de/events/46735/3974399",
+    "start_date": "2026-09-29",
+    "end_date": "2026-09-29",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "382b6ea50454a849",
+    "title": "An alien called the Oosterhoff dichotomy?",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1137",
+    "start_date": "2026-09-30",
+    "end_date": "2026-09-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "d911548bff57d93d",
+    "title": "Probing Dark Matter with Innovations in Stellar and Galactic Dynamics",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.kitp.ucsb.edu/activities/DMPROBES27",
+    "start_date": "2026-10-02",
+    "end_date": "2026-10-02",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "8e267032a3153d58",
+    "title": "When galaxies meet: zooming into the multi-scale physics of interaction and mergers across cosmic time (GALMEET)",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.eso.org/sci/meetings/2027/galmeet.html",
+    "start_date": "2026-10-02",
+    "end_date": "2026-10-02",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "ca5e1695ed811dd0",
+    "title": "DYNAMIX II -- Dissipation Yields Novel Astrophysical Mechanisms, Interactions, and eXtreme phenomena",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://dynamix.site.ox.ac.uk",
+    "start_date": "2026-10-05",
+    "end_date": "2026-10-05",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "ab9121bca87632f8",
+    "title": "From gas accretion to the multiphase ISM: How Stars form in Galaxies",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.sexten-cfa.eu/event/hsg27",
+    "start_date": "2026-10-05",
+    "end_date": "2026-10-05",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "a64f9641a919cfce",
+    "title": "Cosmic rays in the molecular interstellar medium",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://indico.cenide.de/e/crismchem2027",
+    "start_date": "2026-10-06",
+    "end_date": "2026-10-06",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "a54a132581164ea5",
+    "title": "Cosmology on the steep rise",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.sexten-cfa.eu/event/csr27",
+    "start_date": "2026-10-06",
+    "end_date": "2026-10-06",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "e50e6b721a51af23",
+    "title": "GBO/NRAO Single Dish Radio Astronomy Summer School",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://greenbankobservatory.org/events/2027-sdss",
+    "start_date": "2026-10-06",
+    "end_date": "2026-10-06",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "f128d9dacf6f9ec5",
+    "title": "Navigating Galaxies: Structure And Feedback Across Environments",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://meetings.iac.es/NavigatingGalaxies27",
+    "start_date": "2026-10-06",
+    "end_date": "2026-10-06",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "abb1c4ca3a0a7b9f",
+    "title": "Strong Lensing in the Next Decade: New Surveys, New Sources, New Science",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://web.gravity.sjtu.edu.cn/e/stronglens2027",
+    "start_date": "2026-10-06",
+    "end_date": "2026-10-06",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "329557ea81f99c9d",
+    "title": "FRB 2027 - Celebrating 20 years of FRBs",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://indico.ict.inaf.it/e/frb2027",
+    "start_date": "2026-10-07",
+    "end_date": "2026-10-07",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "ef826e2291fe7a2f",
@@ -520,6 +2312,43 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "909c7d9a101a8028",
+    "title": "Sources of Hard Ionizing Radiation in Starburst Galaxies",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://aspenphys.org/summer-workshops",
+    "start_date": "2026-10-07",
+    "end_date": "2026-10-07",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "5a27801565ed3abd",
+    "title": "Bridging Scales at Cosmic Dawn and Reionization: Stars, Galaxies, Black Holes and the Intergalactic Medium",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.ast.cam.ac.uk/events/bridging-scales",
+    "start_date": "2026-10-08",
+    "end_date": "2026-10-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "5cd0ab4a82402e71",
     "title": "Cavity-induced localization and entanglement dynamics of ultracold atoms",
     "source_name": "IACS Kolkata (Seminars)",
@@ -536,6 +2365,40 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "b4cf744b84ef9943",
+    "title": "Les Houches school of physics \"Numerical astrophysical fluid dynamics at the Exascale era\"",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://exastro2027.sciencesconf.org",
+    "start_date": "2026-10-08",
+    "end_date": "2026-10-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "6615080d4c6b40e5",
+    "title": "Exploring the Dark Side of the Universe (6th edition)",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://indico.cern.ch/event/1561485",
+    "start_date": "2026-10-09",
+    "end_date": "2026-10-09",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "f77757653baf7306",
@@ -556,6 +2419,24 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "03ae96654e49caea",
+    "title": "WST UK Community Workshop",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://indico.ast.cam.ac.uk/event/11",
+    "start_date": "2026-10-09",
+    "end_date": "2026-10-09",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "6695e1564e35d20e",
     "title": "When Earth Turns: Fast Inference for Day-Long Gravitational-Wave Signals",
     "source_name": "IACS Kolkata (Seminars)",
@@ -572,6 +2453,94 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "bc3deed78eb9b398",
+    "title": "CL2027: Panoramic Views of Galaxy Cluster Assembly",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://sites.google.com/view/cl2027tohoku",
+    "start_date": "2026-10-13",
+    "end_date": "2026-10-13",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "5242da02afe40c5c",
+    "title": "Environment matters: Star Formation with APEX and Beyond",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://indico.mpifr-bonn.mpg.de/e/APEX2027",
+    "start_date": "2026-10-13",
+    "end_date": "2026-10-13",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "13280dc0ab1c20d5",
+    "title": "High Resolution Spectroscopy - Towards the Extremely Large Telescopes",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://meetings.iac.es/HRS2027",
+    "start_date": "2026-10-13",
+    "end_date": "2026-10-13",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "quantum-condensed",
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "0e75026af0d56063",
+    "title": "PGS: The role of fragmentation in close-in planet formation around late M dwarfs (Mariana Sanchez)",
+    "source_name": "MPS Solar System Seminars (RSS)",
+    "source_tier": 1,
+    "url": "https://www.mps.mpg.de/events/47021/3974399",
+    "start_date": "2026-10-13",
+    "end_date": "2026-10-13",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "f2c9a0c24990fd9d",
+    "title": "4th Gravitational Wave School",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://indico.global/event/17396",
+    "start_date": "2026-10-14",
+    "end_date": "2026-10-14",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "d8a7cdabbb58b6b1",
@@ -592,6 +2561,124 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "ad70536b85ec41fa",
+    "title": "The 2nd Milne Centre Winter Workshop on Stellar, Galactic and Extragalactic Astrophysics",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.milne.hull.ac.uk/milne-workshop-2",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "10b9ccdc51ddb569",
+    "title": "TESS Science Conference IV (TSC4)",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://tsc.mit.edu/2027",
+    "start_date": "2026-10-18",
+    "end_date": "2026-10-18",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "fb49fb45f8a316eb",
+    "title": "Vasto Accretion Meeting 2027: Active Galactic Nuclei",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://astro.dur.ac.uk/conferences/vam2027/agn",
+    "start_date": "2026-10-18",
+    "end_date": "2026-10-18",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "f333badf8b57a377",
+    "title": "Vasto Accretion Meeting 2027: Stellar mass compact objects",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://astro.dur.ac.uk/conferences/vam2027/binaries",
+    "start_date": "2026-10-18",
+    "end_date": "2026-10-18",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "abbfad4b18d095d3",
+    "title": "HAA meetings testing",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://example.com/link1",
+    "start_date": "2026-10-19",
+    "end_date": "2026-10-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "2a4f764bd4785b2a",
+    "title": "HWO 2027 Science Meeting",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://conference.ipac.caltech.edu/hwo2027",
+    "start_date": "2026-10-19",
+    "end_date": "2026-10-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "e4959ffa9e5d2290",
+    "title": "THE 13th INTERNATIONAL Meeting on Hot Subdwarf Stars & Related Objects",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://sdob13.tls-tautenburg.de",
+    "start_date": "2026-10-19",
+    "end_date": "2026-10-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "0a0cd5b175ecce84",
     "title": "CASCA 2027",
     "source_name": "CADC Astronomy Meetings (RSS)",
@@ -604,6 +2691,94 @@
     "region_bucket": "global",
     "location_text": "",
     "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "acd1e39ebe8f9be5",
+    "title": "RiekeFest: The Growth of Infrared Astronomy and Active Galaxies from the Galactic Center to the Edge of the Universe",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://fenrir.as.arizona.edu/riekefest",
+    "start_date": "2026-10-20",
+    "end_date": "2026-10-20",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "b9bbe152cbabf41b",
+    "title": "ngVLA High-resolution Frontier Workshop: Pulsars, Dynamic Universe, and Precision Astrometry",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://science.nrao.edu/science/meetings/2027/ngvla-high-resolution-frontier",
+    "start_date": "2026-10-20",
+    "end_date": "2026-10-20",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "3918e424bebddcd1",
+    "title": "Expanding Horizons in high angular resolution astronomy: Shaping the future of optical interferometry in Europe",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://sites.google.com/inaf.it/interferometry-florence-2027/home",
+    "start_date": "2026-10-22",
+    "end_date": "2026-10-22",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "8fbf1acdb04d4dad",
+    "title": "Galaxy Groups as Laboratories of Structure Formation: New Insights and Challenges",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.sexten-cfa.eu/event/ggl27",
+    "start_date": "2026-10-22",
+    "end_date": "2026-10-22",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "47228d69fbe907e3",
+    "title": "The right of seeing the stars: Toward sustainable astronomy in 2050",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.eso.org/sci/meetings/2027/sustainableastronomy.html",
+    "start_date": "2026-10-23",
+    "end_date": "2026-10-23",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
@@ -624,6 +2799,24 @@
     "first_seen_utc": "2026-12-05T12:36:06Z"
   },
   {
+    "id": "e407104b075efe15",
+    "title": "2027 Michigan Cosmology Summer School",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://huterer.github.io/cosmology-school-2027",
+    "start_date": "2026-10-27",
+    "end_date": "2026-10-27",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "1ab23e91dc3ba904",
     "title": "JSTUC Community Forum 3 October 28, 2026",
     "source_name": "STScI JWebbinars",
@@ -642,6 +2835,42 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "2146d724633b302e",
+    "title": "Observing and Simulating Galaxy Evolution in the Era of JWST",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.astro.uzh.ch/ascona2027",
+    "start_date": "2026-10-28",
+    "end_date": "2026-10-28",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "1b47bc2e2de650c0",
+    "title": "The Roadmap to Planets: physical processes across evolutionary stages in star and planet formation",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://sites.google.com/view/theroadmaptoplanets/home-page",
+    "start_date": "2026-10-28",
+    "end_date": "2026-10-28",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "441da0cd2a14b41e",
     "title": "Flat bands from graph topology – a new platform to unify strongly correlated superconductivity",
     "source_name": "IACS Kolkata (Seminars)",
@@ -658,6 +2887,88 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "ccf33e8e22f67ce8",
+    "title": "Scientific Writing for Young Astronomers (SWYA) School",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.swya.org",
+    "start_date": "2026-10-30",
+    "end_date": "2026-10-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "71db9b4931c701cc",
+    "title": "Exploring Cosmic Ecosystems: New Frontiers in Survey Astrophysics",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://conference.ipac.caltech.edu/astrosurveys2027",
+    "start_date": "2026-11-03",
+    "end_date": "2026-11-03",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "983568335fbe1ce1",
+    "title": "Exploring the Universe across Space and Time - Celebrating the 100th General Assembly of the German Astronomical Society",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://ag2027.astronomische-gesellschaft.de",
+    "start_date": "2026-11-03",
+    "end_date": "2026-11-03",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "0080e2af63c79b2a",
+    "title": "FornaX collaboration meeting 2027",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://cosmostat.github.io/fornaX_2027",
+    "start_date": "2026-11-03",
+    "end_date": "2026-11-03",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "2544372c14cf3616",
+    "title": "Multiphase Outflows 2027: Stellar Feedback and the Driving of Multiphase Galactic Winds",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://multiphaseoutflows.pages.mpcdf.de",
+    "start_date": "2026-11-03",
+    "end_date": "2026-11-03",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "f58abfd0120b5058",
@@ -679,6 +2990,90 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "ee8923df899c4ba2",
+    "title": "SIDM Donostia 2027: Dark Matter Dynamics Across Cosmic Epochs",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://sidm-donostia-2027.dipc.org",
+    "start_date": "2026-11-04",
+    "end_date": "2026-11-04",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "1849d73b5c179116",
+    "title": "33rd International Astronomical Union General Assembly",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://iaurome2027.org",
+    "start_date": "2026-11-06",
+    "end_date": "2026-11-06",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "8793bd83c2b1980c",
+    "title": "Frontiers in Baryonic Halos: New Insights into the resolved circumgalactic medium and faint stellar halos",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://halos2027.github.io",
+    "start_date": "2026-11-12",
+    "end_date": "2026-11-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "3d9129169304f3c9",
+    "title": "Nordic Winter School on Black Holes and Gravitational Waves",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://nordicwinterschool.org",
+    "start_date": "2026-11-12",
+    "end_date": "2026-11-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "ae54f6576f8b1f76",
+    "title": "BINA seminar on 13th November 2026",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1162",
+    "start_date": "2026-11-13",
+    "end_date": "2026-11-13",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "553adec25d734eef",
     "title": "IceCube: An Extraordinary Detector for the High-Energy Universe",
     "source_name": "IACS Kolkata (Seminars)",
@@ -695,6 +3090,62 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "4839280acb06ecfb",
+    "title": "Cosmology on Safari 2027",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://cosmosafari.co.za",
+    "start_date": "2026-11-17",
+    "end_date": "2026-11-17",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "af03a39a3484d440",
+    "title": "Physics of Disk Migration",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://users.flatironinstitute.org/~parmitage/CCA_Disk_Migration_Workshop2027.html",
+    "start_date": "2026-11-17",
+    "end_date": "2026-11-17",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "gravitational-waves"
+    ],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "9d6b28cf9be00831",
+    "title": "Unveiling the Particle Nature of the Dark Universe with Radio Astronomy",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://greenbankobservatory.org/events/dark-energy-workshop",
+    "start_date": "2026-11-17",
+    "end_date": "2026-11-17",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "edb7c10037fbf522",
@@ -734,6 +3185,40 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "32a6ec8e0db4ff12",
+    "title": "887th Wilhelm and Else Heraeus Seminar on Neutron Stars & Pulsars: From Ultra-Dense Matter to Multi-Wavelength Radiation",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://projects.mpe.mpg.de/heg/887-heraeus-seminar",
+    "start_date": "2026-11-19",
+    "end_date": "2026-11-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "56f7573b4996e342",
+    "title": "Learning from the Accretors: Clues to the Physics of Binary Mass Transfer",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1138",
+    "start_date": "2026-11-19",
+    "end_date": "2026-11-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
     "id": "e5c78cecae23aca5",
     "title": "Towards a Parke–Taylor Analogue in AdS/dS",
     "source_name": "IACS Kolkata (Seminars)",
@@ -750,6 +3235,281 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "d33fe1bb675b1ff0",
+    "title": "The ngVLA Science Frontier: Planets, Galaxies, and Everything in Between and Beyond",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://indico.ict.inaf.it/event/3746",
+    "start_date": "2026-11-24",
+    "end_date": "2026-11-24",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "73d8c7248f799228",
+    "title": "LISA Workshop in Melbourne",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.ozgrav.org/events/lisa-workshop-2027",
+    "start_date": "2026-11-28",
+    "end_date": "2026-11-28",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "777c1f6163b6af25",
+    "title": "Building Bridges Between Massive Stars and Supernovae",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://forms.gle/oBEHrJT1VeUimAi27",
+    "start_date": "2026-11-30",
+    "end_date": "2026-11-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "2323a7e8fc2bb0bb",
+    "title": "S3 Seminar: Investigating high-speed outflows from a coronal hole with UV spectroscopy (Mario Roco Moraleda)",
+    "source_name": "MPS Solar System Seminars (RSS)",
+    "source_tier": 1,
+    "url": "https://www.mps.mpg.de/events/46736/3974399",
+    "start_date": "2026-11-30",
+    "end_date": "2026-11-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "0292ab79278d4ede",
+    "title": "S3 Seminar: Tracing Stellar Activity in PLATO Stars with High-Resolution Spectroscopy (Lisa-Marie Beckmann)",
+    "source_name": "MPS Solar System Seminars (RSS)",
+    "source_tier": 1,
+    "url": "https://www.mps.mpg.de/events/46734/3974399",
+    "start_date": "2026-11-30",
+    "end_date": "2026-11-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "78d6cd368004baba",
+    "title": "10 Years of GRAVITY at VLTI",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.eso.org/sci/meetings/2027/GRAVITY10.html",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-01",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "4c0a214194c8e54b",
+    "title": "COST Action PLANETS - \"The Birth of Solar Systems\" - Wrap-up Meeting",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://sites.google.com/view/planets-wrap-up-meeting",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-01",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "b4af35d773b8665e",
+    "title": "Escape of Lyman radiation from galactic labyrinths",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://photonescape.org",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-01",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "a3c220faa28bcfb7",
+    "title": "Potsdam Thinkshop: Clouds over the Havel (XMC-IV)",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://meetings.aip.de/e/thinkshop-magellanic-clouds",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-01",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "17f1044b07dcabcb",
+    "title": "Stellar Substructure in the Milky Way across Time",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.eso.org/sci/meetings/2027/StellarSubstructure.html",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-01",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "99bb9a0c3d1388ef",
+    "title": "Weaving the Cosmic Web: Large-Scale Structure and Galaxy Formation at High Redshift",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.eso.org/sci/meetings/2027/WeavingtheCosmicWeb.html",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-01",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "a65dc912aad162de",
+    "title": "Southern Regional Astronomy Meeting (RAM XII) - Abstract submission deadline extended upto 2nd Dec 2026",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1179",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-02",
+    "registration_deadline": "2026-12-02",
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "e77363567f127ace",
+    "title": "Testing Gravity 2027",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://www.sfu.ca/physics/cosmology/TestingGravity2027",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-02",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "48cf571c2eff0a62",
+    "title": "The hot gas in and around galaxies",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1139",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-03",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "efbf6225df34e09c",
+    "title": "eROSITA Science and Data Analysis Workshop on 3-4 Dec 2026",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1125",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-04",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "9cbfb1a4dd01588c",
+    "title": "ACME Optical Instrumentation School",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://acme-instru.sciencesconf.org",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-04",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "cf096f9d748999d3",
@@ -770,6 +3530,40 @@
     "first_seen_utc": "2026-12-04T16:26:54Z"
   },
   {
+    "id": "08255ebdee6325d6",
+    "title": "PGS: Forming the first planetesimals in the solar system at the water ice line (Nerea Gurrutxaga)",
+    "source_name": "MPS Solar System Seminars (RSS)",
+    "source_tier": 1,
+    "url": "https://www.mps.mpg.de/events/47019/3974399",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-04",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "3822524423007187",
+    "title": "UK & Ireland Discs Meeting",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://ukidiscs.github.io/discs2027",
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-04",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "ca44393be2f5f0a8",
     "title": "seminars 04 Dec 2026 26 Feb 2027 Earth System Physics Current Weather - Fridays 14:30 CET Hybrid",
     "source_name": "ICTP Trieste (Events)",
@@ -786,38 +3580,88 @@
     "first_seen_utc": "2026-12-05T12:36:06Z"
   },
   {
-    "id": "07a92fe387a0da78",
-    "title": "Dec 7-12, 2026 - 12th Annual Science at Low Frequencies (SALF XII) Conference 2026",
+    "id": "8d522fa35476f9a3",
+    "title": "Rubin2036-II: The Road to Astro2030",
+    "source_name": "CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://noirlab.edu/science/events/websites/rubin2036-ii",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "ce8a4f66267a9a22",
+    "title": "scientific activity 05 Dec 2026 07 Dec 2026 PWF Kenya: Materials Science at Synchrotrons Physical",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://indico.ictp.it/event/11577",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "04b1035880dd95cc",
+    "title": "Dec 7-11, 2026 - AGU26",
     "source_name": "USRA / LPI Planetary Sciences (RSS)",
     "source_tier": 1,
-    "url": "https://salfconference.org",
+    "url": "https://www.agu.org/annual-meeting",
     "start_date": "2026-12-07",
-    "end_date": "2026-12-12",
+    "end_date": "2026-12-11",
     "registration_deadline": null,
-    "mode": "online",
+    "mode": "offline",
     "region_bucket": "global",
     "location_text": "",
     "topics": [],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:33:29Z"
+    "first_seen_utc": "2026-12-06T15:57:10Z"
   },
   {
-    "id": "b9c01b88ef418335",
-    "title": "The View from Within: What Can Embedded Observers (Not) Learn? (Virtual)",
-    "source_name": "Perimeter Institute (Indico)",
+    "id": "b95a7761a6fdc266",
+    "title": "Dec 7-11, 2026 - Latin American Lunar Symposium",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
     "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2781",
+    "url": "https://sll2026.com/sll2026-welcome",
     "start_date": "2026-12-07",
-    "end_date": "2026-12-07",
+    "end_date": "2026-12-11",
     "registration_deadline": null,
-    "mode": "online",
+    "mode": "offline",
     "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, PI/3-301",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "c10a46be157a2fe4",
+    "title": "Speaker & Affiliation",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1140",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
     "topics": [
-      "high-energy-physics"
+      "astrophysics"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
     "id": "e3863d92a9a88294",
@@ -836,25 +3680,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
-    "id": "98665af84bd16830",
-    "title": "Beyond Black Hole Spectroscopy: Decomposition of Black Hole Green’s Functions (VIRTUAL)",
-    "source_name": "Perimeter Institute (Indico)",
-    "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/415",
-    "start_date": "2026-12-10",
-    "end_date": "2026-12-10",
-    "registration_deadline": null,
-    "mode": "online",
-    "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, Virtual Only",
-    "topics": [
-      "gravitational-waves",
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "4a3e03a2bd9ab58e",
@@ -891,6 +3716,42 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "0e4730d711194559",
+    "title": "Gravitational Wave Instrumentation Workshop Winter Edition - 2026",
+    "source_name": "IUCAA Events",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/ws/~GWIWWE-2026",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-11",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "92ac031eb086906e",
+    "title": "Gravitational Wave Instrumentation Workshop Winter Edition - 2026 from 30 Nov-11 Dec 2026 at IUCAA",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1140",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-11",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "231d6ccebb2c68b2",
     "title": "Shaping global behaviour by local dynamical interventions: Classical and Quantum",
     "source_name": "IACS Kolkata (Seminars)",
@@ -907,6 +3768,24 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "c66bd1307f58cb1f",
+    "title": "Workshop on Black Holes: Theory & Observations from 14-19 Dec 2026 at VBO, Kavalur",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1151",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
     "id": "5083b0571325bd35",
@@ -927,6 +3806,61 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "3b31d35adeda79f5",
+    "title": "15th Aditya-L1 Support Cell Workshop from 17 - 19 Dec, 2026 at Tezpur University, Assam",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1147",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "a036df867e63a5dc",
+    "title": "Kodaikanal Winter School on Solar Physics from 04-09 Jan 2027 at KSO",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1156",
+    "start_date": "2027-01-04",
+    "end_date": "2027-01-09",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "3596a095b712f2f7",
+    "title": "Jan 6-8, 2027 - Redefining the Limits of Detection: Tracing Life from the Deep Past to Planetary Frontiers",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://sympo15.elsi.jp",
+    "start_date": "2027-01-06",
+    "end_date": "2027-01-08",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
     "id": "b0bb2c7d64a3f0fa",
     "title": "Jan 20-22, 2027 - International Meeting on Curation of Samples Returned by Space Missions",
     "source_name": "USRA / LPI Planetary Sciences (RSS)",
@@ -941,6 +3875,42 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:33:29Z"
+  },
+  {
+    "id": "772b05e9c9d0899c",
+    "title": "8th Indian Planetary Science Conference (IPSC-2027) from 27–30 Jan 2027 at PRL",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1175",
+    "start_date": "2027-01-27",
+    "end_date": "2027-01-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "39508bd816414ba6",
+    "title": "Southern Regional Astronomy Meeting (RAM XII) from 4-6 Feb 2027 at University College, Trivandrum",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1164",
+    "start_date": "2027-02-04",
+    "end_date": "2027-02-06",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
     "id": "b49f9d21a4a4820f",
@@ -959,6 +3929,40 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:33:29Z"
+  },
+  {
+    "id": "f8fb7f9964232e26",
+    "title": "AstroSat and XPoSat Workshop at Christ University from 8-12 Feb 2027",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1181",
+    "start_date": "2027-02-08",
+    "end_date": "2027-02-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "3af7eb12e05320bf",
+    "title": "Feb 8-12, 2027 - Break-Game-Set: Settling the Long-Standing Debate on the Disk Evolution Mechanisms and Their Impact on Planet Formation",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://www.sexten-cfa.eu/event/break-game-set-settling-the-long-standing-debate-on-the-disk-evolution-mechanisms-and-their-impact-on-planet-formation",
+    "start_date": "2027-02-08",
+    "end_date": "2027-02-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
   },
   {
     "id": "cf5642705dc2b844",
@@ -995,6 +3999,163 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
+    "id": "7eb13550065d2d89",
+    "title": "Mar 6-13, 2027 - 2027 IEEE Aerospace Conference",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://www.aeroconf.org",
+    "start_date": "2027-03-06",
+    "end_date": "2027-03-13",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "c39276c4c48dd6b4",
+    "title": "Mar 16-18, 2027 - Young Planets in Urbs Vetus: Detection, Characterisation, and Evolution at the Dawn of Comparative Demographics",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://indico.ict.inaf.it/event/3626",
+    "start_date": "2027-03-16",
+    "end_date": "2027-03-18",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "373f0a15e5543e60",
+    "title": "Mar 17-19, 2027 - 30 Years of STIS and the Future of UV Astronomy",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://www.stsci.edu/contents/events/stsci/2027/march/30-years-of-stis-and-the-future-of-uv-astronomy",
+    "start_date": "2027-03-17",
+    "end_date": "2027-03-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "42f5cf558cbed645",
+    "title": "Mar 25-27, 2027 - The Origin & Habitability of the Galilean Moons II",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://sites.google.com/elsi.jp/galilean-moons-origin-habit-ii",
+    "start_date": "2027-03-25",
+    "end_date": "2027-03-27",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "b51fb5d0e5374928",
+    "title": "May 17-20, 2027 - Third Workshop on Terrestrial Analogs for Planetary Exploration",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://www.usgs.gov/centers/astrogeology-science-center/science/third-workshop-terrestrial-analogs-planetary",
+    "start_date": "2027-05-17",
+    "end_date": "2027-05-20",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "1bc147d953dbe07a",
+    "title": "May 19-20, 2027 - ASTROPHYSICS2027: Global Summit on Advances in Astrophysics, Gravitation and Cosmology",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://astrophysics2027.researchconnects.org",
+    "start_date": "2027-05-19",
+    "end_date": "2027-05-20",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "gravitational-waves",
+      "high-energy-physics",
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "7b8e96fdc06fa49b",
+    "title": "May 25-28, 2027 - 8th Mars Atmosphere Modelling and Observations International Workshop",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://www-mars.lmd.jussieu.fr/toulouse2027",
+    "start_date": "2027-05-25",
+    "end_date": "2027-05-28",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "bd66a5621c394f6a",
+    "title": "May 25-30, 2027 - Biennial European Astrobiology Conference (BEACON)",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://europeanastrobiology.eu/beacon-27",
+    "start_date": "2027-05-25",
+    "end_date": "2027-05-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "97e22dab96948430",
+    "title": "Jun 5-11, 2027 - International Planetary Probe Workshop and Short Course 2027",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://ippw2027.org",
+    "start_date": "2027-06-05",
+    "end_date": "2027-06-11",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
     "id": "79e6dfb5b052496c",
     "title": "Jun 11-12, 2027 - 6th International Conference on Artificial Intelligence, Data Science & Machine Learning",
     "source_name": "USRA / LPI Planetary Sciences (RSS)",
@@ -1013,56 +4174,176 @@
     "first_seen_utc": "2026-12-05T12:33:29Z"
   },
   {
-    "id": "edb762858216cf24",
-    "title": "Jul 19-23, 2027 - 2027 Sagan Summer Workshop: Exoplanet Masses - In the Era of Gaia and Extreme Precision Radial Velocities",
+    "id": "711c184aea9a1204",
+    "title": "Jun 14-17, 2027 - Planetary Data Workshop 2027",
     "source_name": "USRA / LPI Planetary Sciences (RSS)",
     "source_tier": 1,
-    "url": "https://nexsci.caltech.edu/workshop/2027",
-    "start_date": "2027-07-19",
-    "end_date": "2027-07-23",
+    "url": "https://planetarydataworkshop.org",
+    "start_date": "2027-06-14",
+    "end_date": "2027-06-17",
     "registration_deadline": null,
-    "mode": "online",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "free",
-    "first_seen_utc": "2026-12-05T12:33:29Z"
-  },
-  {
-    "id": "2d00e5c152bc7206",
-    "title": "Aug 2-6, 2027 - Asteroseismic Science Consortium (ASC) 2027: From the Sonata of Kepler and TESS to the Symphony of Future Missions",
-    "source_name": "USRA / LPI Planetary Sciences (RSS)",
-    "source_tier": 1,
-    "url": "https://cadiz-meeting2027.ugr.es",
-    "start_date": "2027-08-02",
-    "end_date": "2027-08-06",
-    "registration_deadline": null,
-    "mode": "online",
+    "mode": "offline",
     "region_bucket": "global",
     "location_text": "",
     "topics": [
       "solar-space"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:33:29Z"
+    "first_seen_utc": "2026-12-06T15:57:10Z"
   },
   {
-    "id": "49a5cb3bbd8c9f31",
-    "title": "Strong Gravity at the Frontiers of Observation and Computation",
-    "source_name": "Perimeter Institute (Indico)",
+    "id": "f2df69ea888d9e18",
+    "title": "Jun 21-25, 2027 - European Astronomical Society Annual Meeting",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
     "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2745",
-    "start_date": "2027-11-01",
-    "end_date": "2027-11-06",
+    "url": "https://eas.unige.ch/EAS_meeting",
+    "start_date": "2027-06-21",
+    "end_date": "2027-06-25",
     "registration_deadline": null,
-    "mode": "online",
+    "mode": "offline",
     "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics",
+    "location_text": "",
     "topics": [
-      "gravitational-waves",
-      "quantum-condensed"
+      "astrophysics",
+      "solar-space"
+    ],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "478a127eb057df08",
+    "title": "Jul 3-12, 2027 - Science and Technologies in Geology, Exploration and Mining (SGEM) 2027 Conference",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://www.sgem.org/conference-topics/science-and-technologies-in-geology-exploration-and-mining",
+    "start_date": "2027-07-03",
+    "end_date": "2027-07-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "500ae7645d801166",
+    "title": "Aug 2-13, 2027 - James Webb Space Telescope (JWST) Summer School II: Exoplanet Transits, Eclipses, and Phase Curves with JWST",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://www.stsci.edu/contents/events/stsci/2027/august/jwst-summer-school-ii-exoplanet-transits-eclipses-and-phase-curves-with-jwst",
+    "start_date": "2027-08-02",
+    "end_date": "2027-08-13",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "d3006f0b820aff97",
+    "title": "Aug 25-27, 2027 - Rocks & Stars III",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://plan.events.mpg.de/event/486/overview",
+    "start_date": "2027-08-25",
+    "end_date": "2027-08-27",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "9d7f3f31005fde32",
+    "title": "Dec 6-9, 2027 - Third International Orbital Debris Conference (IOC III)",
+    "source_name": "USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://www.hou.usra.edu/meetings/orbitaldebris2027",
+    "start_date": "2027-12-06",
+    "end_date": "2027-12-09",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "cd759a8a13956da4",
+    "title": "BRICS Astronomy Working Group Meeting 2026",
+    "source_name": "IUCAA Events",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/ws/~BRICS-2026",
+    "start_date": "2030-10-26",
+    "end_date": "2030-10-26",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "c232c86be87865d9",
+    "title": "15th Aditya-L1 Support Cell Workshop Announcement - Revised dates",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1165",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "077371fe871266fc",
+    "title": "ASI Annual Meetings",
+    "source_name": "ASI Meetings & Workshops",
+    "source_tier": 2,
+    "url": "http://astron-soc.in/annual_meetings",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "c9c564714bc764e1",
+    "title": "ASI Symposium 007 - The Next Decade of Solar Eclipse Science: Observations, Models, and Instrumentation",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1110",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [
+      "solar-space"
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
@@ -1082,6 +4363,42 @@
     "topics": [
       "astrophysics",
       "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "d7b3b33a9766690c",
+    "title": "Belgo-Indian Network for Astronomy and Astrophysics (BINA) seminar series",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1123",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "39b77002a2928814",
+    "title": "Call for abstracts: ASI Symposium 007 on Solar Eclipse Science",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1132",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [
+      "solar-space"
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
@@ -1109,6 +4426,24 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
+    "id": "463deb638c4275d3",
+    "title": "Condensed Matter and Statistical Physics",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://www.ictp.it/cmsp",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
     "id": "f04e605b24564a05",
     "title": "Departmental Colloquium: Usually on the first Wednesday of every month",
     "source_name": "IISER Kolkata Physics (Seminars)",
@@ -1123,6 +4458,57 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T13:01:49Z"
+  },
+  {
+    "id": "63007ca08cf5e806",
+    "title": "Earth System Physics",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://www.ictp.it/esp",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "403c0393408928aa",
+    "title": "General Body Meeting",
+    "source_name": "ASI Meetings & Workshops",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/general_body",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "d04d53f372c61cce",
+    "title": "High Energy, Cosmology and Astroparticle Physics",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://www.ictp.it/hecap",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [
+      "astrophysics",
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
     "id": "a2d988f20dd5e4d1",
@@ -1156,6 +4542,88 @@
     "location_text": "India",
     "topics": [
       "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "65098740d1b58024",
+    "title": "Quantitative Life Sciences",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://www.ictp.it/qls",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "cf8fc626bb55c813",
+    "title": "Science, Technology and Innovation",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://www.ictp.it/sti",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "f225ac20b587f319",
+    "title": "Seminar / Colloquia",
+    "source_name": "IUCAA Events",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Colloquia-Seminars-PublicTalk.jsp",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "21bd1fe6d3fd40f2",
+    "title": "The ASI Symposium series",
+    "source_name": "ASI Meetings & Workshops",
+    "source_tier": 2,
+    "url": "https://astron-soc.in/symposia",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "39cd62e2cd13417a",
+    "title": "Three-Day Workshop on Simulating Relativistic Flows in Astrophysics",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1146",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [
+      "astrophysics"
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"

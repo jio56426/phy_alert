@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=6" />
+  <link rel="stylesheet" href="style.css?v=7" />
 </head>
 <body>
   <div class="page-frame">
@@ -36,10 +36,10 @@
 
         <nav class="top-nav" aria-label="Primary">
           <button class="nav-link active" data-tab="all" type="button">ALL</button>
-          <button class="nav-link" data-tab="online_global" type="button">ONLINE GLOBAL</button>
-          <button class="nav-link" data-tab="online_india" type="button">ONLINE INDIA</button>
-          <button class="nav-link" data-tab="kolkata_howrah" type="button">KOLKATA</button>
+          <button class="nav-link" data-tab="india" type="button">INDIA</button>
           <button class="nav-link" data-tab="west_bengal" type="button">WEST BENGAL</button>
+          <button class="nav-link" data-tab="kolkata_howrah" type="button">KOLKATA</button>
+          <button class="nav-link" data-tab="global" type="button">GLOBAL</button>
           <a class="nav-link" href="./feed.xml">RSS</a>
           <button class="nav-link" id="health-jump" type="button">SOURCES</button>
         </nav>
@@ -62,12 +62,12 @@
     <main class="panel directory-panel">
       <div class="section-head">
         <h2>WORKSHOPS &amp; SEMINARS</h2>
-        <div class="tabs-inline" role="tablist" aria-label="Region and Mode">
+        <div class="tabs-inline" role="tablist" aria-label="Region">
           <button class="tab active" data-tab="all" role="tab" aria-selected="true">All <span class="tab-count" data-count-for="all"></span></button>
-          <button class="tab" data-tab="online_global" role="tab" aria-selected="false">Online (Global) <span class="tab-count" data-count-for="online_global"></span></button>
-          <button class="tab" data-tab="online_india" role="tab" aria-selected="false">Online (India) <span class="tab-count" data-count-for="online_india"></span></button>
-          <button class="tab" data-tab="kolkata_howrah" role="tab" aria-selected="false">Kolkata &amp; Howrah <span class="tab-count" data-count-for="kolkata_howrah"></span></button>
+          <button class="tab" data-tab="india" role="tab" aria-selected="false">India <span class="tab-count" data-count-for="india"></span></button>
           <button class="tab" data-tab="west_bengal" role="tab" aria-selected="false">West Bengal <span class="tab-count" data-count-for="west_bengal"></span></button>
+          <button class="tab" data-tab="kolkata_howrah" role="tab" aria-selected="false">Kolkata &amp; Howrah <span class="tab-count" data-count-for="kolkata_howrah"></span></button>
+          <button class="tab" data-tab="global" role="tab" aria-selected="false">Global <span class="tab-count" data-count-for="global"></span></button>
         </div>
       </div>
 
@@ -87,6 +87,12 @@
           </div>
 
           <div class="toolbar-selects">
+            <select id="mode-select" aria-label="Filter by mode">
+              <option value="all">All modes</option>
+              <option value="online">Online / Hybrid</option>
+              <option value="offline">Offline</option>
+            </select>
+
             <select id="cost-select" aria-label="Filter by cost">
               <option value="all">All costs</option>
               <option value="free">Free only</option>
@@ -170,6 +176,6 @@
     </footer>
   </div>
 
-  <script src="app.js?v=6"></script>
+  <script src="app.js?v=7"></script>
 </body>
 </html>

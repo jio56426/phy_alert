@@ -16,6 +16,7 @@
     loadError: false,
     tab: "all",
     topic: "all",
+    mode: "all",
     cost: "all",
     search: "",
     sort: "upcoming",
@@ -31,6 +32,7 @@
     meta: document.getElementById("results-meta"),
     badge: document.getElementById("summary-badge"),
     search: document.getElementById("search-input"),
+    mode: document.getElementById("mode-select"),
     cost: document.getElementById("cost-select"),
     sort: document.getElementById("sort-select"),
     hidePast: document.getElementById("hide-past"),
@@ -129,27 +131,32 @@
 
   function matchesTab(ev, tabName) {
     if (tabName === "all") return true;
-    if (tabName === "online_global") {
-      return (ev.mode === "online" || ev.mode === "hybrid") && ev.region_bucket === "global";
-    }
-    if (tabName === "online_india") {
+    if (tabName === "india") {
       return (
-        (ev.mode === "online" || ev.mode === "hybrid") &&
-        (ev.region_bucket === "india_other" ||
-          ev.region_bucket === "kolkata_howrah" ||
-          ev.region_bucket === "west_bengal")
+        ev.region_bucket === "india_other" ||
+        ev.region_bucket === "west_bengal" ||
+        ev.region_bucket === "kolkata_howrah"
       );
+    }
+    if (tabName === "west_bengal") {
+      return ev.region_bucket === "west_bengal" || ev.region_bucket === "kolkata_howrah";
     }
     if (tabName === "kolkata_howrah") {
       return ev.region_bucket === "kolkata_howrah";
     }
-    if (tabName === "west_bengal") {
-      return ev.region_bucket === "west_bengal";
+    if (tabName === "global") {
+      return ev.region_bucket === "global";
     }
     return true;
   }
 
   function matchesNonTabFilters(ev, todayIST, query) {
+    if (state.mode === "online") {
+      if (ev.mode !== "online" && ev.mode !== "hybrid") return false;
+    } else if (state.mode === "offline") {
+      if (ev.mode !== "offline") return false;
+    }
+
     if (state.topic !== "all") {
       const topics = Array.isArray(ev.topics) ? ev.topics : [];
       if (!topics.includes(state.topic)) return false;
@@ -195,10 +202,10 @@
   function updateTabCounts(todayIST, query) {
     const counts = {
       all: 0,
-      online_global: 0,
-      online_india: 0,
-      kolkata_howrah: 0,
+      india: 0,
       west_bengal: 0,
+      kolkata_howrah: 0,
+      global: 0,
     };
     for (const ev of state.workshops) {
       if (!matchesNonTabFilters(ev, todayIST, query)) continue;
@@ -228,6 +235,7 @@
     return (
       state.tab !== "all" ||
       state.topic !== "all" ||
+      state.mode !== "all" ||
       state.cost !== "all" ||
       state.search.trim() !== "" ||
       !state.hidePast ||
@@ -238,6 +246,7 @@
 
   function resetAllFilters() {
     state.topic = "all";
+    state.mode = "all";
     state.cost = "all";
     state.search = "";
     state.hidePast = true;
@@ -245,6 +254,7 @@
     state.workshopsOnly = false;
 
     els.search.value = "";
+    els.mode.value = "all";
     els.cost.value = "all";
     els.hidePast.checked = true;
     els.datedOnly.checked = false;
@@ -390,19 +400,21 @@
   function renderCoverageAndHealth() {
     const ws = state.workshops;
     const dated = ws.filter((w) => w.start_date).length;
+    const india = ws.filter((w) => matchesTab(w, "india")).length;
+    const wb = ws.filter((w) => matchesTab(w, "west_bengal")).length;
     const kolkata = ws.filter((w) => w.region_bucket === "kolkata_howrah").length;
-    const wb = ws.filter((w) => w.region_bucket === "west_bengal").length;
-    const onlineGlobal = ws.filter((w) => matchesTab(w, "online_global")).length;
-    const onlineIndia = ws.filter((w) => matchesTab(w, "online_india")).length;
+    const globalCount = ws.filter((w) => w.region_bucket === "global").length;
+    const onlineCount = ws.filter((w) => w.mode === "online" || w.mode === "hybrid").length;
     const freeCount = ws.filter((w) => w.cost_hint === "free").length;
 
     const ledgerData = [
       ["Total Tracked", ws.length],
       ["With Confirmed Dates", dated],
+      ["India (All)", india],
+      ["West Bengal (All)", wb],
       ["Kolkata & Howrah", kolkata],
-      ["West Bengal (80km+)", wb],
-      ["Online (Global)", onlineGlobal],
-      ["Online (India)", onlineIndia],
+      ["Global", globalCount],
+      ["Online / Hybrid", onlineCount],
       ["Free / Open Access", freeCount],
     ];
 
@@ -466,6 +478,11 @@
 
     els.search.addEventListener("input", (e) => {
       state.search = e.target.value;
+      renderWorkshops(true);
+    });
+
+    els.mode.addEventListener("change", (e) => {
+      state.mode = e.target.value;
       renderWorkshops(true);
     });
 

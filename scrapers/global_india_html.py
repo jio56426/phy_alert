@@ -105,6 +105,15 @@ GLOBAL_INDIA_SOURCES = [
         "require_event_keyword": True,
     },
     {
+        "name": "IUCAA Colloquia & Seminars",
+        "url": "https://web.iucaa.in/iucaa/jsp/Colloquia-Seminars-PublicTalk.jsp",
+        "region_bucket": "india_other",
+        "location_text": "IUCAA, Pune",
+        "mode": "offline",
+        "strict_filter": False,
+        "parser": "iucaa_colloquia",
+    },
+    {
         "name": "ASI Meetings & Workshops",
         "url": "https://www.astron-soc.in/meetings",
         "region_bucket": "india_other",
@@ -342,6 +351,40 @@ def _parse_hsf(soup: BeautifulSoup, source: dict[str, Any]) -> list[dict[str, An
     return items
 
 
+def _parse_iucaa_colloquia(soup: BeautifulSoup, source: dict[str, Any]) -> list[dict[str, Any]]:
+    """Extract recent/forthcoming talks from IUCAA Colloquia-Seminars-PublicTalk.jsp."""
+    base_url = source["url"]
+    items: list[dict[str, Any]] = []
+    seen_urls: set[str] = set()
+    for row in soup.select("table tr")[:50]:
+        cells = [_clean(c.get_text(" ")) for c in row.find_all(["td", "th"])]
+        a = row.find("a", href=True)
+        if not a or len(cells) < 3:
+            continue
+        date_venue = cells[0]
+        speaker = cells[1]
+        title = cells[2]
+        if len(title) < 8 or title.lower() == "title":
+            continue
+        full_url = urljoin(base_url, a["href"].strip())
+        if full_url in seen_urls:
+            continue
+        seen_urls.add(full_url)
+
+        date_match = re.search(r"\b\d{1,2}-[A-Za-z]{3}-20\d{2}\b", date_venue)
+        date_val = date_match.group(0) if date_match else _extract_date(date_venue)
+        items.append(
+            _make_item(
+                source,
+                title=title,
+                url=full_url,
+                start_date=date_val,
+                extra_text=f"{date_venue} {speaker} {title}"[:400],
+            )
+        )
+    return items
+
+
 def _parse_generic(soup: BeautifulSoup, source: dict[str, Any]) -> list[dict[str, Any]]:
     base_url = source["url"]
     items: list[dict[str, Any]] = []
@@ -422,6 +465,8 @@ def fetch_source(source: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str
             items = _parse_gwosc(soup, source)
         elif parser_kind == "hsf":
             items = _parse_hsf(soup, source)
+        elif parser_kind == "iucaa_colloquia":
+            items = _parse_iucaa_colloquia(soup, source)
         else:
             items = _parse_generic(soup, source)
 

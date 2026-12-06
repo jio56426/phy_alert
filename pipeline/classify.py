@@ -421,13 +421,6 @@ def classify_event(
         combined_text, default_bucket=event.get("region_bucket", "global")
     )
 
-    # Only keep offline workshops if they are in Kolkata/Howrah or West Bengal
-    if updated["mode"] == "offline" and updated["region_bucket"] not in {
-        "kolkata_howrah",
-        "west_bengal",
-    }:
-        return None
-
     updated["topics"] = detect_topics(combined_text, existing_topics=event.get("topics"))
     updated["cost_hint"] = detect_cost_hint(
         combined_text, default_cost=event.get("cost_hint", "unknown")

@@ -11,7 +11,7 @@ You are building this project **one atomic task at a time**. Follow these rules 
 5. **Zero Hardcoded Secrets:** Never write `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, Kill the Newsletter URLs, or personal Google Alerts RSS URLs into any tracked file or inside `site/`. Read them strictly from environment variables (`.env` locally, GitHub Secrets online).
 6. **Zero Hallucinated URLs:** Only use the verified institutional URLs listed in this document. Never add commercial conference aggregators (e.g., `allconferencealert.com`).
 7. **Crash Isolation:** Every individual scraper must be wrapped in `try/except` so one broken or slow university website never crashes the pipeline.
-8. **Local-Only Offline Rule:** Offline workshops are only kept if they are in Kolkata, Howrah, or West Bengal (`kolkata_howrah` or `west_bengal`). Workshops outside West Bengal (`india_other`, `global`) are only kept if they are `online` or `hybrid`.
+8. **All Modalities Kept:** All verified online, hybrid, and offline Seminars, Colloquia, and Workshops are kept and filterable by region (`India`, `West Bengal`, `Kolkata & Howrah`, `Global`).
 
 ### Four Simple Guardrails to Stay 100% Safe
 

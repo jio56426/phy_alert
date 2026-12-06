@@ -64,6 +64,7 @@ jobs:
           git add data/workshops.json data/seen_ids.json data/health.json site/data/workshops.json site/data/health.json site/feed.xml
           if ! git diff --staged --quiet; then
             git commit -m "chore: update workshop data [skip ci]"
+            git pull --rebase -X theirs origin main
             git push
           else
             echo "No data changes to commit."

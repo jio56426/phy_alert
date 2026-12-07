@@ -6,8 +6,8 @@
     "http_status": 200,
     "count": 1,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:40Z",
-    "last_ok_utc": "2026-12-06T21:31:40Z",
+    "checked_utc": "2026-12-07T10:33:35Z",
+    "last_ok_utc": "2026-12-07T10:33:35Z",
     "consecutive_failures": 0
   },
   "VECC Kolkata (Indico)": {
@@ -17,8 +17,8 @@
     "http_status": 200,
     "count": 0,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:42Z",
-    "last_ok_utc": "2026-12-06T21:31:42Z",
+    "checked_utc": "2026-12-07T10:33:38Z",
+    "last_ok_utc": "2026-12-07T10:33:38Z",
     "consecutive_failures": 0
   },
   "IUCAA GW (Indico)": {
@@ -28,8 +28,8 @@
     "http_status": 200,
     "count": 1,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:46Z",
-    "last_ok_utc": "2026-12-06T21:31:46Z",
+    "checked_utc": "2026-12-07T10:33:42Z",
+    "last_ok_utc": "2026-12-07T10:33:42Z",
     "consecutive_failures": 0
   },
   "Perimeter Institute (Indico)": {
@@ -39,8 +39,8 @@
     "http_status": 200,
     "count": 93,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:50Z",
-    "last_ok_utc": "2026-12-06T21:31:50Z",
+    "checked_utc": "2026-12-07T10:33:45Z",
+    "last_ok_utc": "2026-12-07T10:33:45Z",
     "consecutive_failures": 0
   },
   "CADC Astronomy Meetings (RSS)": {
@@ -48,10 +48,10 @@
     "url": "https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/meetings/rssFeed",
     "status": "ok",
     "http_status": 200,
-    "count": 115,
+    "count": 111,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:52Z",
-    "last_ok_utc": "2026-12-06T21:31:52Z",
+    "checked_utc": "2026-12-07T10:33:46Z",
+    "last_ok_utc": "2026-12-07T10:33:46Z",
     "consecutive_failures": 0
   },
   "USRA / LPI Planetary Sciences (RSS)": {
@@ -59,10 +59,10 @@
     "url": "https://www.hou.usra.edu/meetings/calendar/rss.xml",
     "status": "ok",
     "http_status": 200,
-    "count": 41,
+    "count": 50,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:52Z",
-    "last_ok_utc": "2026-12-06T21:31:52Z",
+    "checked_utc": "2026-12-07T10:33:48Z",
+    "last_ok_utc": "2026-12-07T10:33:48Z",
     "consecutive_failures": 0
   },
   "EGU Meetings (RSS)": {
@@ -72,8 +72,8 @@
     "http_status": 200,
     "count": 10,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:53Z",
-    "last_ok_utc": "2026-12-06T21:31:53Z",
+    "checked_utc": "2026-12-07T10:33:48Z",
+    "last_ok_utc": "2026-12-07T10:33:48Z",
     "consecutive_failures": 0
   },
   "MPS Solar System Seminars (RSS)": {
@@ -83,8 +83,8 @@
     "http_status": 200,
     "count": 6,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:54Z",
-    "last_ok_utc": "2026-12-06T21:31:54Z",
+    "checked_utc": "2026-12-07T10:33:49Z",
+    "last_ok_utc": "2026-12-07T10:33:49Z",
     "consecutive_failures": 0
   },
   "Physics & Astro Newsletters (KTN)": {
@@ -94,8 +94,8 @@
     "http_status": 200,
     "count": 9,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:56Z",
-    "last_ok_utc": "2026-12-06T21:31:56Z",
+    "checked_utc": "2026-12-07T10:33:50Z",
+    "last_ok_utc": "2026-12-07T10:33:50Z",
     "consecutive_failures": 0
   },
   "Birla & Science City Alert": {
@@ -105,8 +105,8 @@
     "http_status": 200,
     "count": 0,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:57Z",
-    "last_ok_utc": "2026-12-06T21:31:57Z",
+    "checked_utc": "2026-12-07T10:33:51Z",
+    "last_ok_utc": "2026-12-07T10:33:51Z",
     "consecutive_failures": 0
   },
   "Kolkata Colleges Physics Alert": {
@@ -116,8 +116,8 @@
     "http_status": 200,
     "count": 0,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:57Z",
-    "last_ok_utc": "2026-12-06T21:31:57Z",
+    "checked_utc": "2026-12-07T10:33:51Z",
+    "last_ok_utc": "2026-12-07T10:33:51Z",
     "consecutive_failures": 0
   },
   "Kolkata/WB Physics Workshops Alert": {
@@ -127,8 +127,8 @@
     "http_status": 200,
     "count": 0,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:57Z",
-    "last_ok_utc": "2026-12-06T21:31:57Z",
+    "checked_utc": "2026-12-07T10:33:51Z",
+    "last_ok_utc": "2026-12-07T10:33:51Z",
     "consecutive_failures": 0
   },
   "Presidency University": {
@@ -138,8 +138,8 @@
     "http_status": 200,
     "count": 276,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:58Z",
-    "last_ok_utc": "2026-12-06T21:31:58Z",
+    "checked_utc": "2026-12-07T10:33:51Z",
+    "last_ok_utc": "2026-12-07T10:33:51Z",
     "consecutive_failures": 0
   },
   "Bose Institute (CAPSS)": {
@@ -149,8 +149,8 @@
     "http_status": 200,
     "count": 35,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:58Z",
-    "last_ok_utc": "2026-12-06T21:31:58Z",
+    "checked_utc": "2026-12-07T10:33:51Z",
+    "last_ok_utc": "2026-12-07T10:33:51Z",
     "consecutive_failures": 0
   },
   "ICSP Mukundapur": {
@@ -160,8 +160,8 @@
     "http_status": 200,
     "count": 0,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:58Z",
-    "last_ok_utc": "2026-12-06T21:31:58Z",
+    "checked_utc": "2026-12-07T10:33:51Z",
+    "last_ok_utc": "2026-12-07T10:33:51Z",
     "consecutive_failures": 0
   },
   "IACS Kolkata (Events)": {
@@ -171,8 +171,8 @@
     "http_status": 200,
     "count": 218,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:58Z",
-    "last_ok_utc": "2026-12-06T21:31:58Z",
+    "checked_utc": "2026-12-07T10:33:51Z",
+    "last_ok_utc": "2026-12-07T10:33:51Z",
     "consecutive_failures": 0
   },
   "SNBNCBS Kolkata": {
@@ -182,8 +182,8 @@
     "http_status": 200,
     "count": 0,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:58Z",
-    "last_ok_utc": "2026-12-06T21:31:58Z",
+    "checked_utc": "2026-12-07T10:33:51Z",
+    "last_ok_utc": "2026-12-07T10:33:51Z",
     "consecutive_failures": 0
   },
   "St. Xavier's (FELO/XAS)": {
@@ -193,8 +193,8 @@
     "http_status": 200,
     "count": 9,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:01Z",
-    "last_ok_utc": "2026-12-06T21:32:01Z",
+    "checked_utc": "2026-12-07T10:33:55Z",
+    "last_ok_utc": "2026-12-07T10:33:55Z",
     "consecutive_failures": 0
   },
   "IACS Kolkata (Seminars)": {
@@ -204,8 +204,8 @@
     "http_status": 200,
     "count": 30,
     "error": null,
-    "checked_utc": "2026-12-06T21:31:58Z",
-    "last_ok_utc": "2026-12-06T21:31:58Z",
+    "checked_utc": "2026-12-07T10:33:51Z",
+    "last_ok_utc": "2026-12-07T10:33:51Z",
     "consecutive_failures": 0
   },
   "Jadavpur University": {
@@ -215,30 +215,8 @@
     "http_status": 200,
     "count": 5,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:01Z",
-    "last_ok_utc": "2026-12-06T21:32:01Z",
-    "consecutive_failures": 0
-  },
-  "IISER Kolkata Seminars": {
-    "source_name": "IISER Kolkata Seminars",
-    "url": "http://calendar.iiserkol.ac.in/upcoming_events/?calendar=seminar.calendar",
-    "status": "ok",
-    "http_status": 200,
-    "count": 0,
-    "error": null,
-    "checked_utc": "2026-12-06T21:32:03Z",
-    "last_ok_utc": "2026-12-06T21:32:03Z",
-    "consecutive_failures": 0
-  },
-  "CESSI (IISER Kolkata)": {
-    "source_name": "CESSI (IISER Kolkata)",
-    "url": "https://cessi.iiserkol.ac.in/",
-    "status": "ok",
-    "http_status": 200,
-    "count": 0,
-    "error": null,
-    "checked_utc": "2026-12-06T21:32:02Z",
-    "last_ok_utc": "2026-12-06T21:32:02Z",
+    "checked_utc": "2026-12-07T10:33:54Z",
+    "last_ok_utc": "2026-12-07T10:33:54Z",
     "consecutive_failures": 0
   },
   "IAPT RC-15 (Kolkata/WB)": {
@@ -248,8 +226,30 @@
     "http_status": 200,
     "count": 0,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:02Z",
-    "last_ok_utc": "2026-12-06T21:32:02Z",
+    "checked_utc": "2026-12-07T10:33:55Z",
+    "last_ok_utc": "2026-12-07T10:33:55Z",
+    "consecutive_failures": 0
+  },
+  "IISER Kolkata Seminars": {
+    "source_name": "IISER Kolkata Seminars",
+    "url": "http://calendar.iiserkol.ac.in/upcoming_events/?calendar=seminar.calendar",
+    "status": "ok",
+    "http_status": 200,
+    "count": 0,
+    "error": null,
+    "checked_utc": "2026-12-07T10:33:57Z",
+    "last_ok_utc": "2026-12-07T10:33:57Z",
+    "consecutive_failures": 0
+  },
+  "CESSI (IISER Kolkata)": {
+    "source_name": "CESSI (IISER Kolkata)",
+    "url": "https://cessi.iiserkol.ac.in/",
+    "status": "ok",
+    "http_status": 200,
+    "count": 0,
+    "error": null,
+    "checked_utc": "2026-12-07T10:33:56Z",
+    "last_ok_utc": "2026-12-07T10:33:56Z",
     "consecutive_failures": 0
   },
   "IISER Kolkata Physics (Conferences)": {
@@ -259,19 +259,8 @@
     "http_status": 200,
     "count": 16,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:03Z",
-    "last_ok_utc": "2026-12-06T21:32:03Z",
-    "consecutive_failures": 0
-  },
-  "University of Kalyani": {
-    "source_name": "University of Kalyani",
-    "url": "https://klyuniv.ac.in/conference/",
-    "status": "ok",
-    "http_status": 200,
-    "count": 20,
-    "error": null,
-    "checked_utc": "2026-12-06T21:32:06Z",
-    "last_ok_utc": "2026-12-06T21:32:06Z",
+    "checked_utc": "2026-12-07T10:33:57Z",
+    "last_ok_utc": "2026-12-07T10:33:57Z",
     "consecutive_failures": 0
   },
   "IIT Kharagpur CTS": {
@@ -281,8 +270,19 @@
     "http_status": 200,
     "count": 0,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:06Z",
-    "last_ok_utc": "2026-12-06T21:32:06Z",
+    "checked_utc": "2026-12-07T10:33:59Z",
+    "last_ok_utc": "2026-12-07T10:33:59Z",
+    "consecutive_failures": 0
+  },
+  "University of Kalyani": {
+    "source_name": "University of Kalyani",
+    "url": "https://klyuniv.ac.in/conference/",
+    "status": "ok",
+    "http_status": 200,
+    "count": 20,
+    "error": null,
+    "checked_utc": "2026-12-07T10:34:00Z",
+    "last_ok_utc": "2026-12-07T10:34:00Z",
     "consecutive_failures": 0
   },
   "RKMVERI Physics (Belur)": {
@@ -292,8 +292,8 @@
     "http_status": 200,
     "count": 13,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:00Z",
-    "last_ok_utc": "2026-12-06T21:32:00Z",
+    "checked_utc": "2026-12-07T10:33:53Z",
+    "last_ok_utc": "2026-12-07T10:33:53Z",
     "consecutive_failures": 0
   },
   "IIT Kharagpur SATHI": {
@@ -303,8 +303,8 @@
     "http_status": 200,
     "count": 0,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:06Z",
-    "last_ok_utc": "2026-12-06T21:32:06Z",
+    "checked_utc": "2026-12-07T10:33:59Z",
+    "last_ok_utc": "2026-12-07T10:33:59Z",
     "consecutive_failures": 0
   },
   "IISER Kolkata Physics (Seminars)": {
@@ -314,8 +314,8 @@
     "http_status": 200,
     "count": 58,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:04Z",
-    "last_ok_utc": "2026-12-06T21:32:04Z",
+    "checked_utc": "2026-12-07T10:33:57Z",
+    "last_ok_utc": "2026-12-07T10:33:57Z",
     "consecutive_failures": 0
   },
   "ISRO / IIRS Outreach": {
@@ -325,7 +325,7 @@
     "http_status": 403,
     "count": 0,
     "error": "Blocked by server (HTTP 403) - respecting site block",
-    "checked_utc": "2026-12-06T21:32:16Z",
+    "checked_utc": "2026-12-07T10:34:10Z",
     "last_ok_utc": null,
     "consecutive_failures": 0
   },
@@ -336,8 +336,8 @@
     "http_status": 200,
     "count": 3,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:16Z",
-    "last_ok_utc": "2026-12-06T21:32:16Z",
+    "checked_utc": "2026-12-07T10:34:10Z",
+    "last_ok_utc": "2026-12-07T10:34:10Z",
     "consecutive_failures": 0
   },
   "ASI Announcements": {
@@ -347,8 +347,8 @@
     "http_status": 200,
     "count": 19,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:16Z",
-    "last_ok_utc": "2026-12-06T21:32:16Z",
+    "checked_utc": "2026-12-07T10:34:10Z",
+    "last_ok_utc": "2026-12-07T10:34:10Z",
     "consecutive_failures": 0
   },
   "IUCAA Events": {
@@ -358,8 +358,8 @@
     "http_status": 200,
     "count": 16,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:16Z",
-    "last_ok_utc": "2026-12-06T21:32:16Z",
+    "checked_utc": "2026-12-07T10:34:10Z",
+    "last_ok_utc": "2026-12-07T10:34:10Z",
     "consecutive_failures": 0
   },
   "IUCAA Outside Events": {
@@ -369,19 +369,8 @@
     "http_status": 200,
     "count": 0,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:16Z",
-    "last_ok_utc": "2026-12-06T21:32:16Z",
-    "consecutive_failures": 0
-  },
-  "IUCAA Colloquia & Seminars": {
-    "source_name": "IUCAA Colloquia & Seminars",
-    "url": "https://web.iucaa.in/iucaa/jsp/Colloquia-Seminars-PublicTalk.jsp",
-    "status": "ok",
-    "http_status": 200,
-    "count": 40,
-    "error": null,
-    "checked_utc": "2026-12-06T21:32:16Z",
-    "last_ok_utc": "2026-12-06T21:32:16Z",
+    "checked_utc": "2026-12-07T10:34:10Z",
+    "last_ok_utc": "2026-12-07T10:34:10Z",
     "consecutive_failures": 0
   },
   "Code/Astro": {
@@ -391,8 +380,8 @@
     "http_status": 200,
     "count": 1,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:20Z",
-    "last_ok_utc": "2026-12-06T21:32:20Z",
+    "checked_utc": "2026-12-07T10:34:12Z",
+    "last_ok_utc": "2026-12-07T10:34:12Z",
     "consecutive_failures": 0
   },
   "HSF Events": {
@@ -402,8 +391,8 @@
     "http_status": 200,
     "count": 20,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:20Z",
-    "last_ok_utc": "2026-12-06T21:32:20Z",
+    "checked_utc": "2026-12-07T10:34:13Z",
+    "last_ok_utc": "2026-12-07T10:34:13Z",
     "consecutive_failures": 0
   },
   "ARIES Aditya-L1 Support Cell": {
@@ -413,19 +402,19 @@
     "http_status": 200,
     "count": 0,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:17Z",
-    "last_ok_utc": "2026-12-06T21:32:17Z",
+    "checked_utc": "2026-12-07T10:34:10Z",
+    "last_ok_utc": "2026-12-07T10:34:10Z",
     "consecutive_failures": 0
   },
-  "INSPIRE-HEP Conferences (India)": {
-    "source_name": "INSPIRE-HEP Conferences (India)",
-    "url": "https://inspirehep.net/api/conferences",
+  "IUCAA Colloquia & Seminars": {
+    "source_name": "IUCAA Colloquia & Seminars",
+    "url": "https://web.iucaa.in/iucaa/jsp/Colloquia-Seminars-PublicTalk.jsp",
     "status": "ok",
     "http_status": 200,
-    "count": 0,
+    "count": 40,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:21Z",
-    "last_ok_utc": "2026-12-06T21:32:21Z",
+    "checked_utc": "2026-12-07T10:34:10Z",
+    "last_ok_utc": "2026-12-07T10:34:10Z",
     "consecutive_failures": 0
   },
   "RRI Bengaluru (Events)": {
@@ -435,30 +424,19 @@
     "http_status": 200,
     "count": 16,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:20Z",
-    "last_ok_utc": "2026-12-06T21:32:20Z",
+    "checked_utc": "2026-12-07T10:34:13Z",
+    "last_ok_utc": "2026-12-07T10:34:13Z",
     "consecutive_failures": 0
   },
-  "INSPIRE-HEP Conferences (Global)": {
-    "source_name": "INSPIRE-HEP Conferences (Global)",
+  "INSPIRE-HEP Conferences (India)": {
+    "source_name": "INSPIRE-HEP Conferences (India)",
     "url": "https://inspirehep.net/api/conferences",
     "status": "ok",
     "http_status": 200,
-    "count": 50,
+    "count": 0,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:22Z",
-    "last_ok_utc": "2026-12-06T21:32:22Z",
-    "consecutive_failures": 0
-  },
-  "LIGO GWOSC Workshops": {
-    "source_name": "LIGO GWOSC Workshops",
-    "url": "https://gwosc.org/workshops/",
-    "status": "ok",
-    "http_status": 200,
-    "count": 9,
-    "error": null,
-    "checked_utc": "2026-12-06T21:32:18Z",
-    "last_ok_utc": "2026-12-06T21:32:18Z",
+    "checked_utc": "2026-12-07T10:34:15Z",
+    "last_ok_utc": "2026-12-07T10:34:15Z",
     "consecutive_failures": 0
   },
   "ICTP Trieste (Events)": {
@@ -466,10 +444,10 @@
     "url": "https://www.ictp.it/home/events",
     "status": "ok",
     "http_status": 200,
-    "count": 9,
+    "count": 11,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:20Z",
-    "last_ok_utc": "2026-12-06T21:32:20Z",
+    "checked_utc": "2026-12-07T10:34:13Z",
+    "last_ok_utc": "2026-12-07T10:34:13Z",
     "consecutive_failures": 0
   },
   "STScI JWebbinars": {
@@ -479,8 +457,30 @@
     "http_status": 200,
     "count": 58,
     "error": null,
-    "checked_utc": "2026-12-06T21:32:18Z",
-    "last_ok_utc": "2026-12-06T21:32:18Z",
+    "checked_utc": "2026-12-07T10:34:12Z",
+    "last_ok_utc": "2026-12-07T10:34:12Z",
+    "consecutive_failures": 0
+  },
+  "LIGO GWOSC Workshops": {
+    "source_name": "LIGO GWOSC Workshops",
+    "url": "https://gwosc.org/workshops/",
+    "status": "ok",
+    "http_status": 200,
+    "count": 9,
+    "error": null,
+    "checked_utc": "2026-12-07T10:34:12Z",
+    "last_ok_utc": "2026-12-07T10:34:12Z",
+    "consecutive_failures": 0
+  },
+  "INSPIRE-HEP Conferences (Global)": {
+    "source_name": "INSPIRE-HEP Conferences (Global)",
+    "url": "https://inspirehep.net/api/conferences",
+    "status": "ok",
+    "http_status": 200,
+    "count": 50,
+    "error": null,
+    "checked_utc": "2026-12-07T10:34:15Z",
+    "last_ok_utc": "2026-12-07T10:34:15Z",
     "consecutive_failures": 0
   }
 }

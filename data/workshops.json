@@ -332,22 +332,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "42f7330334b2ba6d",
-    "title": "Finding the one: identifying the host of compact binary mergers",
-    "source_name": "IUCAA Colloquia & Seminars",
-    "source_tier": 2,
-    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1100",
-    "start_date": "2026-05-11",
-    "end_date": "2026-05-11",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "IUCAA, Pune",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T15:57:11Z"
-  },
-  {
     "id": "686369886eb69d9e",
     "title": "Exploring the Restless Sky with the Next Generation of Wide-Field Observatories",
     "source_name": "IUCAA Colloquia & Seminars",
@@ -371,24 +355,6 @@
     "url": "https://conferences.uoa.gr/event/126",
     "start_date": "2026-05-15",
     "end_date": "2026-05-15",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "b51b85fd1ebefcf7",
-    "title": "Shanghai International Symposium on Relativistic Astrophysics",
-    "source_name": "indico-tdli.sjtu.edu.cn · CADC Astronomy Meetings (RSS)",
-    "source_tier": 1,
-    "url": "https://indico-tdli.sjtu.edu.cn/event/5006",
-    "start_date": "2026-05-21",
-    "end_date": "2026-05-21",
     "registration_deadline": null,
     "mode": "offline",
     "region_bucket": "global",
@@ -658,24 +624,6 @@
       "astrophysics",
       "high-energy-physics",
       "solar-space"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "d61600f55ab7c8d9",
-    "title": "RR Lyrae and Cepheid Stars 2026: The Rubin Era",
-    "source_name": "noirlab.edu · CADC Astronomy Meetings (RSS)",
-    "source_tier": 1,
-    "url": "https://noirlab.edu/science/events/websites/rrl-cep-2026",
-    "start_date": "2026-07-01",
-    "end_date": "2026-07-01",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [
-      "astrophysics"
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
@@ -1298,38 +1246,6 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
-    "id": "8aabc7551ea1e02b",
-    "title": "scientific activity 13 Aug 2026 17 Dec 2026 PWF Central America: Journal Club and Seminars in Field Theory Online",
-    "source_name": "ICTP Trieste (Events)",
-    "source_tier": 2,
-    "url": "https://indico.ictp.it/event/11343",
-    "start_date": "2026-08-13",
-    "end_date": "2026-08-13",
-    "registration_deadline": null,
-    "mode": "online",
-    "region_bucket": "global",
-    "location_text": "ICTP, Trieste (Public Events)",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:36:06Z"
-  },
-  {
-    "id": "6dd805fd2a23f286",
-    "title": "12th Annual Science at Low Frequencies (SALF XII) conference - 2026",
-    "source_name": "salfconference.org · CADC Astronomy Meetings (RSS)",
-    "source_tier": 1,
-    "url": "https://salfconference.org",
-    "start_date": "2026-08-15",
-    "end_date": "2026-08-15",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "f904b23de430b133",
     "title": "ASC 2027: From the sonata of Kepler and TESS to the symphony of future missions",
     "source_name": "cadiz-meeting2027.ugr.es · CADC Astronomy Meetings (RSS)",
@@ -1862,22 +1778,6 @@
     "topics": [
       "astrophysics"
     ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "2ccc48239e06f78c",
-    "title": "Toward Sub-micro-arcsecond Astrometry: Scientific Opportunities and Measurement Pathways",
-    "source_name": "conf.koushare.com · CADC Astronomy Meetings (RSS)",
-    "source_tier": 1,
-    "url": "https://conf.koushare.com/conf/casfis-smastro2026",
-    "start_date": "2026-09-08",
-    "end_date": "2026-09-08",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
@@ -3560,7 +3460,10 @@
     "mode": "offline",
     "region_bucket": "global",
     "location_text": "",
-    "topics": [],
+    "topics": [
+      "high-energy-physics",
+      "solar-space"
+    ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
@@ -3651,6 +3554,22 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
+    "id": "d2345dee3f84cbe7",
+    "title": "Dec 7-10, 2026 - Toward Sub-Micro-Arcsecond Astrometry: Scientific Opportunities and Measurement Pathways",
+    "source_name": "conf.koushare.com · USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://conf.koushare.com/conf/casfis-smastro2026",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-10",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-07T10:34:18Z"
+  },
+  {
     "id": "04b1035880dd95cc",
     "title": "Dec 7-11, 2026 - AGU26",
     "source_name": "agu.org · USRA / LPI Planetary Sciences (RSS)",
@@ -3681,6 +3600,22 @@
     "topics": [],
     "cost_hint": "paid",
     "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "07a92fe387a0da78",
+    "title": "Dec 7-12, 2026 - 12th Annual Science at Low Frequencies (SALF XII) Conference 2026",
+    "source_name": "salfconference.org · USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://salfconference.org",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-12",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-05T12:33:29Z"
   },
   {
     "id": "b9c01b88ef418335",
@@ -3718,6 +3653,59 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "2afbd8fa8b3bddc9",
+    "title": "school 07 Dec 2026 12 Dec 2026 High Energy, Cosmology and Astroparticle Physics Bangkok School on Cosmology | (smr 4203) Physical",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://indico.ictp.it/event/11129",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [
+      "astrophysics",
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-07T10:34:19Z"
+  },
+  {
+    "id": "9d26f617a4039e5f",
+    "title": "scientific activity 07 Dec 2026 08 Dec 2026 Workshop of the Probability and Stochastic Analysis Trimester Programm... Physical",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://indico.ictp.it/event/11378",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-07T10:34:19Z"
+  },
+  {
+    "id": "aa1b90a8fe13592c",
+    "title": "workshop 07 Dec 2026 18 Dec 2026 Condensed Matter and Statistical Physics *** CANCELLED *** African Biophysics Workshop in Experimental and Comp... Physical",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://indico.ictp.it/event/11112",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-07T10:34:19Z"
   },
   {
     "id": "e5d6050dfcd632f9",
@@ -4194,6 +4182,22 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "471b0dd8ccf00e7e",
+    "title": "When Do Disks Become Bars? A Global Stability Criterion",
+    "source_name": "IUCAA Colloquia & Seminars",
+    "source_tier": 2,
+    "url": "https://web.iucaa.in/iucaa/jsp/Abstract.jsp?id=1141",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "IUCAA, Pune",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-07T10:34:19Z"
   },
   {
     "id": "806ec284d5085259",
@@ -5676,6 +5680,24 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
+    "id": "d3a4250622743e9a",
+    "title": "Apr 4-9, 2027 - European Geophysical Union General Assembly 2027",
+    "source_name": "egu27.eu · USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://www.egu27.eu",
+    "start_date": "2027-04-04",
+    "end_date": "2027-04-09",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-07T10:34:18Z"
+  },
+  {
     "id": "273b020517b3c7e0",
     "title": "Quantum Fields to Cosmic Signatures: Probing Particle Production in the Early Universe",
     "source_name": "INSPIRE-HEP Conferences (Global)",
@@ -6015,6 +6037,24 @@
     "first_seen_utc": "2026-12-05T12:33:29Z"
   },
   {
+    "id": "3d63279a431bfc37",
+    "title": "Jun 11-16, 2027 - TNO2027: The Tran-Neptunian Solar System Meeting",
+    "source_name": "tno2027.org · USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://tno2027.org",
+    "start_date": "2027-06-11",
+    "end_date": "2027-06-16",
+    "registration_deadline": null,
+    "mode": "hybrid",
+    "region_bucket": "india_other",
+    "location_text": "",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-07T10:34:18Z"
+  },
+  {
     "id": "e72cad310b61a6eb",
     "title": "Emergent Reasoning: LLMs and Agents in Physics",
     "source_name": "Perimeter Institute (Indico)",
@@ -6163,6 +6203,72 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
+    "id": "7eaa6d7332bf35f1",
+    "title": "Jul 8-10, 2027 - ExoSLAM Summer School",
+    "source_name": "exoclimes.org · USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://exoclimes.org/exoslam.html",
+    "start_date": "2027-07-08",
+    "end_date": "2027-07-10",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-07T10:34:19Z"
+  },
+  {
+    "id": "5e01812823e304d6",
+    "title": "Jul 11-16, 2027 - 2027 IEEE International Geoscience and Remote Sensing Symposium",
+    "source_name": "2027.ieeeigarss.org · USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://2027.ieeeigarss.org",
+    "start_date": "2027-07-11",
+    "end_date": "2027-07-16",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-07T10:34:19Z"
+  },
+  {
+    "id": "ca37daa6bcfe297c",
+    "title": "Jul 11-16, 2027 - ExoClimes VIII",
+    "source_name": "exoclimes.org · USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://exoclimes.org/exoclimes_viii.html",
+    "start_date": "2027-07-11",
+    "end_date": "2027-07-16",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-07T10:34:19Z"
+  },
+  {
+    "id": "7f1ac98191d91bdd",
+    "title": "Jul 11-16, 2027 - Goldschmidt 2027",
+    "source_name": "conf.goldschmidt.info · USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://conf.goldschmidt.info/goldschmidt/2027/meetingapp.cgi/Home/0",
+    "start_date": "2027-07-11",
+    "end_date": "2027-07-16",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-07T10:34:19Z"
+  },
+  {
     "id": "3b62b326621d8a6e",
     "title": "Practice and Experience in Advanced Research Computing",
     "source_name": "INSPIRE-HEP Conferences (Global)",
@@ -6270,6 +6376,24 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T17:19:59Z"
+  },
+  {
+    "id": "43ed01d7658e8852",
+    "title": "Sep 19-24, 2027 - Europlanet Science Congress (EPSC)",
+    "source_name": "europlanet.org · USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://www.europlanet.org/european-planetary-science-congress",
+    "start_date": "2027-09-19",
+    "end_date": "2027-09-24",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-07T10:34:19Z"
   },
   {
     "id": "bbc134e5d19b226b",
@@ -6613,22 +6737,20 @@
     "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
-    "id": "4e8d7c2dc4bc9e09",
-    "title": "Exploring Supermassive Black Holes and Their Environments through AGN Variability",
+    "id": "a309c71b03731442",
+    "title": "Enigma of two-dimensional melting in disordered environments",
     "source_name": "RRI Bengaluru (Events)",
     "source_tier": 2,
-    "url": "https://www.rri.res.in/events/exploring-supermassive-black-holes-and-their-environments-through-agn-variability",
+    "url": "https://www.rri.res.in/events/enigma-two-dimensional-melting-disordered-environments",
     "start_date": null,
     "end_date": null,
     "registration_deadline": null,
     "mode": "offline",
-    "region_bucket": "india_other",
+    "region_bucket": "kolkata_howrah",
     "location_text": "RRI, Bengaluru",
-    "topics": [
-      "gravitational-waves"
-    ],
+    "topics": [],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
+    "first_seen_utc": "2026-12-07T10:34:19Z"
   },
   {
     "id": "d3f371168695bb3b",
@@ -6752,6 +6874,22 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T17:19:59Z"
+  },
+  {
+    "id": "d6421cb7c276fded",
+    "title": "Mind the gap",
+    "source_name": "RRI Bengaluru (Events)",
+    "source_tier": 2,
+    "url": "https://www.rri.res.in/events/mind-gap",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "RRI, Bengaluru",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-07T10:34:19Z"
   },
   {
     "id": "1a7b50f54ed4e4e5",
@@ -6886,22 +7024,6 @@
     "topics": [
       "high-energy-physics"
     ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "d35674b5a6256905",
-    "title": "Rayleigh Scattering of CMB to constrain Primordial Magnetic Fields",
-    "source_name": "RRI Bengaluru (Events)",
-    "source_tier": 2,
-    "url": "https://www.rri.res.in/events/rayleigh-scattering-cmb-constrain-primordial-magnetic-fields",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "RRI, Bengaluru",
-    "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },

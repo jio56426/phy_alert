@@ -1989,22 +1989,6 @@
     "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
-    "id": "1b379dd8e8873fdd",
-    "title": "S3 Seminar: Investigating the performance of the stereoscopic disambiguation method under various observational configurations (Xiang Li)",
-    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
-    "source_tier": 1,
-    "url": "https://www.mps.mpg.de/events/46735/3974399",
-    "start_date": "2026-09-29",
-    "end_date": "2026-09-29",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "382b6ea50454a849",
     "title": "An alien called the Oosterhoff dichotomy?",
     "source_name": "IUCAA Colloquia & Seminars",
@@ -2409,22 +2393,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "0e75026af0d56063",
-    "title": "PGS: The role of fragmentation in close-in planet formation around late M dwarfs (Mariana Sanchez)",
-    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
-    "source_tier": 1,
-    "url": "https://www.mps.mpg.de/events/47021/3974399",
-    "start_date": "2026-10-13",
-    "end_date": "2026-10-13",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "f2c9a0c24990fd9d",
     "title": "4th Gravitational Wave School",
     "source_name": "indico.global · CADC Astronomy Meetings (RSS)",
@@ -2681,22 +2649,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "3a8787f4646a0816",
-    "title": "scientific activity 26 Oct 2026 30 Dec 2026 PWF Yemen: School for Young Medical Physicists (SYMP) in Yemen and Con... Online",
-    "source_name": "ICTP Trieste (Events)",
-    "source_tier": 2,
-    "url": "https://indico.ictp.it/event/11530",
-    "start_date": "2026-10-26",
-    "end_date": "2026-10-26",
-    "registration_deadline": null,
-    "mode": "online",
-    "region_bucket": "global",
-    "location_text": "ICTP, Trieste (Public Events)",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:36:06Z"
   },
   {
     "id": "e407104b075efe15",
@@ -3187,42 +3139,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "2323a7e8fc2bb0bb",
-    "title": "S3 Seminar: Investigating high-speed outflows from a coronal hole with UV spectroscopy (Mario Roco Moraleda)",
-    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
-    "source_tier": 1,
-    "url": "https://www.mps.mpg.de/events/46736/3974399",
-    "start_date": "2026-11-30",
-    "end_date": "2026-11-30",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "0292ab79278d4ede",
-    "title": "S3 Seminar: Tracing Stellar Activity in PLATO Stars with High-Resolution Spectroscopy (Lisa-Marie Beckmann)",
-    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
-    "source_tier": 1,
-    "url": "https://www.mps.mpg.de/events/46734/3974399",
-    "start_date": "2026-11-30",
-    "end_date": "2026-11-30",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "78d6cd368004baba",
     "title": "10 Years of GRAVITY at VLTI",
     "source_name": "ESO · CADC Astronomy Meetings (RSS)",
@@ -3413,42 +3329,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "cf096f9d748999d3",
-    "title": "ESPOS: Solar prominences: \"Collections of cold plasma suspended within the atmosphere (Jack Jenkins)",
-    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
-    "source_tier": 1,
-    "url": "https://www.mps.mpg.de/events/47635/3974399",
-    "start_date": "2026-12-04",
-    "end_date": "2026-12-04",
-    "registration_deadline": null,
-    "mode": "online",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [
-      "solar-space"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T16:26:54Z"
-  },
-  {
-    "id": "08255ebdee6325d6",
-    "title": "PGS: Forming the first planetesimals in the solar system at the water ice line (Nerea Gurrutxaga)",
-    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
-    "source_tier": 1,
-    "url": "https://www.mps.mpg.de/events/47019/3974399",
-    "start_date": "2026-12-04",
-    "end_date": "2026-12-04",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [
-      "solar-space"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "3822524423007187",
     "title": "UK & Ireland Discs Meeting",
     "source_name": "ukidiscs.github.io · CADC Astronomy Meetings (RSS)",
@@ -3468,22 +3348,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "ca44393be2f5f0a8",
-    "title": "seminars 04 Dec 2026 26 Feb 2027 Earth System Physics Current Weather - Fridays 14:30 CET Hybrid",
-    "source_name": "ICTP Trieste (Events)",
-    "source_tier": 2,
-    "url": "https://indico.ictp.it/event/11291",
-    "start_date": "2026-12-04",
-    "end_date": "2026-12-04",
-    "registration_deadline": null,
-    "mode": "hybrid",
-    "region_bucket": "global",
-    "location_text": "ICTP, Trieste (Public Events)",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:36:06Z"
-  },
-  {
     "id": "8d522fa35476f9a3",
     "title": "Rubin2036-II: The Road to Astro2030",
     "source_name": "noirlab.edu · CADC Astronomy Meetings (RSS)",
@@ -3500,58 +3364,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:10Z"
-  },
-  {
-    "id": "ce8a4f66267a9a22",
-    "title": "scientific activity 05 Dec 2026 07 Dec 2026 PWF Kenya: Materials Science at Synchrotrons Physical",
-    "source_name": "ICTP Trieste (Events)",
-    "source_tier": 2,
-    "url": "https://indico.ictp.it/event/11577",
-    "start_date": "2026-12-05",
-    "end_date": "2026-12-05",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "ICTP, Trieste (Public Events)",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T15:57:11Z"
-  },
-  {
-    "id": "53899fd1e807cf57",
-    "title": "26th Australian Institute of Physics (AIP) Congress",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://www.aip.org.au/CONGRESS",
-    "start_date": "2026-12-07",
-    "end_date": "2026-12-11",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Sydney, Australia",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "3d70131cf9bf05e9",
-    "title": "3rd International Workshop on the physics of Ultra Peripheral Collisions (UPC 2026)",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.cern.ch/event/1648300",
-    "start_date": "2026-12-07",
-    "end_date": "2026-12-12",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Playa del Carmen, Mexico",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "d2345dee3f84cbe7",
@@ -3616,43 +3428,6 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:33:29Z"
-  },
-  {
-    "id": "b9c01b88ef418335",
-    "title": "The View from Within: What Can Embedded Observers (Not) Learn? (Virtual)",
-    "source_name": "Perimeter Institute (Indico)",
-    "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2781",
-    "start_date": "2026-12-07",
-    "end_date": "2026-12-07",
-    "registration_deadline": null,
-    "mode": "online",
-    "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, PI/3-301",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "4f0566a342184ac8",
-    "title": "Tutorial - Quantum Field Theory I (Core), Phys 601",
-    "source_name": "Perimeter Institute (Indico)",
-    "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2518",
-    "start_date": "2026-12-07",
-    "end_date": "2026-12-07",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
-    "topics": [
-      "high-energy-physics",
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "2afbd8fa8b3bddc9",
@@ -3727,24 +3502,6 @@
     "first_seen_utc": "2026-12-06T16:26:59Z"
   },
   {
-    "id": "648afeea9754d786",
-    "title": "Interactive Talk on Quadratic Estimators",
-    "source_name": "Perimeter Institute (Indico)",
-    "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2775",
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-08",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-400",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "94d48765eab6a243",
     "title": "Lecture - Statistics for Cosmological Surveys, AMATH 900",
     "source_name": "Perimeter Institute (Indico)",
@@ -3776,22 +3533,6 @@
       "computing-ml"
     ],
     "cost_hint": "paid",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "d023a19bf35cca4a",
-    "title": "Microlocal perverse schobers",
-    "source_name": "Perimeter Institute (Indico)",
-    "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2868",
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-08",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, PI/3-301",
-    "topics": [],
-    "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
@@ -3829,22 +3570,55 @@
     "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
-    "id": "99166e47c4887413",
-    "title": "Tutorial - Relativity (Core), PHYS 604",
-    "source_name": "Perimeter Institute (Indico)",
-    "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2542",
+    "id": "b11a5ed9cd9fea87",
+    "title": "scientific activity 08 Dec 2026 PWF Annual Meeting 2026 Physical",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://indico.ictp.it/event/11582",
     "start_date": "2026-12-08",
     "end_date": "2026-12-08",
     "registration_deadline": null,
     "mode": "offline",
     "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-08T03:13:58Z"
+  },
+  {
+    "id": "1179de9aa162f93a",
+    "title": "seminars 08 Dec 2026 02 Mar 2027 Earth System Physics ESP Seminar - Tuesdays 11:00 CET Hybrid",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://indico.ictp.it/event/11306",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-08",
+    "registration_deadline": null,
+    "mode": "hybrid",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-08T03:13:58Z"
+  },
+  {
+    "id": "f8c9f033e85b8b0b",
+    "title": "seminars 08 Dec 2026 High Energy, Cosmology and Astroparticle Physics HECAP Seminar by Oriol Pujolas - The Singular Tale of Domain Walls Hybrid",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://indico.ictp.it/event/11509",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-08",
+    "registration_deadline": null,
+    "mode": "hybrid",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
     "topics": [
-      "gravitational-waves"
+      "astrophysics",
+      "high-energy-physics"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "82347101b394ba71",
@@ -4348,8 +4122,8 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "2c0025da2d22d96f",
-    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "id": "d38d80f7e02501d1",
+    "title": "Lecture - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2898",
@@ -4363,7 +4137,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "2d4ae3525a7bbae6",
@@ -4403,8 +4177,8 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
-    "id": "1789d8d70487863d",
-    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "id": "14c8aec0f1df056c",
+    "title": "Lecture - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2899",
@@ -4418,7 +4192,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "8d5d6e3d17986ca3",
@@ -4455,8 +4229,8 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "ef0be35acd4ef244",
-    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "id": "e90f6f4fc61e657c",
+    "title": "Lecture - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2901",
@@ -4470,7 +4244,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "9b28e36f9d6c1d61",
@@ -4492,8 +4266,8 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "614d01da5c5c2a9f",
-    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "id": "0b61cd4040b863b1",
+    "title": "Tutorial - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2916",
@@ -4507,7 +4281,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "254c82d1a2dd9bdb",
@@ -4563,8 +4337,8 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
-    "id": "bb89a717b9251801",
-    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "id": "8bf1e1ad1e1b4874",
+    "title": "Lecture - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2902",
@@ -4578,7 +4352,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "93ba3e09ab831223",
@@ -4618,8 +4392,8 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
-    "id": "bbc732bdb06ad809",
-    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "id": "1f34a90e86f1739f",
+    "title": "Tutorial - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2917",
@@ -4633,7 +4407,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "b0bb2c7d64a3f0fa",
@@ -4687,8 +4461,8 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "b657c5ca011af473",
-    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "id": "19814973a582c4e2",
+    "title": "Lecture - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2904",
@@ -4702,7 +4476,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "ff38cd92081df88e",
@@ -4724,8 +4498,8 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "ddc79c36355d94c2",
-    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "id": "f2303d07bfcef20a",
+    "title": "Tutorial - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2918",
@@ -4739,7 +4513,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "1696ff05d4590346",
@@ -4830,8 +4604,8 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "77e65c3cac49dafe",
-    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "id": "c37fbd3e846ce6f7",
+    "title": "Tutorial - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2919",
@@ -4845,7 +4619,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "772b05e9c9d0899c",
@@ -4866,8 +4640,8 @@
     "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
-    "id": "ff2819d482ae5e63",
-    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "id": "fd1d0bb9768bc47b",
+    "title": "Lecture - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2906",
@@ -4881,7 +4655,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "337bc2124a8efd70",
@@ -4938,8 +4712,8 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "3da601f491be028b",
-    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "id": "e468ec72a8448f27",
+    "title": "Tutorial - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2920",
@@ -4953,7 +4727,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "35d8e12b36fbaaa6",
@@ -5009,8 +4783,8 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "0a95ced3eb2669c5",
-    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "id": "06a044edd281c963",
+    "title": "Lecture - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2907",
@@ -5024,7 +4798,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "1babeb4fc84bdfb5",
@@ -5043,8 +4817,8 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "2ec89a427f80f317",
-    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "id": "4e21d8f5a2389005",
+    "title": "Tutorial - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2921",
@@ -5058,7 +4832,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "473e1f4996580d6b",
@@ -5095,8 +4869,8 @@
     "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
-    "id": "b0aff0ed2b3e19de",
-    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "id": "ad6cb7786375fed0",
+    "title": "Lecture - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2909",
@@ -5110,7 +4884,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "ee88c7e25c39a6e4",
@@ -5132,8 +4906,8 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "95d5e72e9492938e",
-    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "id": "a54d40deba75c196",
+    "title": "Tutorial - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2922",
@@ -5147,7 +4921,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "80cef0dcb6c483da",
@@ -5359,8 +5133,8 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "6b3032cced6efa07",
-    "title": "Lecture - Advance General Relativity (Elective), PHYS 777",
+    "id": "4569b6325851b673",
+    "title": "Lecture - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2911",
@@ -5374,7 +5148,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "db548a74453c05a6",
@@ -5412,8 +5186,8 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "05872398026e12c7",
-    "title": "Tutorial - Advance General Relativity (Elective), PHYS 777",
+    "id": "6ec91dbc122b1f97",
+    "title": "Tutorial - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
     "url": "https://events.perimeterinstitute.ca/event/2923",
@@ -5427,7 +5201,7 @@
       "gravitational-waves"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "dfa74c0c84f817f3",
@@ -5753,6 +5527,24 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T17:19:59Z"
+  },
+  {
+    "id": "415a20df15165c04",
+    "title": "13th International Workshop on Charm Physics",
+    "source_name": "INSPIRE-HEP Conferences (Global)",
+    "source_tier": 1,
+    "url": "https://indico.cern.ch/event/1720270",
+    "start_date": "2027-05-10",
+    "end_date": "2027-05-14",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Rio de Janeiro, Brazil",
+    "topics": [
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "b51fb5d0e5374928",
@@ -6201,6 +5993,22 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T17:19:59Z"
+  },
+  {
+    "id": "75454ffed6bdaa59",
+    "title": "CRISM V",
+    "source_name": "INSPIRE-HEP Conferences (Global)",
+    "source_tier": 1,
+    "url": "https://crism2027.sciencesconf.org",
+    "start_date": "2027-07-05",
+    "end_date": "2027-07-09",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Grenoble, France",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
     "id": "7eaa6d7332bf35f1",

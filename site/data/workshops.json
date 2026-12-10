@@ -34,24 +34,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "ca062e18c09d76d1",
-    "title": "Recent Trends in Condensed Matter Physics” on 19th February, 2026.",
-    "source_name": "IACS Kolkata (Events)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/RTCMP_2026/home.html",
-    "start_date": "2026-02-19",
-    "end_date": "2026-02-19",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "14cf512844e43726",
     "title": "Low-Metallicity ISM and Star Formation at All Redshifts",
     "source_name": "lowz-ism-sf27.sciencesconf.org · CADC Astronomy Meetings (RSS)",
@@ -188,24 +170,6 @@
       "astrophysics"
     ],
     "cost_hint": "free",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
-    "id": "3ef9ee9c1eaaffae",
-    "title": "A discussion meeting on Spectroscopy of Advanced Materials–Experiment and Theory (SAMET) on 30th March 2026",
-    "source_name": "IACS Kolkata (Events)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/event/images/event_30-03-267461.pdf",
-    "start_date": "2026-03-30",
-    "end_date": "2026-03-30",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
@@ -1173,42 +1137,6 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
-    "id": "e9ffd7712694e6ad",
-    "title": "Locality of deep thermalisation through the lens of entanglement teleportation",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_07-08-265155.pdf",
-    "start_date": "2026-08-12",
-    "end_date": "2026-08-12",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
-    "id": "9b36a4778b90ad38",
-    "title": "Quantum criticality and emergent Lorentz symmetry in non-Hermitian Dirac materials",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_07-08-264041.pdf",
-    "start_date": "2026-08-12",
-    "end_date": "2026-08-12",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "d95c4eca745494da",
     "title": "Tidal Love Numbers of Black Holes",
     "source_name": "IUCAA Colloquia & Seminars",
@@ -1225,25 +1153,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:11Z"
-  },
-  {
-    "id": "42ed44487f7b234b",
-    "title": "Gravitational Waves from Mergers as a Probe of Particle Dark Matter",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_23-07-265495.pdf",
-    "start_date": "2026-08-13",
-    "end_date": "2026-08-13",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "gravitational-waves",
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "f904b23de430b133",
@@ -1318,25 +1227,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "1e0fbaff4749942d",
-    "title": "An Introduction to Generalized Symmetries in Quantum Field Theory",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_14-08-269923.pdf",
-    "start_date": "2026-08-17",
-    "end_date": "2026-08-17",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "high-energy-physics",
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "c81574968522523c",
     "title": "Cosmology in an extended parameter space: new constraints on dark energy and neutrino masses with DESI BAO",
     "source_name": "IUCAA Colloquia & Seminars",
@@ -1354,24 +1244,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:11Z"
-  },
-  {
-    "id": "b29b1d917cbddaa2",
-    "title": "Dissipative Dynamics in Correlated Systems: From Majorana Decoherence to Strange Metallic Transport",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_07-08-269593.pdf",
-    "start_date": "2026-08-19",
-    "end_date": "2026-08-19",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "2535d1a37f2e4a7c",
@@ -1406,24 +1278,6 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "4174f063a51cd926",
-    "title": "Supersymmetry and Attractors in N=4 supergravity: Superconformal Approach",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_07-08-265162.pdf",
-    "start_date": "2026-08-19",
-    "end_date": "2026-08-19",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "b58751e0af31ec9b",
@@ -1481,25 +1335,6 @@
     "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
-    "id": "d4e913107550add9",
-    "title": "Refractive neutrino masses in the solar DM halo: Can the dark-LMA solution be revived?",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_11-08-267081.pdf",
-    "start_date": "2026-08-20",
-    "end_date": "2026-08-20",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "high-energy-physics",
-      "solar-space"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "40dfabb4f825fa1a",
     "title": "Quenched, or just Napping? Mass Assembly in Post-Starburst Galaxies at Cosmic Dawn with JWST",
     "source_name": "IUCAA Colloquia & Seminars",
@@ -1516,61 +1351,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:11Z"
-  },
-  {
-    "id": "38b502a7ac196f0f",
-    "title": "A Tale of Two Lives of the CMS Experiment at the LHC",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_17-08-266798.pdf",
-    "start_date": "2026-08-26",
-    "end_date": "2026-08-26",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
-    "id": "c26aaecdbf8dc192",
-    "title": "Quantum criticality and emergent Lorentz symmetry in non-Hermitian Dirac materials",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_07-08-269405.pdf",
-    "start_date": "2026-08-26",
-    "end_date": "2026-08-26",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
-    "id": "5453e0ae278fe1b3",
-    "title": "An Introduction to Generalized Symmetries in Quantum Field Theory",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_17-08-261491.pdf",
-    "start_date": "2026-08-27",
-    "end_date": "2026-08-27",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "high-energy-physics",
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "894171cae4a07db2",
@@ -1641,24 +1421,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "fee0d387e702a783",
-    "title": "Detecting and Localizing Gravitational-Wave Sources, in Present and Next Generation of Ground-based Detectors",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_21-08-264282.pdf",
-    "start_date": "2026-09-02",
-    "end_date": "2026-09-02",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "gravitational-waves"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "f4c68fac93faa015",
@@ -1780,22 +1542,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "6f6bc2e1d493720c",
-    "title": "Quarkonia Production in Modified NRQCD",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_18-08-269263.pdf",
-    "start_date": "2026-09-09",
-    "end_date": "2026-09-09",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "c3bfb1ad0ce99a9a",
@@ -1921,22 +1667,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "04755dee13ac841b",
-    "title": "Atomically Engineered Interfaces for CMOS and Beyond-CMOS Devices",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_21-09-266649.pdf",
-    "start_date": "2026-09-28",
-    "end_date": "2026-09-28",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "3d13ed92b25934ad",
@@ -2193,25 +1923,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "ef826e2291fe7a2f",
-    "title": "Probing Boosted Top-Quark Decay through Flavour-Violating Interactions at the LHC Using Supervised and Unsupervised Machine Learning",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_22-09-262651.pdf",
-    "start_date": "2026-10-07",
-    "end_date": "2026-10-07",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "computing-ml",
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "909c7d9a101a8028",
     "title": "Sources of Hard Ionizing Radiation in Starburst Galaxies",
     "source_name": "aspenphys.org · CADC Astronomy Meetings (RSS)",
@@ -2249,24 +1960,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "5cd0ab4a82402e71",
-    "title": "Cavity-induced localization and entanglement dynamics of ultracold atoms",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_30-09-269448.pdf",
-    "start_date": "2026-10-08",
-    "end_date": "2026-10-08",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "b4cf744b84ef9943",
     "title": "Les Houches school of physics \"Numerical astrophysical fluid dynamics at the Exascale era\"",
     "source_name": "exastro2027.sciencesconf.org · CADC Astronomy Meetings (RSS)",
@@ -2301,24 +1994,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "f77757653baf7306",
-    "title": "Gravitational Physics at Boundaries: Horizon Symmetries, Entropy and Flux.",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_09-10-267974.pdf",
-    "start_date": "2026-10-09",
-    "end_date": "2026-10-09",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "gravitational-waves"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "03ae96654e49caea",
     "title": "WST UK Community Workshop",
     "source_name": "indico.ast.cam.ac.uk · CADC Astronomy Meetings (RSS)",
@@ -2335,24 +2010,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "6695e1564e35d20e",
-    "title": "When Earth Turns: Fast Inference for Day-Long Gravitational-Wave Signals",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_09-10-264638.pdf",
-    "start_date": "2026-10-09",
-    "end_date": "2026-10-09",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "gravitational-waves"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "bc3deed78eb9b398",
@@ -2441,24 +2098,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "d8a7cdabbb58b6b1",
-    "title": "Global $U(1)$ symmetry preserving beyond mean-field approach to the Bose-Hubbard model",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_05-10-267901.pdf",
-    "start_date": "2026-10-14",
-    "end_date": "2026-10-14",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "ad70536b85ec41fa",
@@ -2755,24 +2394,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "441da0cd2a14b41e",
-    "title": "Flat bands from graph topology – a new platform to unify strongly correlated superconductivity",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_15-10-263829.pdf",
-    "start_date": "2026-10-29",
-    "end_date": "2026-10-29",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "ccf33e8e22f67ce8",
     "title": "Scientific Writing for Young Astronomers (SWYA) School",
     "source_name": "swya.org · CADC Astronomy Meetings (RSS)",
@@ -2958,24 +2579,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "553adec25d734eef",
-    "title": "IceCube: An Extraordinary Detector for the High-Energy Universe",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_09-10-261479.pdf",
-    "start_date": "2026-11-13",
-    "end_date": "2026-11-13",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "4839280acb06ecfb",
     "title": "Cosmology on Safari 2027",
     "source_name": "cosmosafari.co.za · CADC Astronomy Meetings (RSS)",
@@ -3032,43 +2635,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "edb7c10037fbf522",
-    "title": "Collider prospects for light bosons at the GeV scale",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_17-11-262580.pdf",
-    "start_date": "2026-11-18",
-    "end_date": "2026-11-18",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
-    "id": "3978ca3c4ddad50b",
-    "title": "Hidden Positivity in Quantum Field Theory: From Geometry to Bootstrap Techniques",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_03-11-262087.pdf",
-    "start_date": "2026-11-18",
-    "end_date": "2026-11-18",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "high-energy-physics",
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "32a6ec8e0db4ff12",
     "title": "887th Wilhelm and Else Heraeus Seminar on Neutron Stars & Pulsars: From Ultra-Dense Matter to Multi-Wavelength Radiation",
     "source_name": "projects.mpe.mpg.de · CADC Astronomy Meetings (RSS)",
@@ -3101,24 +2667,6 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:11Z"
-  },
-  {
-    "id": "e5c78cecae23aca5",
-    "title": "Towards a Parke–Taylor Analogue in AdS/dS",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_06-11-262969.pdf",
-    "start_date": "2026-11-19",
-    "end_date": "2026-11-19",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "d33fe1bb675b1ff0",
@@ -3603,43 +3151,6 @@
     "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
-    "id": "82347101b394ba71",
-    "title": "2ndInternational Conference on Next-Gen Quantum and Advanced Computing: Algorithms, Security, and Beyond",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://conference.manipal.edu/nqcomp2026/index.html",
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-11",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "Bengaluru, India",
-    "topics": [
-      "computing-ml",
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "e3863d92a9a88294",
-    "title": "A quantum quantum Monte Carlo method",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_25-11-263375.pdf",
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-09",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "6cb790ee8d58a1eb",
     "title": "Quasars and AGN: Past, Present and Future Conference in Memory of Paul Hewitt",
     "source_name": "ast.cam.ac.uk · CADC Astronomy Meetings (RSS)",
@@ -3658,42 +3169,6 @@
     "first_seen_utc": "2026-12-09T00:22:23Z"
   },
   {
-    "id": "00171bda3bb43700",
-    "title": "String Data 2026",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://rakkyeongseong.github.io/stringdata2026",
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-11",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Ulsan, South Korea",
-    "topics": [
-      "computing-ml"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "fda7bcdba1107877",
-    "title": "TBA - Quantum Information Seminar",
-    "source_name": "Perimeter Institute (Indico)",
-    "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2784",
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-09",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-405",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "e1fb02b046cd0c6d",
     "title": "The Cosmic Ray Connection: From Heliospheric Plasmas to Galaxies and Clusters",
     "source_name": "kitp.ucsb.edu · CADC Astronomy Meetings (RSS)",
@@ -3708,57 +3183,6 @@
     "topics": [
       "astrophysics"
     ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-09T00:22:23Z"
-  },
-  {
-    "id": "2447c1208b7dc7dd",
-    "title": "colloquia 09 Dec 2026 AI for Scientific Discovery Colloquia Series - Generative AI and Diffu... Physical",
-    "source_name": "ICTP Trieste (Events)",
-    "source_tier": 2,
-    "url": "https://indico.ictp.it/event/11552",
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-09",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "ICTP, Trieste (Public Events)",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-09T00:22:23Z"
-  },
-  {
-    "id": "da1a5a8b7e1f604a",
-    "title": "seminars 09 Dec 2026 Condensed Matter and Statistical Physics CMSP Seminar (Atomistic Simulation Seminar Series): Ice Nucleation on ... Physical",
-    "source_name": "ICTP Trieste (Events)",
-    "source_tier": 2,
-    "url": "https://indico.ictp.it/event/11583",
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-09",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "ICTP, Trieste (Public Events)",
-    "topics": [
-      "computing-ml",
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-09T00:22:23Z"
-  },
-  {
-    "id": "827bec9f14f8d597",
-    "title": "seminars 09 Dec 2026 Mathematics Special Lecture: Instanton counting on blowup Physical",
-    "source_name": "ICTP Trieste (Events)",
-    "source_tier": 2,
-    "url": "https://indico.ictp.it/event/11587",
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-09",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "ICTP, Trieste (Public Events)",
-    "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-09T00:22:23Z"
   },
@@ -3782,40 +3206,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "4a3e03a2bd9ab58e",
-    "title": "Cutting And Gluing Cosmological Correlators",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_02-12-269162.pdf",
-    "start_date": "2026-12-10",
-    "end_date": "2026-12-10",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
-    "id": "0489669b606732a7",
-    "title": "The nature of error correction",
-    "source_name": "Perimeter Institute (Indico)",
-    "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2761",
-    "start_date": "2026-12-10",
-    "end_date": "2026-12-10",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, PI/2-292",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "017405bbc91c6099",
     "title": "Transformers from the Ground Up",
     "source_name": "Perimeter Institute (Indico)",
@@ -3832,22 +3222,52 @@
     "first_seen_utc": "2026-12-06T16:26:59Z"
   },
   {
-    "id": "85dec30e4a291273",
-    "title": "Two Unconventional Routes to Suppress Thermalization",
-    "source_name": "IACS Kolkata (Seminars)",
+    "id": "1ddfded5973ff1c6",
+    "title": "ceremonies 10 Dec 2026 2026 Spirit of Salam Award Ceremony Physical",
+    "source_name": "ICTP Trieste (Events)",
     "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_04-12-265215.pdf",
+    "url": "https://indico.ictp.it/event/11578",
     "start_date": "2026-12-10",
     "end_date": "2026-12-10",
     "registration_deadline": null,
     "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "quantum-condensed"
-    ],
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
+    "first_seen_utc": "2026-12-10T04:41:10Z"
+  },
+  {
+    "id": "243874139ee2adcd",
+    "title": "seminars 10 Dec 2026 Quantitative Life Sciences QLS Seminar - Energy transport from an active medium Physical",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://indico.ictp.it/event/11592",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-10",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-10T04:41:10Z"
+  },
+  {
+    "id": "276b1a862f5a26eb",
+    "title": "seminars 10 Dec 2026 Quantitative Life Sciences QLS Seminar - First-passage percolation: geodesics and isochrones in d... Physical",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://indico.ictp.it/event/11590",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-10",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-10T04:41:10Z"
   },
   {
     "id": "0e4730d711194559",
@@ -3957,24 +3377,6 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
-    "id": "231d6ccebb2c68b2",
-    "title": "Shaping global behaviour by local dynamical interventions: Classical and Quantum",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_03-12-267261.pdf",
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-14",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "c66bd1307f58cb1f",
     "title": "Workshop on Black Holes: Theory & Observations from 14-19 Dec 2026 at VBO, Kavalur",
     "source_name": "ASI Announcements",
@@ -3993,24 +3395,6 @@
     "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
-    "id": "5083b0571325bd35",
-    "title": "Modelling Neutron Star Tides: From Newtonian Gravity to General Relativity",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_04-12-269935.pdf",
-    "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "gravitational-waves"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "0a19a485a1d855ba",
     "title": "Speaker & Affiliation",
     "source_name": "IUCAA Colloquia & Seminars",
@@ -4025,6 +3409,38 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-09T00:22:23Z"
+  },
+  {
+    "id": "a78d629e07a9c0ee",
+    "title": "TBA - Grad Seminar - 3:00 pm",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2953",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-400",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-10T04:41:10Z"
+  },
+  {
+    "id": "04db1e66951971ca",
+    "title": "TBA - Grad Seminar - 3:30 pm",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2954",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-400",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-10T04:41:10Z"
   },
   {
     "id": "806ec284d5085259",
@@ -4064,6 +3480,25 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "55942f84032608f8",
+    "title": "XXVII DAE-BRNS HIGH ENERGY PHYSICS SYMPOSIUM 2026",
+    "source_name": "INSPIRE-HEP Conferences (Global)",
+    "source_tier": 1,
+    "url": "https://inspirehep.net/conferences/3197159",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-20",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "Hyderabad, India",
+    "topics": [
+      "astrophysics",
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-10T04:41:10Z"
   },
   {
     "id": "3b31d35adeda79f5",
@@ -6030,6 +5465,22 @@
     ],
     "cost_hint": "paid",
     "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "02f65e6030f24167",
+    "title": "The 60th Fermilab Users and Affiliates Meeting",
+    "source_name": "INSPIRE-HEP Conferences (Global)",
+    "source_tier": 1,
+    "url": "https://inspirehep.net/conferences/3196705",
+    "start_date": "2027-06-21",
+    "end_date": "2027-06-25",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Batavia, Fermilab, United States",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-10T04:41:10Z"
   },
   {
     "id": "92a1473a781211b4",

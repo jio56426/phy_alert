@@ -5,6 +5,24 @@
     <link>./</link>
     <description>Verified astrophysics and physics workshops across Online, Kolkata/Howrah, and West Bengal.</description>
     <item>
+      <title>ROSE — Relational Observables and Spacetime Emergence</title>
+      <link>https://indico.global/event/18135</link>
+      <guid isPermaLink="false">09ee27a7722ca8e2</guid>
+      <description>2027-02-08 to 2027-02-12 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Random matrix theory, quench dynamics and kinetic constraints</title>
+      <link>https://iacs.res.in/modules/seminar/images/fileupload_11-12-268596.pdf</link>
+      <guid isPermaLink="false">8f04e57b3d3be99a</guid>
+      <description>2026-12-17 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Workshop on AI in engineering physics inaugurated at Bhalki college - The Hindu</title>
+      <link>https://www.thehindu.com/news/national/karnataka/workshop-on-ai-in-engineering-physics-inaugurated-at-bhalki-college/article71804900.ece</link>
+      <guid isPermaLink="false">ce48f0f789426678</guid>
+      <description>2026-12-11 | offline | kolkata_howrah | thehindu.com · Kolkata/WB Physics Workshops Alert | cost: unknown</description>
+    </item>
+    <item>
       <title>Relational dynamics from the quantum gravity path integral</title>
       <link>https://events.perimeterinstitute.ca/event/2956</link>
       <guid isPermaLink="false">2334e80ef2d92d40</guid>
@@ -27,12 +45,6 @@
       <link>https://csp.res.in/docs/prof._K_Sahu.pdf</link>
       <guid isPermaLink="false">b891dd3922ceaafb</guid>
       <description>Date TBA | offline | kolkata_howrah | ICSP Mukundapur | cost: unknown</description>
-    </item>
-    <item>
-      <title>[DPS Seminar] Mr.Sayan Dhani (University of Siena and INFN Pisa)</title>
-      <link>http://calendar.iiserkol.ac.in/view_event/1990280</link>
-      <guid isPermaLink="false">e6dd0f8eb444550e</guid>
-      <description>Date TBA | offline | west_bengal | IISER Kolkata Physics (Seminars) | cost: unknown</description>
     </item>
     <item>
       <title>Lessons on holography from lower-dimensional quantum gravity</title>
@@ -269,12 +281,6 @@
       <description>2027-07-08 to 2027-07-10 | offline | global | exoclimes.org · USRA / LPI Planetary Sciences (RSS) | cost: unknown</description>
     </item>
     <item>
-      <title>school 07 Dec 2026 12 Dec 2026 High Energy, Cosmology and Astroparticle Physics Bangkok School on Cosmology | (smr 4203) Physical</title>
-      <link>https://indico.ictp.it/event/11129</link>
-      <guid isPermaLink="false">2afbd8fa8b3bddc9</guid>
-      <description>2026-12-07 | offline | global | ICTP Trieste (Events) | cost: unknown</description>
-    </item>
-    <item>
       <title>workshop 07 Dec 2026 18 Dec 2026 Condensed Matter and Statistical Physics *** CANCELLED *** African Biophysics Workshop in Experimental and Comp... Physical</title>
       <link>https://indico.ictp.it/event/11112</link>
       <guid isPermaLink="false">aa1b90a8fe13592c</guid>
@@ -297,12 +303,6 @@
       <link>https://tno2027.org</link>
       <guid isPermaLink="false">3d63279a431bfc37</guid>
       <description>2027-06-11 to 2027-06-16 | hybrid | india_other | tno2027.org · USRA / LPI Planetary Sciences (RSS) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Apr 4-9, 2027 - European Geophysical Union General Assembly 2027</title>
-      <link>https://www.egu27.eu</link>
-      <guid isPermaLink="false">d3a4250622743e9a</guid>
-      <description>2027-04-04 to 2027-04-09 | online | global | egu27.eu · USRA / LPI Planetary Sciences (RSS) | cost: paid</description>
     </item>
   </channel>
 </rss>

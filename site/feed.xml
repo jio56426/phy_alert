@@ -5,22 +5,28 @@
     <link>./</link>
     <description>Verified astrophysics and physics workshops across Online, Kolkata/Howrah, and West Bengal.</description>
     <item>
+      <title>XXII International Workshop on Neutrino Telescopes 2027</title>
+      <link>https://inspirehep.net/conferences/3198870</link>
+      <guid isPermaLink="false">b4d02c794bb39028</guid>
+      <description>2027-02-15 to 2027-02-19 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Dec 14-16, 2026 - Wide-field Spectroscopic Telescope (WST) UK Community Workshop</title>
+      <link>https://indico.ast.cam.ac.uk/event/11</link>
+      <guid isPermaLink="false">299bdccf57836b6f</guid>
+      <description>2026-12-14 to 2026-12-16 | offline | global | indico.ast.cam.ac.uk · USRA / LPI Planetary Sciences (RSS) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Dec 14-17, 2026 - Rogue Worlds 3</title>
+      <link>https://rogueworldsconference.github.io</link>
+      <guid isPermaLink="false">2bcb8f5a4bdf2104</guid>
+      <description>2026-12-14 to 2026-12-17 | offline | global | rogueworldsconference.github.io · USRA / LPI Planetary Sciences (RSS) | cost: free</description>
+    </item>
+    <item>
       <title>ROSE — Relational Observables and Spacetime Emergence</title>
       <link>https://indico.global/event/18135</link>
       <guid isPermaLink="false">09ee27a7722ca8e2</guid>
       <description>2027-02-08 to 2027-02-12 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Random matrix theory, quench dynamics and kinetic constraints</title>
-      <link>https://iacs.res.in/modules/seminar/images/fileupload_11-12-268596.pdf</link>
-      <guid isPermaLink="false">8f04e57b3d3be99a</guid>
-      <description>2026-12-17 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Workshop on AI in engineering physics inaugurated at Bhalki college - The Hindu</title>
-      <link>https://www.thehindu.com/news/national/karnataka/workshop-on-ai-in-engineering-physics-inaugurated-at-bhalki-college/article71804900.ece</link>
-      <guid isPermaLink="false">ce48f0f789426678</guid>
-      <description>2026-12-11 | offline | kolkata_howrah | thehindu.com · Kolkata/WB Physics Workshops Alert | cost: unknown</description>
     </item>
     <item>
       <title>Relational dynamics from the quantum gravity path integral</title>
@@ -45,6 +51,12 @@
       <link>https://csp.res.in/docs/prof._K_Sahu.pdf</link>
       <guid isPermaLink="false">b891dd3922ceaafb</guid>
       <description>Date TBA | offline | kolkata_howrah | ICSP Mukundapur | cost: unknown</description>
+    </item>
+    <item>
+      <title>[DPS Seminar] Mr.Sayan Dhani (University of Siena and INFN Pisa)</title>
+      <link>http://calendar.iiserkol.ac.in/view_event/1990280</link>
+      <guid isPermaLink="false">e6dd0f8eb444550e</guid>
+      <description>Date TBA | offline | west_bengal | IISER Kolkata Physics (Seminars) | cost: unknown</description>
     </item>
     <item>
       <title>Lessons on holography from lower-dimensional quantum gravity</title>
@@ -129,12 +141,6 @@
       <link>https://www.kitp.ucsb.edu/activities/cosmicrays-c27</link>
       <guid isPermaLink="false">e1fb02b046cd0c6d</guid>
       <description>2026-12-09 | offline | global | kitp.ucsb.edu · CADC Astronomy Meetings (RSS) | cost: unknown</description>
-    </item>
-    <item>
-      <title>IMPRS Defense: Towards realistic modeling of dust evolution in planet-forming disks: A Monte Carlo approach (Vignesh Vaikundaraman)</title>
-      <link>https://www.mps.mpg.de/events/46608/3974399</link>
-      <guid isPermaLink="false">65ba16d9a15dbda5</guid>
-      <description>2026-12-07 | offline | global | mps.mpg.de · MPS Solar System Seminars (RSS) | cost: unknown</description>
     </item>
     <item>
       <title>13th International Workshop on Charm Physics</title>
@@ -297,12 +303,6 @@
       <link>https://www.rri.res.in/events/mind-gap</link>
       <guid isPermaLink="false">d6421cb7c276fded</guid>
       <description>Date TBA | offline | india_other | RRI Bengaluru (Events) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Jun 11-16, 2027 - TNO2027: The Tran-Neptunian Solar System Meeting</title>
-      <link>https://tno2027.org</link>
-      <guid isPermaLink="false">3d63279a431bfc37</guid>
-      <description>2027-06-11 to 2027-06-16 | hybrid | india_other | tno2027.org · USRA / LPI Planetary Sciences (RSS) | cost: unknown</description>
     </item>
   </channel>
 </rss>

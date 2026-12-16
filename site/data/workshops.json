@@ -797,22 +797,6 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
-    "id": "8aabc7551ea1e02b",
-    "title": "scientific activity 13 Aug 2026 17 Dec 2026 PWF Central America: Journal Club and Seminars in Field Theory Online",
-    "source_name": "ICTP Trieste (Events)",
-    "source_tier": 2,
-    "url": "https://indico.ictp.it/event/11343",
-    "start_date": "2026-08-13",
-    "end_date": "2026-08-13",
-    "registration_deadline": null,
-    "mode": "online",
-    "region_bucket": "global",
-    "location_text": "ICTP, Trieste (Public Events)",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:36:06Z"
-  },
-  {
     "id": "f904b23de430b133",
     "title": "ASC 2027: From the sonata of Kepler and TESS to the symphony of future missions",
     "source_name": "cadiz-meeting2027.ugr.es · CADC Astronomy Meetings (RSS)",
@@ -1339,22 +1323,6 @@
     "url": "https://sites.google.com/view/formingstarsincardiff/home",
     "start_date": "2026-09-28",
     "end_date": "2026-09-28",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "1b379dd8e8873fdd",
-    "title": "S3 Seminar: Investigating the performance of the stereoscopic disambiguation method under various observational configurations (Xiang Li)",
-    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
-    "source_tier": 1,
-    "url": "https://www.mps.mpg.de/events/46735/3974399",
-    "start_date": "2026-09-29",
-    "end_date": "2026-09-29",
     "registration_deadline": null,
     "mode": "offline",
     "region_bucket": "global",
@@ -2480,42 +2448,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "2323a7e8fc2bb0bb",
-    "title": "S3 Seminar: Investigating high-speed outflows from a coronal hole with UV spectroscopy (Mario Roco Moraleda)",
-    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
-    "source_tier": 1,
-    "url": "https://www.mps.mpg.de/events/46736/3974399",
-    "start_date": "2026-11-30",
-    "end_date": "2026-11-30",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "0292ab79278d4ede",
-    "title": "S3 Seminar: Tracing Stellar Activity in PLATO Stars with High-Resolution Spectroscopy (Lisa-Marie Beckmann)",
-    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
-    "source_tier": 1,
-    "url": "https://www.mps.mpg.de/events/46734/3974399",
-    "start_date": "2026-11-30",
-    "end_date": "2026-11-30",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "78d6cd368004baba",
     "title": "10 Years of GRAVITY at VLTI",
     "source_name": "ESO · CADC Astronomy Meetings (RSS)",
@@ -2739,22 +2671,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:10Z"
-  },
-  {
-    "id": "65ba16d9a15dbda5",
-    "title": "IMPRS Defense: Towards realistic modeling of dust evolution in planet-forming disks: A Monte Carlo approach (Vignesh Vaikundaraman)",
-    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
-    "source_tier": 1,
-    "url": "https://www.mps.mpg.de/events/46608/3974399",
-    "start_date": "2026-12-07",
-    "end_date": "2026-12-07",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-09T00:22:23Z"
   },
   {
     "id": "aa1b90a8fe13592c",
@@ -3017,22 +2933,6 @@
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
-    "id": "2f4b6af8b210e91b",
-    "title": "West Bengal School Admission 2027: Dates, Eligibility & Lottery - Physics Wallah",
-    "source_name": "pw.live · Kolkata/WB Physics Workshops Alert",
-    "source_tier": 4,
-    "url": "https://www.pw.live/news/west-bengal-school-admission-2027",
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-14",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "west_bengal",
-    "location_text": "",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-15T11:01:10Z"
-  },
-  {
     "id": "c66bd1307f58cb1f",
     "title": "Workshop on Black Holes: Theory & Observations from 14-19 Dec 2026 at VBO, Kavalur",
     "source_name": "ASI Announcements",
@@ -3067,24 +2967,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-15T11:01:10Z"
-  },
-  {
-    "id": "f832ffd53922a707",
-    "title": "Lessons on holography from lower-dimensional quantum gravity",
-    "source_name": "Perimeter Institute (Indico)",
-    "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2958",
-    "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, PI/3-301",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-11T06:50:49Z"
   },
   {
     "id": "5083b0571325bd35",
@@ -3123,59 +3005,24 @@
     "first_seen_utc": "2026-12-15T11:01:10Z"
   },
   {
-    "id": "2334e80ef2d92d40",
-    "title": "Relational dynamics from the quantum gravity path integral",
+    "id": "b6654d19c89bd200",
+    "title": "Renormalized Light Front Hamiltonians and Quantum Simulation",
     "source_name": "Perimeter Institute (Indico)",
     "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2956",
-    "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
+    "url": "https://events.perimeterinstitute.ca/event/2785",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
     "registration_deadline": null,
     "mode": "offline",
     "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, PI/3-301",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-405",
     "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-12T06:49:05Z"
-  },
-  {
-    "id": "3db40dcf39ddbf59",
-    "title": "Searching for Low-Energy Fingerprints of Asymptotically Safe Quantum Gravity",
-    "source_name": "Perimeter Institute (Indico)",
-    "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2957",
-    "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, PI/3-301",
-    "topics": [
+      "computing-ml",
       "high-energy-physics",
       "quantum-condensed"
     ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-15T11:01:10Z"
-  },
-  {
-    "id": "a21b80070e7d7b0c",
-    "title": "What's the Matter with 3D Gravity?",
-    "source_name": "Perimeter Institute (Indico)",
-    "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2959",
-    "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, PI/3-301",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-11T06:50:49Z"
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-16T06:49:11Z"
   },
   {
     "id": "806ec284d5085259",
@@ -3199,24 +3046,6 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
-    "id": "3137979ccde8e74f",
-    "title": "TBA - Quantum Information Seminar",
-    "source_name": "Perimeter Institute (Indico)",
-    "source_tier": 1,
-    "url": "https://events.perimeterinstitute.ca/event/2785",
-    "start_date": "2026-12-16",
-    "end_date": "2026-12-16",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-405",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "55942f84032608f8",
     "title": "XXVII DAE-BRNS HIGH ENERGY PHYSICS SYMPOSIUM 2026",
     "source_name": "INSPIRE-HEP Conferences (Global)",
@@ -3234,6 +3063,24 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-10T04:41:10Z"
+  },
+  {
+    "id": "b7616a09b82c63b1",
+    "title": "seminars 16 Dec 2026 18 Dec 2026 Condensed Matter and Statistical Physics QCSC Workshop 2026 Physical",
+    "source_name": "ICTP Trieste (Events)",
+    "source_tier": 2,
+    "url": "https://indico.ictp.it/event/11581",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "ICTP, Trieste (Public Events)",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-16T06:49:11Z"
   },
   {
     "id": "3b31d35adeda79f5",
@@ -3345,6 +3192,24 @@
     "first_seen_utc": "2026-12-15T11:01:10Z"
   },
   {
+    "id": "991dedf4afbac211",
+    "title": "Boundary data for Local Boundaries in General Relativity",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2961",
+    "start_date": "2027-01-05",
+    "end_date": "2027-01-05",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-400",
+    "topics": [
+      "gravitational-waves"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-16T06:49:11Z"
+  },
+  {
     "id": "3596a095b712f2f7",
     "title": "Jan 6-8, 2027 - Redefining the Limits of Detection: Tracing Life from the Deep Past to Planetary Frontiers",
     "source_name": "sympo15.elsi.jp · USRA / LPI Planetary Sciences (RSS)",
@@ -3451,6 +3316,24 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-08T03:13:58Z"
+  },
+  {
+    "id": "6d842541279e13c3",
+    "title": "TBA - Cosmology and Gravitation Seminar",
+    "source_name": "Perimeter Institute (Indico)",
+    "source_tier": 1,
+    "url": "https://events.perimeterinstitute.ca/event/2962",
+    "start_date": "2027-01-12",
+    "end_date": "2027-01-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Perimeter Institute for Theoretical Physics, PI/4-405",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-16T06:49:11Z"
   },
   {
     "id": "8d5d6e3d17986ca3",

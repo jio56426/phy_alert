@@ -1332,6 +1332,22 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
+    "id": "1b379dd8e8873fdd",
+    "title": "S3 Seminar: Investigating the performance of the stereoscopic disambiguation method under various observational configurations (Xiang Li)",
+    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
+    "source_tier": 1,
+    "url": "https://www.mps.mpg.de/events/46735/3974399",
+    "start_date": "2026-09-29",
+    "end_date": "2026-09-29",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "d911548bff57d93d",
     "title": "Probing Dark Matter with Innovations in Stellar and Galactic Dynamics",
     "source_name": "kitp.ucsb.edu · CADC Astronomy Meetings (RSS)",
@@ -2448,6 +2464,42 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
+    "id": "2323a7e8fc2bb0bb",
+    "title": "S3 Seminar: Investigating high-speed outflows from a coronal hole with UV spectroscopy (Mario Roco Moraleda)",
+    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
+    "source_tier": 1,
+    "url": "https://www.mps.mpg.de/events/46736/3974399",
+    "start_date": "2026-11-30",
+    "end_date": "2026-11-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "0292ab79278d4ede",
+    "title": "S3 Seminar: Tracing Stellar Activity in PLATO Stars with High-Resolution Spectroscopy (Lisa-Marie Beckmann)",
+    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
+    "source_tier": 1,
+    "url": "https://www.mps.mpg.de/events/46734/3974399",
+    "start_date": "2026-11-30",
+    "end_date": "2026-11-30",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
     "id": "78d6cd368004baba",
     "title": "10 Years of GRAVITY at VLTI",
     "source_name": "ESO · CADC Astronomy Meetings (RSS)",
@@ -2673,6 +2725,22 @@
     "first_seen_utc": "2026-12-06T15:57:10Z"
   },
   {
+    "id": "65ba16d9a15dbda5",
+    "title": "IMPRS Defense: Towards realistic modeling of dust evolution in planet-forming disks: A Monte Carlo approach (Vignesh Vaikundaraman)",
+    "source_name": "mps.mpg.de · MPS Solar System Seminars (RSS)",
+    "source_tier": 1,
+    "url": "https://www.mps.mpg.de/events/46608/3974399",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-09T00:22:23Z"
+  },
+  {
     "id": "aa1b90a8fe13592c",
     "title": "workshop 07 Dec 2026 18 Dec 2026 Condensed Matter and Statistical Physics *** CANCELLED *** African Biophysics Workshop in Experimental and Comp... Physical",
     "source_name": "ICTP Trieste (Events)",
@@ -2881,24 +2949,6 @@
     "first_seen_utc": "2026-12-12T06:49:05Z"
   },
   {
-    "id": "299bdccf57836b6f",
-    "title": "Dec 14-16, 2026 - Wide-field Spectroscopic Telescope (WST) UK Community Workshop",
-    "source_name": "indico.ast.cam.ac.uk · USRA / LPI Planetary Sciences (RSS)",
-    "source_tier": 1,
-    "url": "https://indico.ast.cam.ac.uk/event/11",
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-16",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-14T04:40:16Z"
-  },
-  {
     "id": "2bcb8f5a4bdf2104",
     "title": "Dec 14-17, 2026 - Rogue Worlds 3",
     "source_name": "rogueworldsconference.github.io · USRA / LPI Planetary Sciences (RSS)",
@@ -3005,6 +3055,22 @@
     "first_seen_utc": "2026-12-15T11:01:10Z"
   },
   {
+    "id": "d929f5242340f2f2",
+    "title": "Assam launches Project ASPIRE with Physics Wallah for JEE, NEET coaching in government schools",
+    "source_name": "news.careers360.com · Kolkata/WB Physics Workshops Alert",
+    "source_tier": 4,
+    "url": "https://news.careers360.com/assam-provide-jee-neet-coaching-32000-government-school-students-under-project-aspire",
+    "start_date": "2026-12-16",
+    "end_date": "2026-12-16",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "kolkata_howrah",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-16T21:57:27Z"
+  },
+  {
     "id": "b6654d19c89bd200",
     "title": "Renormalized Light Front Hamiltonians and Quantum Simulation",
     "source_name": "Perimeter Institute (Indico)",
@@ -3023,46 +3089,6 @@
     ],
     "cost_hint": "paid",
     "first_seen_utc": "2026-12-16T06:49:11Z"
-  },
-  {
-    "id": "806ec284d5085259",
-    "title": "SM&FT 2026 – The XX Workshop on Statistical Mechanics and Nonperturbative Field Theory",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://agenda.infn.it/event/49926",
-    "start_date": "2026-12-16",
-    "end_date": "2026-12-18",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Bari, Italy",
-    "topics": [
-      "astrophysics",
-      "computing-ml",
-      "high-energy-physics",
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "55942f84032608f8",
-    "title": "XXVII DAE-BRNS HIGH ENERGY PHYSICS SYMPOSIUM 2026",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://inspirehep.net/conferences/3197159",
-    "start_date": "2026-12-16",
-    "end_date": "2026-12-20",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "Hyderabad, India",
-    "topics": [
-      "astrophysics",
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-10T04:41:10Z"
   },
   {
     "id": "b7616a09b82c63b1",
@@ -4399,6 +4425,24 @@
     "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
+    "id": "e867afbcbaadde66",
+    "title": "Gravity 2027: RESCEU International Symposium on Quantum Aspects of Gravity",
+    "source_name": "INSPIRE-HEP Conferences (Global)",
+    "source_tier": 1,
+    "url": "https://www.resceu.s.u-tokyo.ac.jp/symposium/gravity2027/index.html",
+    "start_date": "2027-02-15",
+    "end_date": "2027-02-19",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Tokyo, Japan",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-16T21:57:28Z"
+  },
+  {
     "id": "b4d02c794bb39028",
     "title": "XXII International Workshop on Neutrino Telescopes 2027",
     "source_name": "INSPIRE-HEP Conferences (Global)",
@@ -5362,6 +5406,26 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
+    "id": "8267a28c3105f9b1",
+    "title": "TeV Particle Astrophysics 2027 (TeVPA 2027)",
+    "source_name": "INSPIRE-HEP Conferences (Global)",
+    "source_tier": 1,
+    "url": "https://inspirehep.net/conferences/3201330",
+    "start_date": "2027-07-12",
+    "end_date": "2027-07-16",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "Madison, United States",
+    "topics": [
+      "astrophysics",
+      "gravitational-waves",
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-16T21:57:28Z"
+  },
+  {
     "id": "500ae7645d801166",
     "title": "Aug 2-13, 2027 - James Webb Space Telescope (JWST) Summer School II: Exoplanet Transits, Eclipses, and Phase Curves with JWST",
     "source_name": "STScI · USRA / LPI Planetary Sciences (RSS)",
@@ -5738,28 +5802,6 @@
     "first_seen_utc": "2026-12-11T06:50:49Z"
   },
   {
-    "id": "5ae7dcf0ffb0dfb5",
-    "title": "Colloquium at the School of Astrophysics Date, Time & Venue: November 25, 2:45 PM, Astrophysics Classroom 1 Speaker: Dr. Samrat Ghosh, ARIES",
-    "source_name": "Presidency University",
-    "source_tier": 2,
-    "url": "https://www.presiuniv.ac.in/web/event_details.php",
-    "start_date": null,
-    "end_date": "2026-09-23",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "College Street, Kolkata",
-    "topics": [
-      "astrophysics",
-      "computing-ml",
-      "gravitational-waves",
-      "high-energy-physics",
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
-  },
-  {
     "id": "463deb638c4275d3",
     "title": "Condensed Matter and Statistical Physics",
     "source_name": "ICTP Trieste (Events)",
@@ -5932,24 +5974,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "94bae8e8c4588687",
-    "title": "Map making with next generation large-N aperture array radio telescopes - challenges and opportunities",
-    "source_name": "RRI Bengaluru (Events)",
-    "source_tier": 2,
-    "url": "https://www.rri.res.in/events/map-making-next-generation-large-n-aperture-array-radio-telescopes-challenges-and",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "RRI, Bengaluru",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "46b79c7349e3762c",
@@ -6200,6 +6224,25 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "a0e1b6ba62c00f7d",
+    "title": "The Galaxy–IGM Ecosystem from Cosmic Dawn to Cosmic Noon: What do Multiscale Simulations Reveal?",
+    "source_name": "RRI Bengaluru (Events)",
+    "source_tier": 2,
+    "url": "https://www.rri.res.in/events/galaxy-igm-ecosystem-cosmic-dawn-cosmic-noon-what-do-multiscale-simulations-reveal",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "RRI, Bengaluru",
+    "topics": [
+      "astrophysics",
+      "computing-ml"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-16T21:57:28Z"
   },
   {
     "id": "39cd62e2cd13417a",
@@ -6486,6 +6529,22 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T13:01:49Z"
+  },
+  {
+    "id": "29a11b89a5c413b9",
+    "title": "[DPS Seminar] Dr. Basudev Roy (IIT-Madras) -- Optical-scattering based fluctuation detection for mechanical phenotyping: Towards structured detection Venue:2:30",
+    "source_name": "IISER Kolkata Physics (Seminars)",
+    "source_tier": 2,
+    "url": "http://calendar.iiserkol.ac.in/view_event/1990145",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "west_bengal",
+    "location_text": "IISER Kolkata, Mohanpur",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-16T21:57:28Z"
   },
   {
     "id": "03956eccca2cb91f",

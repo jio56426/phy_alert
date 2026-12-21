@@ -3171,6 +3171,22 @@
     "first_seen_utc": "2026-12-19T07:01:00Z"
   },
   {
+    "id": "7f8c5b2e232cdf40",
+    "title": "Seminar Announcement: Speakers: Dr. Mausumi Dikpati, Senior Scientist, NSF NCAR/HAO and Honorary Adjunct Professor, Indian Centre for Space Physics, Kolkata; and Prof. Ranjan Gupta, Senior Professor (Retired), IUCAA, Pune and Honorary Senior Professor, Indian Centre for Space Physics, Kolkata. Date: 23 December 2026. (New)",
+    "source_name": "ICSP Mukundapur",
+    "source_tier": 2,
+    "url": "https://csp.res.in/docs/Seminar_Announcement.pdf",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "kolkata_howrah",
+    "location_text": "Mukundapur, Kolkata",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-21T21:53:11Z"
+  },
+  {
     "id": "881eb423d4011407",
     "title": "14th Bangkok Workshop on High Energy Theory",
     "source_name": "INSPIRE-HEP Conferences (Global)",
@@ -4292,6 +4308,22 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T12:33:29Z"
+  },
+  {
+    "id": "c7ca2500643ff65a",
+    "title": "Feb 9-11, 2027 - Mercury Exploration Assessment Group (MExAG) Annual Meeting",
+    "source_name": "docs.google.com · USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSf6R-2wwYme4Wlry9eC2VOj4vvvCbpkZbiq5Ap9ZfldUpd10g/viewform",
+    "start_date": "2027-02-09",
+    "end_date": "2027-02-11",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-21T21:53:11Z"
   },
   {
     "id": "14ad6635e9b4b905",
@@ -5575,6 +5607,22 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
+    "id": "e3e0fa6e14ade95c",
+    "title": "Oct 17-20, 2027 - Geological Society of America (GSA) Connects Annual Meeting",
+    "source_name": "gsameetings.secure-platform.com · USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://gsameetings.secure-platform.com/connects27",
+    "start_date": "2027-10-17",
+    "end_date": "2027-10-20",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-21T21:53:11Z"
+  },
+  {
     "id": "f423036e33e33ae0",
     "title": "2nd International Conference on Advances in Gravitation, Astrophysics and Cosmology",
     "source_name": "INSPIRE-HEP Conferences (Global)",
@@ -5626,6 +5674,25 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:10Z"
+  },
+  {
+    "id": "84f87b0bf41406c0",
+    "title": "Mar 14-16, 2028 - Evolution of (Exo-)planetary Atmospheres",
+    "source_name": "meetings.aip.de · USRA / LPI Planetary Sciences (RSS)",
+    "source_tier": 1,
+    "url": "https://meetings.aip.de/event/20",
+    "start_date": "2028-03-14",
+    "end_date": "2028-03-16",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics",
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-21T21:53:11Z"
   },
   {
     "id": "779091a0cf064b96",
@@ -6219,22 +6286,6 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "b891dd3922ceaafb",
-    "title": "Seminar Announcement: Organics in Space. Speaker: Prof. Ranjan Gupta, Senior Professor (Retired), IUCAA, Pune and Honorary Senior Professor, Indian Centre for Space Physics, Kolkata. (New)",
-    "source_name": "ICSP Mukundapur",
-    "source_tier": 2,
-    "url": "https://csp.res.in/docs/prof._K_Sahu.pdf",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Mukundapur, Kolkata",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-12T06:49:05Z"
   },
   {
     "id": "22fc5eeb4a29697f",

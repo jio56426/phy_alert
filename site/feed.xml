@@ -5,6 +5,30 @@
     <link>./</link>
     <description>Verified astrophysics and physics workshops across Online, Kolkata/Howrah, and West Bengal.</description>
     <item>
+      <title>Mar 14-16, 2028 - Evolution of (Exo-)planetary Atmospheres</title>
+      <link>https://meetings.aip.de/event/20</link>
+      <guid isPermaLink="false">84f87b0bf41406c0</guid>
+      <description>2028-03-14 to 2028-03-16 | offline | global | meetings.aip.de · USRA / LPI Planetary Sciences (RSS) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Oct 17-20, 2027 - Geological Society of America (GSA) Connects Annual Meeting</title>
+      <link>https://gsameetings.secure-platform.com/connects27</link>
+      <guid isPermaLink="false">e3e0fa6e14ade95c</guid>
+      <description>2027-10-17 to 2027-10-20 | offline | global | gsameetings.secure-platform.com · USRA / LPI Planetary Sciences (RSS) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Feb 9-11, 2027 - Mercury Exploration Assessment Group (MExAG) Annual Meeting</title>
+      <link>https://docs.google.com/forms/d/e/1FAIpQLSf6R-2wwYme4Wlry9eC2VOj4vvvCbpkZbiq5Ap9ZfldUpd10g/viewform</link>
+      <guid isPermaLink="false">c7ca2500643ff65a</guid>
+      <description>2027-02-09 to 2027-02-11 | online | global | docs.google.com · USRA / LPI Planetary Sciences (RSS) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Seminar Announcement: Speakers: Dr. Mausumi Dikpati, Senior Scientist, NSF NCAR/HAO and Honorary Adjunct Professor, Indian Centre for Space Physics, Kolkata; and Prof. Ranjan Gupta, Senior Professor (Retired), IUCAA, Pune and Honorary Senior Professor, Indian Centre for Space Physics, Kolkata. Date: 23 December 2026. (New)</title>
+      <link>https://csp.res.in/docs/Seminar_Announcement.pdf</link>
+      <guid isPermaLink="false">7f8c5b2e232cdf40</guid>
+      <description>2026-12-23 | offline | kolkata_howrah | ICSP Mukundapur | cost: unknown</description>
+    </item>
+    <item>
       <title>Quantum information processing with finite high dimension systems (qudits)</title>
       <link>https://iacs.res.in/modules/seminar/images/fileupload_18-12-262922.pdf</link>
       <guid isPermaLink="false">d915ce2e85b60e1b</guid>
@@ -191,12 +215,6 @@
       <description>2026-12-11 | offline | global | ast.cam.ac.uk · CADC Astronomy Meetings (RSS) | cost: unknown</description>
     </item>
     <item>
-      <title>Seminar Announcement: Organics in Space. Speaker: Prof. Ranjan Gupta, Senior Professor (Retired), IUCAA, Pune and Honorary Senior Professor, Indian Centre for Space Physics, Kolkata. (New)</title>
-      <link>https://csp.res.in/docs/prof._K_Sahu.pdf</link>
-      <guid isPermaLink="false">b891dd3922ceaafb</guid>
-      <description>Date TBA | offline | kolkata_howrah | ICSP Mukundapur | cost: unknown</description>
-    </item>
-    <item>
       <title>[DPS Seminar] Mr.Sayan Dhani (University of Siena and INFN Pisa)</title>
       <link>http://calendar.iiserkol.ac.in/view_event/1990280</link>
       <guid isPermaLink="false">e6dd0f8eb444550e</guid>
@@ -285,24 +303,6 @@
       <link>https://events.perimeterinstitute.ca/event/2921</link>
       <guid isPermaLink="false">4e21d8f5a2389005</guid>
       <description>2027-02-02 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Tutorial - Advanced General Relativity (Elective), PHYS 777</title>
-      <link>https://events.perimeterinstitute.ca/event/2920</link>
-      <guid isPermaLink="false">e468ec72a8448f27</guid>
-      <description>2027-01-29 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Lecture - Advanced General Relativity (Elective), PHYS 777</title>
-      <link>https://events.perimeterinstitute.ca/event/2906</link>
-      <guid isPermaLink="false">fd1d0bb9768bc47b</guid>
-      <description>2027-01-27 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Tutorial - Advanced General Relativity (Elective), PHYS 777</title>
-      <link>https://events.perimeterinstitute.ca/event/2919</link>
-      <guid isPermaLink="false">c37fbd3e846ce6f7</guid>
-      <description>2027-01-26 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
     </item>
   </channel>
 </rss>

@@ -5,6 +5,18 @@
     <link>./</link>
     <description>Verified astrophysics and physics workshops across Online, Kolkata/Howrah, and West Bengal.</description>
     <item>
+      <title>5th Conference on Astronomy and Astrophysics</title>
+      <link>https://www.craag.dz/eclipseconf2027</link>
+      <guid isPermaLink="false">cc3ea12bcd6f6122</guid>
+      <description>2026-12-23 | offline | global | craag.dz · CADC Astronomy Meetings (RSS) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Geophysics in Iceland and the North Atlantic: Past, Present and Future</title>
+      <link>https://ina.esc.cam.ac.uk</link>
+      <guid isPermaLink="false">88706e10715187ac</guid>
+      <description>2026-12-22 | offline | global | ina.esc.cam.ac.uk · EGU Meetings (RSS) | cost: unknown</description>
+    </item>
+    <item>
       <title>Mar 14-16, 2028 - Evolution of (Exo-)planetary Atmospheres</title>
       <link>https://meetings.aip.de/event/20</link>
       <guid isPermaLink="false">84f87b0bf41406c0</guid>
@@ -35,22 +47,10 @@
       <description>2026-12-21 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
     </item>
     <item>
-      <title>[DPS Seminar] Dr. Surajit Kalita (University of Warsaw) -- Fast Radio Bursts as Cosmological Probes: A Challenge to Standard Cosmology Venue:2:30 p.m. | Asima C</title>
-      <link>http://calendar.iiserkol.ac.in/view_event/1990314</link>
-      <guid isPermaLink="false">077f34cd56be86a8</guid>
-      <description>Date TBA | offline | west_bengal | IISER Kolkata Physics (Seminars) | cost: unknown</description>
-    </item>
-    <item>
       <title>Jul 26-30, 2027 - 89th Annual Meeting of the Meteoritical Society</title>
       <link>https://metsoc2027.us</link>
       <guid isPermaLink="false">2d4eb5b0da95304b</guid>
       <description>2027-07-26 to 2027-07-30 | offline | global | metsoc2027.us · USRA / LPI Planetary Sciences (RSS) | cost: unknown</description>
-    </item>
-    <item>
-      <title>5th Conference on Astronomy and Astrophysics</title>
-      <link>https://www.craag.dz/eclipseconf2027</link>
-      <guid isPermaLink="false">8a84ccced4216cce</guid>
-      <description>2026-12-19 | offline | global | craag.dz · CADC Astronomy Meetings (RSS) | cost: unknown</description>
     </item>
     <item>
       <title>Open SkAI 2027</title>
@@ -123,12 +123,6 @@
       <link>https://www.rri.res.in/events/galaxy-igm-ecosystem-cosmic-dawn-cosmic-noon-what-do-multiscale-simulations-reveal</link>
       <guid isPermaLink="false">a0e1b6ba62c00f7d</guid>
       <description>Date TBA | offline | india_other | RRI Bengaluru (Events) | cost: unknown</description>
-    </item>
-    <item>
-      <title>[DPS Seminar] Dr. Basudev Roy (IIT-Madras) -- Optical-scattering based fluctuation detection for mechanical phenotyping: Towards structured detection Venue:2:30</title>
-      <link>http://calendar.iiserkol.ac.in/view_event/1990145</link>
-      <guid isPermaLink="false">29a11b89a5c413b9</guid>
-      <description>Date TBA | offline | west_bengal | IISER Kolkata Physics (Seminars) | cost: unknown</description>
     </item>
     <item>
       <title>TBA - Cosmology and Gravitation Seminar</title>
@@ -215,12 +209,6 @@
       <description>2026-12-11 | offline | global | ast.cam.ac.uk · CADC Astronomy Meetings (RSS) | cost: unknown</description>
     </item>
     <item>
-      <title>[DPS Seminar] Mr.Sayan Dhani (University of Siena and INFN Pisa)</title>
-      <link>http://calendar.iiserkol.ac.in/view_event/1990280</link>
-      <guid isPermaLink="false">e6dd0f8eb444550e</guid>
-      <description>Date TBA | offline | west_bengal | IISER Kolkata Physics (Seminars) | cost: unknown</description>
-    </item>
-    <item>
       <title>Cosmic Ray in the InterStellar Medium</title>
       <link>https://crism2027.sciencesconf.org</link>
       <guid isPermaLink="false">a9ed00c9eaa6b208</guid>
@@ -303,6 +291,18 @@
       <link>https://events.perimeterinstitute.ca/event/2921</link>
       <guid isPermaLink="false">4e21d8f5a2389005</guid>
       <description>2027-02-02 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Tutorial - Advanced General Relativity (Elective), PHYS 777</title>
+      <link>https://events.perimeterinstitute.ca/event/2920</link>
+      <guid isPermaLink="false">e468ec72a8448f27</guid>
+      <description>2027-01-29 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Lecture - Advanced General Relativity (Elective), PHYS 777</title>
+      <link>https://events.perimeterinstitute.ca/event/2906</link>
+      <guid isPermaLink="false">fd1d0bb9768bc47b</guid>
+      <description>2027-01-27 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
     </item>
   </channel>
 </rss>

@@ -86,6 +86,24 @@
     "first_seen_utc": "2026-12-05T13:01:49Z"
   },
   {
+    "id": "026d8b160e69f60c",
+    "title": "46 – JWST Science Communication March 4, 2026",
+    "source_name": "STScI JWebbinars",
+    "source_tier": 2,
+    "url": "https://www.stsci.edu/contents/events/jwst/2026/march/jwebbinar-46-jwst-science-communication",
+    "start_date": "2026-03-04",
+    "end_date": "2026-03-04",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Online (STScI)",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "free",
+    "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
     "id": "bfa35188c93a733c",
     "title": "International Women's Day Celebration",
     "source_name": "IISER Kolkata Physics (Conferences)",
@@ -155,6 +173,24 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
+    "id": "f0bec6a6e48414ea",
+    "title": "47 - NIRCam and MIRI Calibration Update March 24, 2026",
+    "source_name": "STScI JWebbinars",
+    "source_tier": 2,
+    "url": "https://www.stsci.edu/contents/events/jwst/2026/march/jwebbinar-47-nircam-and-miri-calibration-update",
+    "start_date": "2026-03-24",
+    "end_date": "2026-03-24",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Online (STScI)",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "free",
+    "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
     "id": "3ef9ee9c1eaaffae",
     "title": "A discussion meeting on Spectroscopy of Advanced Materials–Experiment and Theory (SAMET) on 30th March 2026",
     "source_name": "IACS Kolkata (Events)",
@@ -170,6 +206,24 @@
       "quantum-condensed"
     ],
     "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
+    "id": "86df8994e30517ec",
+    "title": "Special JWebbinar – Key Requirements for Submitting a Compliant Cycle 5 Budget Proposal April 9, 2026",
+    "source_name": "STScI JWebbinars",
+    "source_tier": 2,
+    "url": "https://www.stsci.edu/contents/events/jwst/2026/april/special-jwebbinar-key-requirements-for-submitting-a-compliant-cycle-5-budget-proposal",
+    "start_date": "2026-04-09",
+    "end_date": "2026-04-09",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Online (STScI)",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "free",
     "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
@@ -205,6 +259,24 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "9d8cfd4e930ffa1d",
+    "title": "48 – NIRSpec and NIRISS Calibration Update April 22, 2026",
+    "source_name": "STScI JWebbinars",
+    "source_tier": 2,
+    "url": "https://www.stsci.edu/contents/events/jwst/2026/april/jwebbinar-48-nirspec-and-niriss-calibration-update",
+    "start_date": "2026-04-22",
+    "end_date": "2026-04-22",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Online (STScI)",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "free",
+    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "ed9e7e2f22af02c0",
@@ -328,6 +400,24 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
+    "id": "384ad559c3e014b2",
+    "title": "49 - Hands-on Session for Custom JWST WCS Alignment with JHAT June 25, 2026",
+    "source_name": "STScI JWebbinars",
+    "source_tier": 2,
+    "url": "https://www.stsci.edu/contents/events/jwst/2026/june/jwebbinar-49-hands-on-session-for-custom-jwst-wcs-alignment-with-jhat",
+    "start_date": "2026-06-25",
+    "end_date": "2026-06-25",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Online (STScI)",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "free",
+    "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
     "id": "dbeba94f87b4a2b9",
     "title": "AGN Jets from Gamsberg to the Multi-Messenger Frontier",
     "source_name": "indico.global · CADC Astronomy Meetings (RSS)",
@@ -419,6 +509,24 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "65b22e3adb297454",
+    "title": "50 - Hands-on Demo, Viewing, and Analyzing JWST Data with Jdaviz 5.0 July 7, 2026",
+    "source_name": "STScI JWebbinars",
+    "source_tier": 2,
+    "url": "https://www.stsci.edu/contents/events/jwst/2026/july/jwebbinar-50-hands-on-demo-viewing-and-analyzing-jwst-data-with-jdaviz-5-0",
+    "start_date": "2026-07-07",
+    "end_date": "2026-07-07",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Online (STScI)",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "free",
+    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "b58353de06e6cd0f",
@@ -634,6 +742,24 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
+    "id": "f436579812b1c3ac",
+    "title": "51 - What’s New and Guidance for JWST Cycle 6 August 11, 2026",
+    "source_name": "STScI JWebbinars",
+    "source_tier": 2,
+    "url": "https://www.stsci.edu/contents/events/jwst/2026/august/jwebbinar-51-what-s-new-guidance-for-jwst-cycle-6",
+    "start_date": "2026-08-11",
+    "end_date": "2026-08-11",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Online (STScI)",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "free",
+    "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
     "id": "42ed44487f7b234b",
     "title": "Gravitational Waves from Mergers as a Probe of Particle Dark Matter",
     "source_name": "IACS Kolkata (Seminars)",
@@ -813,6 +939,24 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "23bca6a9878dec49",
+    "title": "52 - Developments in Instrument Modes and Capabilities for JWST Cycle 6 August 20, 2026",
+    "source_name": "STScI JWebbinars",
+    "source_tier": 2,
+    "url": "https://www.stsci.edu/contents/events/jwst/2026/august/jwebbinar-52-developments-in-instrument-modes-and-capabilities-for-jwst-cycle-6",
+    "start_date": "2026-08-20",
+    "end_date": "2026-08-20",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Online (STScI)",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "free",
+    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "d4e913107550add9",
@@ -1848,6 +1992,24 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
+    "id": "1ab23e91dc3ba904",
+    "title": "JSTUC Community Forum 3 October 28, 2026",
+    "source_name": "STScI JWebbinars",
+    "source_tier": 2,
+    "url": "https://www.stsci.edu/contents/events/jwst/2026/october/jstuc-community-forum-3-jwebbinar",
+    "start_date": "2026-10-28",
+    "end_date": "2026-10-28",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Online (STScI)",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "paid",
+    "first_seen_utc": "2026-12-05T12:17:21Z"
+  },
+  {
     "id": "2146d724633b302e",
     "title": "Observing and Simulating Galaxy Evolution in the Era of JWST",
     "source_name": "astro.uzh.ch · CADC Astronomy Meetings (RSS)",
@@ -1982,6 +2144,25 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
+  },
+  {
+    "id": "f58abfd0120b5058",
+    "title": "53 - Hands-on Demo: JWST and the Optical Constants Database November 4, 2026",
+    "source_name": "STScI JWebbinars",
+    "source_tier": 2,
+    "url": "https://www.stsci.edu/contents/events/jwst/2026/november/jwebbinar-53-hands-on-demo-jwst-and-the-optical-constants-database",
+    "start_date": "2026-11-04",
+    "end_date": "2026-11-04",
+    "registration_deadline": null,
+    "mode": "online",
+    "region_bucket": "global",
+    "location_text": "Online (STScI)",
+    "topics": [
+      "astrophysics",
+      "solar-space"
+    ],
+    "cost_hint": "free",
+    "first_seen_utc": "2026-12-05T12:17:21Z"
   },
   {
     "id": "ee8923df899c4ba2",
@@ -3006,6 +3187,24 @@
     "first_seen_utc": "2026-12-22T20:04:07Z"
   },
   {
+    "id": "2efa22792415d7d8",
+    "title": "IAGRG School on Gravitation and Cosmology",
+    "source_name": "IISER Kolkata Physics (Conferences)",
+    "source_tier": 2,
+    "url": "https://physics.iiserkol.ac.in/img/attachment/Attch_Announcement0192.jpeg",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "west_bengal",
+    "location_text": "IISER Kolkata, Mohanpur",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-23T07:54:45Z"
+  },
+  {
     "id": "7f8c5b2e232cdf40",
     "title": "Seminar Announcement: Speakers: Dr. Mausumi Dikpati, Senior Scientist, NSF NCAR/HAO and Honorary Adjunct Professor, Indian Centre for Space Physics, Kolkata; and Prof. Ranjan Gupta, Senior Professor (Retired), IUCAA, Pune and Honorary Senior Professor, Indian Centre for Space Physics, Kolkata. Date: 23 December 2026. (New)",
     "source_name": "ICSP Mukundapur",
@@ -3020,6 +3219,24 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-21T21:53:11Z"
+  },
+  {
+    "id": "4e2a3122948bea6e",
+    "title": "𝐧𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐖𝐨𝐫𝐤𝐬𝐡𝐨𝐩 𝐨𝐧 𝐍𝐀𝐍𝐎𝐁𝐈𝐎𝐏𝐇𝐎𝐓𝐎𝐍𝐈𝐂𝐒 𝐔𝐬𝐢𝐧𝐠 𝐒𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞𝐝 𝐋𝐢𝐠𝐡𝐭 – 𝐕𝟐 The workshop is being organized under the Scheme for Promotion of Academic and Research Collaboration (SPARC) project supported by the Ministry of Education (MoE), Govt. of India. It aims to bring together researchers, academicians, and industry professionals to discuss recent advances and emerging directions in nanobiophotonics, structured light, spin-orbit photonics, and chiral nanophotonics. 𝐖𝐨𝐫𝐤𝐬𝐡𝐨𝐩 𝐃𝐞𝐭𝐚𝐢𝐥𝐬: 𝐃𝐚𝐭𝐞: 𝟏𝟐𝐭𝐡 𝐎𝐜𝐭𝐨𝐛𝐞𝐫 𝟐𝟎𝟐𝟔 𝐓𝐢𝐦𝐞: 𝟎𝟗:𝟎𝟎 𝐀𝐌 𝐈𝐒𝐓 𝐨𝐧𝐰𝐚𝐫𝐝𝐬. 𝐕𝐞𝐧𝐮𝐞: 𝐀𝐬𝐢𝐦𝐚 𝐂𝐡𝐚𝐭𝐭𝐞𝐫𝐣𝐞𝐞 𝐋𝐞𝐜𝐭𝐮𝐫𝐞 𝐓𝐡𝐞𝐚𝐭𝐫𝐞 𝐖𝐞𝐛𝐬𝐢𝐭𝐞: www.iiserkol.ac.in/~sparc I𝐧𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐨𝐧𝐚𝐥 𝐖𝐨𝐫𝐤𝐬𝐡𝐨𝐩 𝐨𝐧 𝐍𝐀𝐍𝐎𝐁𝐈𝐎𝐏𝐇𝐎𝐓𝐎𝐍𝐈𝐂𝐒 𝐔𝐬𝐢𝐧𝐠 𝐒𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞𝐝 𝐋𝐢𝐠𝐡𝐭 – 𝐕𝟐",
+    "source_name": "IISER Kolkata Physics (Conferences)",
+    "source_tier": 2,
+    "url": "https://physics.iiserkol.ac.in/img/attachment/Attch_Events0194.jpeg",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "west_bengal",
+    "location_text": "IISER Kolkata, Mohanpur",
+    "topics": [
+      "quantum-condensed"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-23T07:54:45Z"
   },
   {
     "id": "881eb423d4011407",
@@ -4351,24 +4568,6 @@
     "region_bucket": "global",
     "location_text": "Perimeter Institute for Theoretical Physics, PI/2-293",
     "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "c0dca985f27590f3",
-    "title": "25th National Conference on Atomic and Molecular Physics (NCAMP2027)",
-    "source_name": "SINP Kolkata (Indico)",
-    "source_tier": 1,
-    "url": "https://indico.saha.ac.in/event/15",
-    "start_date": "2027-02-17",
-    "end_date": "2027-02-20",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Saha Institute of Nuclear Physics, Kolkata, Meghnad Saha Auditorium, Sector 1, Block AF, Bidhannagar, Kolkata 700064, India.",
-    "topics": [
-      "high-energy-physics"
-    ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
@@ -5745,8 +5944,8 @@
     "first_seen_utc": "2026-12-11T06:50:49Z"
   },
   {
-    "id": "5ae7dcf0ffb0dfb5",
-    "title": "Colloquium at the School of Astrophysics Date, Time & Venue: November 25, 2:45 PM, Astrophysics Classroom 1 Speaker: Dr. Samrat Ghosh, ARIES",
+    "id": "b2174b2d8d2e0725",
+    "title": "Colloquium at the School of Astrophysics Date, Time & Venue: January 06, 2:45 PM, AK Basak Auditorium Speaker: Prof. Subir Sarkar , Universi",
     "source_name": "Presidency University",
     "source_tier": 2,
     "url": "https://www.presiuniv.ac.in/web/event_details.php",
@@ -5764,7 +5963,7 @@
       "quantum-condensed"
     ],
     "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:17:21Z"
+    "first_seen_utc": "2026-12-23T07:54:44Z"
   },
   {
     "id": "463deb638c4275d3",

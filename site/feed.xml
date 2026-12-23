@@ -5,6 +5,12 @@
     <link>./</link>
     <description>Verified astrophysics and physics workshops across Online, Kolkata/Howrah, and West Bengal.</description>
     <item>
+      <title>[DPS Seminar] Dr. Basudev Roy (IIT-Madras) -- Optical-scattering based fluctuation detection for mechanical phenotyping: Towards structured detection</title>
+      <link>http://calendar.iiserkol.ac.in/view_event/1990145</link>
+      <guid isPermaLink="false">9b7ea11557179399</guid>
+      <description>Date TBA | offline | west_bengal | IISER Kolkata Physics (Seminars) | cost: unknown</description>
+    </item>
+    <item>
       <title>IAGRG School on Gravitation and Cosmology</title>
       <link>https://physics.iiserkol.ac.in/img/attachment/Attch_Announcement0192.jpeg</link>
       <guid isPermaLink="false">2efa22792415d7d8</guid>
@@ -63,6 +69,12 @@
       <link>https://iacs.res.in/modules/seminar/images/fileupload_18-12-262922.pdf</link>
       <guid isPermaLink="false">d915ce2e85b60e1b</guid>
       <description>2026-12-21 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
+    </item>
+    <item>
+      <title>[DPS Seminar] Dr. Surajit Kalita (University of Warsaw) -- Fast Radio Bursts as Cosmological Probes: A Challenge to Standard Cosmology Venue:2:30 p.m. | Asima C</title>
+      <link>http://calendar.iiserkol.ac.in/view_event/1990314</link>
+      <guid isPermaLink="false">077f34cd56be86a8</guid>
+      <description>Date TBA | offline | west_bengal | IISER Kolkata Physics (Seminars) | cost: unknown</description>
     </item>
     <item>
       <title>Jul 26-30, 2027 - 89th Annual Meeting of the Meteoritical Society</title>
@@ -227,6 +239,12 @@
       <description>2026-12-11 | offline | global | ast.cam.ac.uk · CADC Astronomy Meetings (RSS) | cost: unknown</description>
     </item>
     <item>
+      <title>[DPS Seminar] Mr.Sayan Dhani (University of Siena and INFN Pisa)</title>
+      <link>http://calendar.iiserkol.ac.in/view_event/1990280</link>
+      <guid isPermaLink="false">e6dd0f8eb444550e</guid>
+      <description>Date TBA | offline | west_bengal | IISER Kolkata Physics (Seminars) | cost: unknown</description>
+    </item>
+    <item>
       <title>Cosmic Ray in the InterStellar Medium</title>
       <link>https://crism2027.sciencesconf.org</link>
       <guid isPermaLink="false">a9ed00c9eaa6b208</guid>
@@ -285,24 +303,6 @@
       <link>https://indico.cern.ch/event/1720270</link>
       <guid isPermaLink="false">415a20df15165c04</guid>
       <description>2027-05-10 to 2027-05-14 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Tutorial - Advanced General Relativity (Elective), PHYS 777</title>
-      <link>https://events.perimeterinstitute.ca/event/2923</link>
-      <guid isPermaLink="false">6ec91dbc122b1f97</guid>
-      <description>2027-02-13 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Lecture - Advanced General Relativity (Elective), PHYS 777</title>
-      <link>https://events.perimeterinstitute.ca/event/2911</link>
-      <guid isPermaLink="false">4569b6325851b673</guid>
-      <description>2027-02-12 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Tutorial - Advanced General Relativity (Elective), PHYS 777</title>
-      <link>https://events.perimeterinstitute.ca/event/2922</link>
-      <guid isPermaLink="false">a54d40deba75c196</guid>
-      <description>2027-02-05 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
     </item>
   </channel>
 </rss>

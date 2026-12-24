@@ -23,12 +23,6 @@
       <description>2026-12-23 | offline | west_bengal | IISER Kolkata Physics (Conferences) | cost: unknown</description>
     </item>
     <item>
-      <title>Colloquium at the School of Astrophysics Date, Time &amp; Venue: January 06, 2:45 PM, AK Basak Auditorium Speaker: Prof. Subir Sarkar , Universi</title>
-      <link>https://www.presiuniv.ac.in/web/event_details.php</link>
-      <guid isPermaLink="false">b2174b2d8d2e0725</guid>
-      <description>Date TBA to 2026-09-23 | offline | kolkata_howrah | Presidency University | cost: unknown</description>
-    </item>
-    <item>
       <title>5th Conference on Astronomy and Astrophysics</title>
       <link>https://www.craag.dz/eclipseconf2027</link>
       <guid isPermaLink="false">cc3ea12bcd6f6122</guid>
@@ -63,12 +57,6 @@
       <link>https://csp.res.in/docs/Seminar_Announcement.pdf</link>
       <guid isPermaLink="false">7f8c5b2e232cdf40</guid>
       <description>2026-12-23 | offline | kolkata_howrah | ICSP Mukundapur | cost: unknown</description>
-    </item>
-    <item>
-      <title>Quantum information processing with finite high dimension systems (qudits)</title>
-      <link>https://iacs.res.in/modules/seminar/images/fileupload_18-12-262922.pdf</link>
-      <guid isPermaLink="false">d915ce2e85b60e1b</guid>
-      <description>2026-12-21 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
     </item>
     <item>
       <title>[DPS Seminar] Dr. Surajit Kalita (University of Warsaw) -- Fast Radio Bursts as Cosmological Probes: A Challenge to Standard Cosmology Venue:2:30 p.m. | Asima C</title>
@@ -221,12 +209,6 @@
       <description>2027-02-08 to 2027-02-12 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
     </item>
     <item>
-      <title>Random matrix theory, quench dynamics and kinetic constraints</title>
-      <link>https://iacs.res.in/modules/seminar/images/fileupload_11-12-268596.pdf</link>
-      <guid isPermaLink="false">8f04e57b3d3be99a</guid>
-      <description>2026-12-17 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
-    </item>
-    <item>
       <title>60 Years of Pulsars</title>
       <link>https://pulsar2027.info</link>
       <guid isPermaLink="false">8288d8738e229b6c</guid>
@@ -255,12 +237,6 @@
       <link>https://meetings.aip.de/e/atmospheres2028</link>
       <guid isPermaLink="false">1354a5524a96d76a</guid>
       <description>2026-12-11 | offline | global | meetings.aip.de · CADC Astronomy Meetings (RSS) | cost: unknown</description>
-    </item>
-    <item>
-      <title>BINA Seminar on 11th Dec at 2.30 PM (IST) titled - Uncovering the deep atmospheres and interiors of sub-Neptune exoplanets</title>
-      <link>https://www.astron-soc.in/node/1183</link>
-      <guid isPermaLink="false">9e59ebd4bbcfde17</guid>
-      <description>Date TBA | offline | india_other | ASI Announcements | cost: unknown</description>
     </item>
     <item>
       <title>Chasing Dreams and Conquering Heights: My Adventure to Everest Base Camp</title>
@@ -303,6 +279,30 @@
       <link>https://indico.cern.ch/event/1720270</link>
       <guid isPermaLink="false">415a20df15165c04</guid>
       <description>2027-05-10 to 2027-05-14 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Tutorial - Advanced General Relativity (Elective), PHYS 777</title>
+      <link>https://events.perimeterinstitute.ca/event/2923</link>
+      <guid isPermaLink="false">6ec91dbc122b1f97</guid>
+      <description>2027-02-13 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Lecture - Advanced General Relativity (Elective), PHYS 777</title>
+      <link>https://events.perimeterinstitute.ca/event/2911</link>
+      <guid isPermaLink="false">4569b6325851b673</guid>
+      <description>2027-02-12 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Tutorial - Advanced General Relativity (Elective), PHYS 777</title>
+      <link>https://events.perimeterinstitute.ca/event/2922</link>
+      <guid isPermaLink="false">a54d40deba75c196</guid>
+      <description>2027-02-05 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Tutorial - Advanced General Relativity (Elective), PHYS 777</title>
+      <link>https://events.perimeterinstitute.ca/event/2921</link>
+      <guid isPermaLink="false">4e21d8f5a2389005</guid>
+      <description>2027-02-02 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
     </item>
   </channel>
 </rss>

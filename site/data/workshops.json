@@ -4897,6 +4897,24 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
+    "id": "21f0db2c7a6c02f6",
+    "title": "Workshop on Applications of AI in Astrophysics and Cosmology from 29th Mar to 09 Apr 2027 at ICTS Bengaluru",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1192",
+    "start_date": "2027-04-09",
+    "end_date": "2027-04-09",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-25T08:10:22Z"
+  },
+  {
     "id": "b207b416d6921572",
     "title": "Apr 15-16, 2027 - 2nd Planetary Science Community Workshop 2027",
     "source_name": "planetaryworkshop.org · USRA / LPI Planetary Sciences (RSS)",
@@ -5195,6 +5213,22 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T17:19:59Z"
+  },
+  {
+    "id": "8727cb0042da8a93",
+    "title": "7th National Conference on REcent Trends in the study of Compact Objects: Theory and Observation (RETCO-VII) from 10-12 June, 2027 at IIT Hyderabad",
+    "source_name": "ASI Announcements",
+    "source_tier": 2,
+    "url": "https://www.astron-soc.in/node/1190",
+    "start_date": "2027-06-10",
+    "end_date": "2027-06-12",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "India",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-25T08:10:22Z"
   },
   {
     "id": "79e6dfb5b052496c",
@@ -5849,24 +5883,6 @@
     "region_bucket": "india_other",
     "location_text": "India",
     "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "c9c564714bc764e1",
-    "title": "ASI Symposium 007 - The Next Decade of Solar Eclipse Science: Observations, Models, and Instrumentation",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1110",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [
-      "solar-space"
-    ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },

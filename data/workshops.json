@@ -1152,7 +1152,7 @@
     "registration_deadline": null,
     "mode": "offline",
     "region_bucket": "global",
-    "location_text": "New Haven, Yale West Campus Conference Center, United States",
+    "location_text": "",
     "topics": [
       "astrophysics"
     ],
@@ -1186,7 +1186,7 @@
     "registration_deadline": null,
     "mode": "offline",
     "region_bucket": "global",
-    "location_text": "Saas Fee, Hotel Allalin, Switzerland",
+    "location_text": "",
     "topics": [
       "astrophysics",
       "high-energy-physics"
@@ -2613,10 +2613,9 @@
     "registration_deadline": null,
     "mode": "offline",
     "region_bucket": "global",
-    "location_text": "Vancouver, SFU Harbour Centre, Canada",
+    "location_text": "",
     "topics": [
-      "astrophysics",
-      "gravitational-waves"
+      "astrophysics"
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
@@ -2835,7 +2834,7 @@
     "registration_deadline": null,
     "mode": "offline",
     "region_bucket": "global",
-    "location_text": "Grenoble, France",
+    "location_text": "",
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-11T06:50:49Z"
@@ -3239,25 +3238,6 @@
     "first_seen_utc": "2026-12-23T07:54:45Z"
   },
   {
-    "id": "881eb423d4011407",
-    "title": "14th Bangkok Workshop on High Energy Theory",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://www.thaihep.phys.sc.chula.ac.th/BKK2027HEPTH",
-    "start_date": "2027-01-04",
-    "end_date": "2027-01-08",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Chulalongkorn University, Bangkok, Thailand",
-    "topics": [
-      "astrophysics",
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
     "id": "a036df867e63a5dc",
     "title": "Kodaikanal Winter School on Solar Physics from 04-09 Jan 2027 at KSO",
     "source_name": "ASI Announcements",
@@ -3274,25 +3254,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:11Z"
-  },
-  {
-    "id": "21fc1c72776fc6a4",
-    "title": "Theory meeting experiments: particle astrophysics and cosmology",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "http://vietnam.in2p3.fr/2027/tmex",
-    "start_date": "2027-01-04",
-    "end_date": "2027-01-10",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Quy Nhon, Vietnam",
-    "topics": [
-      "astrophysics",
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-15T11:01:10Z"
   },
   {
     "id": "991dedf4afbac211",
@@ -3385,24 +3346,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "3b0652282bdbfe52",
-    "title": "WINTER SCHOOL ON EXPERIMENTAL HIGH ENERGY PHYSICS",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://www.tifr.res.in/ehep2027",
-    "start_date": "2027-01-11",
-    "end_date": "2027-01-30",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "Mumbai, Tata Institute of Fundamental Research, India",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
     "id": "14c8aec0f1df056c",
     "title": "Lecture - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
@@ -3437,24 +3380,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-16T06:49:11Z"
-  },
-  {
-    "id": "8d5d6e3d17986ca3",
-    "title": "Cross Sections for Cosmic Rays at CERN",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.cern.ch/event/1686265",
-    "start_date": "2027-01-13",
-    "end_date": "2027-01-15",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Prevessin (CERN), Switzerland",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "e65d38d1018a57df",
@@ -3563,42 +3488,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "30465acb3fac87a1",
-    "title": "Fundamental Physics from the Primordial Era with Galaxy Surveys",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://aspen27-primordial-galaxies.netlify.app",
-    "start_date": "2027-01-17",
-    "end_date": "2027-01-22",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Aspen, Aspen Center for Physics, United States",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-09T00:22:23Z"
-  },
-  {
-    "id": "dafc6e433907ca45",
-    "title": "High Energy Particle and Nuclear Physics in the LHC Era",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.hpc.utfsm.cl/e/hepnp2027",
-    "start_date": "2027-01-18",
-    "end_date": "2027-01-22",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Valparaíso, Universidad Tecnica Federico Santa Maria, Chile",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
     "id": "8bf1e1ad1e1b4874",
     "title": "Lecture - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
@@ -3634,24 +3523,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "7eaa935a40f276e8",
-    "title": "Mechanical Quantum Sensors for New Physics Searches",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.mitp.uni-mainz.de/event/472",
-    "start_date": "2027-01-18",
-    "end_date": "2027-01-22",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Mainz, MITP, Germany",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "a0b640386fb08207",
@@ -3829,24 +3700,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "811b163c87190a60",
-    "title": "CosmoFONDUE 2027",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.cern.ch/event/1638385",
-    "start_date": "2027-01-25",
-    "end_date": "2027-01-29",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Geneva, Switzerland",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "1ec9355b3e39cf17",
@@ -4273,26 +4126,6 @@
     "first_seen_utc": "2026-12-06T15:57:10Z"
   },
   {
-    "id": "87922e86612bc7eb",
-    "title": "Joint PhyStat & Terascale School of Statistics 2027",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.cern.ch/event/1711200",
-    "start_date": "2027-02-08",
-    "end_date": "2027-02-16",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Hamburg, Germany",
-    "topics": [
-      "computing-ml",
-      "gravitational-waves",
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
     "id": "9a6931e3213153ee",
     "title": "Lecture - Quantum Field Theory II (Core), PHYS 603",
     "source_name": "Perimeter Institute (Indico)",
@@ -4326,24 +4159,6 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "09ee27a7722ca8e2",
-    "title": "ROSE — Relational Observables and Spacetime Emergence",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.global/event/18135",
-    "start_date": "2027-02-08",
-    "end_date": "2027-02-12",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Heidelberg University, Institute for Theoretical Physics, Germany",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-13T05:25:05Z"
   },
   {
     "id": "cf5642705dc2b844",
@@ -4518,44 +4333,6 @@
     "first_seen_utc": "2026-12-08T03:13:58Z"
   },
   {
-    "id": "e867afbcbaadde66",
-    "title": "Gravity 2027: RESCEU International Symposium on Quantum Aspects of Gravity",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://www.resceu.s.u-tokyo.ac.jp/symposium/gravity2027/index.html",
-    "start_date": "2027-02-15",
-    "end_date": "2027-02-19",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Tokyo, Japan",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-16T21:57:28Z"
-  },
-  {
-    "id": "b4d02c794bb39028",
-    "title": "XXII International Workshop on Neutrino Telescopes 2027",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://inspirehep.net/conferences/3198870",
-    "start_date": "2027-02-15",
-    "end_date": "2027-02-19",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Padova, University of Padova - Centro Culturale San Gaetanoo, Italy",
-    "topics": [
-      "astrophysics",
-      "computing-ml",
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-14T04:40:16Z"
-  },
-  {
     "id": "dfa74c0c84f817f3",
     "title": "Tutorial - Statistical Physics (Core)",
     "source_name": "Perimeter Institute (Indico)",
@@ -4628,25 +4405,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "3b2f306615c0a0fc",
-    "title": "24th International Workshop on Advanced Computing and Analysis Techniques in Physics Research (ACAT 2027)",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.cern.ch/e/acat2027",
-    "start_date": "2027-03-05",
-    "end_date": "2027-03-10",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Setagaya City, 1 Chome-28-1 Tamazutsumi, Japan",
-    "topics": [
-      "computing-ml",
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
     "id": "7eb13550065d2d89",
     "title": "Mar 6-13, 2027 - 2027 IEEE Aerospace Conference",
     "source_name": "aeroconf.org · USRA / LPI Planetary Sciences (RSS)",
@@ -4661,25 +4419,6 @@
     "topics": [],
     "cost_hint": "paid",
     "first_seen_utc": "2026-12-06T15:57:10Z"
-  },
-  {
-    "id": "7d037ac150f64b93",
-    "title": "Connecting Theory to Collider Data in the Era of Precision Saturation Physics",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.global/event/18423",
-    "start_date": "2027-03-08",
-    "end_date": "2027-03-19",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "CCNU, China",
-    "topics": [
-      "high-energy-physics",
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "83ff5b7d03cab6a0",
@@ -4698,24 +4437,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-15T11:01:10Z"
-  },
-  {
-    "id": "44a1a586cc214390",
-    "title": "Supercomputing Asia and International Conference on High Performance Computing in Asia Pacific Region Workshops 2027",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://www.sc-asia.org",
-    "start_date": "2027-03-15",
-    "end_date": "2027-03-19",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Singapore, Singapore",
-    "topics": [
-      "computing-ml"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "c39276c4c48dd6b4",
@@ -4754,42 +4475,6 @@
     "first_seen_utc": "2026-12-06T15:57:10Z"
   },
   {
-    "id": "4cc9cee492d4d46d",
-    "title": "Bayesian inference for heavy-ion collisions",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.cern.ch/event/1700990",
-    "start_date": "2027-03-18",
-    "end_date": "2027-03-19",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Seoul, South Korea",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "d212a8ce888e085d",
-    "title": "32nd International Conference on Ultra-relativistic Nucleus-Nucleus Collisions",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://inspirehep.net/conferences/2779154",
-    "start_date": "2027-03-21",
-    "end_date": "2027-03-27",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Seoguipo, ICC (International Conference Center), South Korea",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
     "id": "42f5cf558cbed645",
     "title": "Mar 25-27, 2027 - The Origin & Habitability of the Galilean Moons II",
     "source_name": "sites.google.com · USRA / LPI Planetary Sciences (RSS)",
@@ -4804,24 +4489,6 @@
     "topics": [],
     "cost_hint": "paid",
     "first_seen_utc": "2026-12-06T15:57:10Z"
-  },
-  {
-    "id": "2d011ed30d9c216b",
-    "title": "Intersection of nuclear structure and high-energy nuclear collisions 2027",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.cern.ch/event/1686349",
-    "start_date": "2027-03-29",
-    "end_date": "2027-04-01",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Saint James, 55 Expo-ro, Yuseon-gu, Daejeon, South Korea",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "d3a4250622743e9a",
@@ -4842,27 +4509,6 @@
     "first_seen_utc": "2026-12-07T10:34:18Z"
   },
   {
-    "id": "273b020517b3c7e0",
-    "title": "Quantum Fields to Cosmic Signatures: Probing Particle Production in the Early Universe",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://www.munich-iapbp.de/activities/activities-2027/particle-production",
-    "start_date": "2027-04-05",
-    "end_date": "2027-04-30",
-    "registration_deadline": null,
-    "mode": "online",
-    "region_bucket": "global",
-    "location_text": "Boltzmannstr. 2, 85748 Garching, Munich Institute for Astro-, Particle and BioPhysics (MIAPbP), Germany",
-    "topics": [
-      "astrophysics",
-      "computing-ml",
-      "high-energy-physics",
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
     "id": "74021433543fbbe5",
     "title": "Which Saddles Count?",
     "source_name": "Perimeter Institute (Indico)",
@@ -4877,24 +4523,6 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-17T18:41:10Z"
-  },
-  {
-    "id": "9185ff06486de838",
-    "title": "12th Workshop of the APS Topical Group on Hadronic Physics (GHP 2027)",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.jlab.org/e/GHP2027",
-    "start_date": "2027-04-09",
-    "end_date": "2027-04-11",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Atlanta, United States",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "21f0db2c7a6c02f6",
@@ -4933,24 +4561,6 @@
     "first_seen_utc": "2026-12-15T11:01:10Z"
   },
   {
-    "id": "415a20df15165c04",
-    "title": "13th International Workshop on Charm Physics",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.cern.ch/event/1720270",
-    "start_date": "2027-05-10",
-    "end_date": "2027-05-14",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Rio de Janeiro, Brazil",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-08T03:13:58Z"
-  },
-  {
     "id": "b51fb5d0e5374928",
     "title": "May 17-20, 2027 - Third Workshop on Terrestrial Analogs for Planetary Exploration",
     "source_name": "usgs.gov · USRA / LPI Planetary Sciences (RSS)",
@@ -4967,22 +4577,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:10Z"
-  },
-  {
-    "id": "09c45c0a1a9c2fd5",
-    "title": "Muon4Future 3rd edition",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://inspirehep.net/conferences/3182105",
-    "start_date": "2027-05-17",
-    "end_date": "2027-05-21",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Venice, Italy",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "1bc147d953dbe07a",
@@ -5004,40 +4598,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:10Z"
-  },
-  {
-    "id": "42b3ea1c606270e8",
-    "title": "17th Pisa Meeting on Advanced Detectors: Frontier Detectors for Frontier Physics",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://www.pi.infn.it/pm",
-    "start_date": "2027-05-23",
-    "end_date": "2027-05-29",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "La Biodola, Isola d'Elba, Italy",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "paid",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "033c32efaa753c64",
-    "title": "25th Conference on Flavor Physics and CP Violation (FPCP 2027)",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://inspirehep.net/conferences/3182084",
-    "start_date": "2027-05-24",
-    "end_date": "2027-05-28",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Tianjin, China",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "7b8e96fdc06fa49b",
@@ -5070,58 +4630,6 @@
     "topics": [],
     "cost_hint": "paid",
     "first_seen_utc": "2026-12-06T15:57:10Z"
-  },
-  {
-    "id": "39ad55c35f3d2b89",
-    "title": "15th Large Hadron Collider Physics Conference (LHCP2027)",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.cern.ch/event/1689315",
-    "start_date": "2027-05-31",
-    "end_date": "2027-06-04",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Vancouver, UBC, Canada",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "e37899f1dfd46d27",
-    "title": "34th International Conference on Supersymmetry and Unification of Fundamental Interactions (SUSY 2027)",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.ibs.re.kr/event/1301",
-    "start_date": "2027-05-31",
-    "end_date": "2027-06-04",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Daejeon, Institute for Basic Science (IBS), Science Culture Center, South Korea",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "72e5136b04b68a40",
-    "title": "Dark Matter 2027: From the Smallest to the Largest Scales",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.ifca.es/e/DM2027",
-    "start_date": "2027-05-31",
-    "end_date": "2027-06-04",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Santander, Spain",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "97e22dab96948430",
@@ -5159,60 +4667,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "44b0ec54ba77e643",
-    "title": "HEFT 2027",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://inspirehep.net/conferences/3174335",
-    "start_date": "2027-06-07",
-    "end_date": "2027-06-11",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Hamburg, DESY, Germany",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "8d856746aa1cecb6",
-    "title": "Initial Stages 2027",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.global/event/15638",
-    "start_date": "2027-06-07",
-    "end_date": "2027-06-11",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Jyväskylä, University of Jyväskylä, Finland",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "b713c4b996823cc0",
-    "title": "mm Universe 2027",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://lpsc-indico.in2p3.fr/event/4364",
-    "start_date": "2027-06-07",
-    "end_date": "2027-06-11",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Grenoble, France",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "8727cb0042da8a93",
@@ -5305,44 +4759,6 @@
     "first_seen_utc": "2026-12-06T15:57:10Z"
   },
   {
-    "id": "dd8295c99d9c67ff",
-    "title": "NEHOP 2027 - New Horizons on Primordial Black Hole Physics",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.global/event/17503",
-    "start_date": "2027-06-14",
-    "end_date": "2027-06-18",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Patras, Conference and Cultural Centre of the University of Patras, Greece",
-    "topics": [
-      "gravitational-waves",
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "dee17950ec16043d",
-    "title": "Bridging Precision Theory, Event Simulation and Novel Computing Paradigms for the High Luminosity LHC Era",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://inspirehep.net/conferences/3183744",
-    "start_date": "2027-06-21",
-    "end_date": "2027-07-23",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Firenze, Italy",
-    "topics": [
-      "computing-ml",
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
     "id": "2c0dfbb03ca0f48d",
     "title": "Jun 21-24, 2027 - 2027 Regional Conference of the International Association of Geomorphologists (IAG)",
     "source_name": "2027iagregionalconference.com · USRA / LPI Planetary Sciences (RSS)",
@@ -5378,40 +4794,6 @@
     "first_seen_utc": "2026-12-06T15:57:10Z"
   },
   {
-    "id": "02f65e6030f24167",
-    "title": "The 60th Fermilab Users and Affiliates Meeting",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://inspirehep.net/conferences/3196705",
-    "start_date": "2027-06-21",
-    "end_date": "2027-06-25",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Batavia, Fermilab, United States",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-10T04:41:10Z"
-  },
-  {
-    "id": "92a1473a781211b4",
-    "title": "HERA Symposium 2027",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://inspirehep.net/conferences/3134400",
-    "start_date": "2027-06-30",
-    "end_date": "2027-07-02",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Hamburg, DESY, Germany",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
     "id": "478a127eb057df08",
     "title": "Jul 3-12, 2027 - Science and Technologies in Geology, Exploration and Mining (SGEM) 2027 Conference",
     "source_name": "sgem.org · USRA / LPI Planetary Sciences (RSS)",
@@ -5426,24 +4808,6 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:10Z"
-  },
-  {
-    "id": "caf82e335b254b7e",
-    "title": "18th International Workshop on Heavy Quarkonium (QWG 2027)",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://inspirehep.net/conferences/3180968",
-    "start_date": "2027-07-05",
-    "end_date": "2027-07-09",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Seoul, South Korea",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "7eaa6d7332bf35f1",
@@ -5512,63 +4876,6 @@
     "first_seen_utc": "2026-12-07T10:34:19Z"
   },
   {
-    "id": "3b62b326621d8a6e",
-    "title": "Practice and Experience in Advanced Research Computing",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://pearc.acm.org/pearc27",
-    "start_date": "2027-07-11",
-    "end_date": "2027-07-15",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Raleigh, United States",
-    "topics": [
-      "computing-ml"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "e3eb465db1177e39",
-    "title": "Dark Matter and Stars: Multi-Messenger Probes of Dark Matter and Modified Gravity",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://indico.cern.ch/event/1606005",
-    "start_date": "2027-07-12",
-    "end_date": "2027-07-14",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Cambridge, MIT Department of Physics, United States",
-    "topics": [
-      "astrophysics",
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "8267a28c3105f9b1",
-    "title": "TeV Particle Astrophysics 2027 (TeVPA 2027)",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://inspirehep.net/conferences/3201330",
-    "start_date": "2027-07-12",
-    "end_date": "2027-07-16",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Madison, United States",
-    "topics": [
-      "astrophysics",
-      "gravitational-waves",
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-16T21:57:28Z"
-  },
-  {
     "id": "2d4eb5b0da95304b",
     "title": "Jul 26-30, 2027 - 89th Annual Meeting of the Meteoritical Society",
     "source_name": "metsoc2027.us · USRA / LPI Planetary Sciences (RSS)",
@@ -5603,24 +4910,6 @@
     "first_seen_utc": "2026-12-06T15:57:10Z"
   },
   {
-    "id": "5d3dde132b746bb2",
-    "title": "Emerging Directions in Neutral‐Atom Quantum Information Science",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://www.we-heraeus-stiftung.de/veranstaltungen/emerging-directions-in-neutral-atom-quantum-information-science",
-    "start_date": "2027-08-22",
-    "end_date": "2027-08-26",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Bad Honnef, Germany",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
     "id": "d3006f0b820aff97",
     "title": "Aug 25-27, 2027 - Rocks & Stars III",
     "source_name": "plan.events.mpg.de · USRA / LPI Planetary Sciences (RSS)",
@@ -5637,24 +4926,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:10Z"
-  },
-  {
-    "id": "0ef82c7da4c526c1",
-    "title": "17th International QCD@LHC Workshop",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://inspirehep.net/conferences/3148731",
-    "start_date": "2027-09-06",
-    "end_date": "2027-09-10",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Krakow, Poland",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "43ed01d7658e8852",
@@ -5675,24 +4946,6 @@
     "first_seen_utc": "2026-12-07T10:34:19Z"
   },
   {
-    "id": "bbc134e5d19b226b",
-    "title": "24th International Conference on Few-Body Problems in Physics",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://www.indico.tp2.ruhr-uni-bochum.de/event/5",
-    "start_date": "2027-09-27",
-    "end_date": "2027-10-01",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Bochum, Germany",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
     "id": "e3e0fa6e14ade95c",
     "title": "Oct 17-20, 2027 - Geological Society of America (GSA) Connects Annual Meeting",
     "source_name": "gsameetings.secure-platform.com · USRA / LPI Planetary Sciences (RSS)",
@@ -5707,24 +4960,6 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-21T21:53:11Z"
-  },
-  {
-    "id": "f423036e33e33ae0",
-    "title": "2nd International Conference on Advances in Gravitation, Astrophysics and Cosmology",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://astrophysics2027.pagesconferences.org",
-    "start_date": "2027-10-18",
-    "end_date": "2027-10-19",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Nice, Nice, France, France",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "49a5cb3bbd8c9f31",
@@ -5779,60 +5014,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-21T21:53:11Z"
-  },
-  {
-    "id": "779091a0cf064b96",
-    "title": "KITP program \"Merging Strong-field and Perturbative Gravity for the Precision Gravitational-Wave Era\"",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://www.kitp.ucsb.edu/activities/PERFECTWAVE28",
-    "start_date": "2028-05-08",
-    "end_date": "2028-06-22",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Santa Barbara, United States",
-    "topics": [
-      "gravitational-waves"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "26d4f80c4961cadd",
-    "title": "KITP conference \"Nonlinearities in Strong Gravity: Perturbation Theory, Amplitudes, and Numerics\"",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://www.kitp.ucsb.edu/activities/PERFECTWAVE-C28",
-    "start_date": "2028-05-30",
-    "end_date": "2028-06-02",
-    "registration_deadline": null,
-    "mode": "online",
-    "region_bucket": "global",
-    "location_text": "Santa Barbara, KITP, United States",
-    "topics": [
-      "gravitational-waves"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "6f0edd93ee14af38",
-    "title": "Quarkonium Working Group Workshop",
-    "source_name": "INSPIRE-HEP Conferences (Global)",
-    "source_tier": 1,
-    "url": "https://qwg.ph.nat.tum.de",
-    "start_date": "2028-11-06",
-    "end_date": "2028-11-10",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "global",
-    "location_text": "Mexico City, Cinvestav, Mexico",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
     "id": "cd759a8a13956da4",

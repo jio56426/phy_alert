@@ -5,18 +5,6 @@
     <link>./</link>
     <description>Verified astrophysics and physics workshops across Online, Kolkata/Howrah, and West Bengal.</description>
     <item>
-      <title>7th National Conference on REcent Trends in the study of Compact Objects: Theory and Observation (RETCO-VII) from 10-12 June, 2027 at IIT Hyderabad</title>
-      <link>https://www.astron-soc.in/node/1190</link>
-      <guid isPermaLink="false">8727cb0042da8a93</guid>
-      <description>2027-06-10 to 2027-06-12 | offline | india_other | ASI Announcements | cost: unknown</description>
-    </item>
-    <item>
-      <title>Workshop on Applications of AI in Astrophysics and Cosmology from 29th Mar to 09 Apr 2027 at ICTS Bengaluru</title>
-      <link>https://www.astron-soc.in/node/1192</link>
-      <guid isPermaLink="false">21f0db2c7a6c02f6</guid>
-      <description>2027-04-09 | offline | india_other | ASI Announcements | cost: unknown</description>
-    </item>
-    <item>
       <title>[DPS Seminar] Dr. Basudev Roy (IIT-Madras) -- Optical-scattering based fluctuation detection for mechanical phenotyping: Towards structured detection</title>
       <link>http://calendar.iiserkol.ac.in/view_event/1990145</link>
       <guid isPermaLink="false">9b7ea11557179399</guid>
@@ -33,12 +21,6 @@
       <link>https://physics.iiserkol.ac.in/img/attachment/Attch_Events0194.jpeg</link>
       <guid isPermaLink="false">4e2a3122948bea6e</guid>
       <description>2026-12-23 | offline | west_bengal | IISER Kolkata Physics (Conferences) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Colloquium at the School of Astrophysics Date, Time &amp; Venue: January 06, 2:45 PM, AK Basak Auditorium Speaker: Prof. Subir Sarkar , Universi</title>
-      <link>https://www.presiuniv.ac.in/web/event_details.php</link>
-      <guid isPermaLink="false">b2174b2d8d2e0725</guid>
-      <description>Date TBA to 2026-09-23 | offline | kolkata_howrah | Presidency University | cost: unknown</description>
     </item>
     <item>
       <title>5th Conference on Astronomy and Astrophysics</title>
@@ -75,12 +57,6 @@
       <link>https://csp.res.in/docs/Seminar_Announcement.pdf</link>
       <guid isPermaLink="false">7f8c5b2e232cdf40</guid>
       <description>2026-12-23 | offline | kolkata_howrah | ICSP Mukundapur | cost: unknown</description>
-    </item>
-    <item>
-      <title>Quantum information processing with finite high dimension systems (qudits)</title>
-      <link>https://iacs.res.in/modules/seminar/images/fileupload_18-12-262922.pdf</link>
-      <guid isPermaLink="false">d915ce2e85b60e1b</guid>
-      <description>2026-12-21 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
     </item>
     <item>
       <title>[DPS Seminar] Dr. Surajit Kalita (University of Warsaw) -- Fast Radio Bursts as Cosmological Probes: A Challenge to Standard Cosmology Venue:2:30 p.m. | Asima C</title>
@@ -149,6 +125,18 @@
       <description>Date TBA | offline | india_other | RRI Bengaluru (Events) | cost: unknown</description>
     </item>
     <item>
+      <title>TeV Particle Astrophysics 2027 (TeVPA 2027)</title>
+      <link>https://inspirehep.net/conferences/3201330</link>
+      <guid isPermaLink="false">8267a28c3105f9b1</guid>
+      <description>2027-07-12 to 2027-07-16 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Gravity 2027: RESCEU International Symposium on Quantum Aspects of Gravity</title>
+      <link>https://www.resceu.s.u-tokyo.ac.jp/symposium/gravity2027/index.html</link>
+      <guid isPermaLink="false">e867afbcbaadde66</guid>
+      <description>2027-02-15 to 2027-02-19 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
+    </item>
+    <item>
       <title>The Galaxy–IGM Ecosystem from Cosmic Dawn to Cosmic Noon: What do Multiscale Simulations Reveal?</title>
       <link>https://www.rri.res.in/events/galaxy-igm-ecosystem-cosmic-dawn-cosmic-noon-what-do-multiscale-simulations-reveal</link>
       <guid isPermaLink="false">a0e1b6ba62c00f7d</guid>
@@ -197,16 +185,28 @@
       <description>2027-02-03 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
     </item>
     <item>
+      <title>Theory meeting experiments: particle astrophysics and cosmology</title>
+      <link>http://vietnam.in2p3.fr/2027/tmex</link>
+      <guid isPermaLink="false">21fc1c72776fc6a4</guid>
+      <description>2027-01-04 to 2027-01-10 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
+    </item>
+    <item>
       <title>Perimeter Universe | Northern Lights, Quantum Computers Explained, and more</title>
       <link>https://kill-the-newsletter.com/feeds/l2gn68zpf493yvrvo5em16n7lrw5edq30pfkljru/entries/x9318x7eh8qy81kcpuaxn8bybk0hyv9jd062czah.html</link>
       <guid isPermaLink="false">fa7f66050372f1bd</guid>
       <description>2026-12-15 | offline | global | Perimeter Institute · Physics &amp; Astro Newsletters (KTN) | cost: unknown</description>
     </item>
     <item>
-      <title>Random matrix theory, quench dynamics and kinetic constraints</title>
-      <link>https://iacs.res.in/modules/seminar/images/fileupload_11-12-268596.pdf</link>
-      <guid isPermaLink="false">8f04e57b3d3be99a</guid>
-      <description>2026-12-17 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
+      <title>XXII International Workshop on Neutrino Telescopes 2027</title>
+      <link>https://inspirehep.net/conferences/3198870</link>
+      <guid isPermaLink="false">b4d02c794bb39028</guid>
+      <description>2027-02-15 to 2027-02-19 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
+    </item>
+    <item>
+      <title>ROSE — Relational Observables and Spacetime Emergence</title>
+      <link>https://indico.global/event/18135</link>
+      <guid isPermaLink="false">09ee27a7722ca8e2</guid>
+      <description>2027-02-08 to 2027-02-12 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
     </item>
     <item>
       <title>60 Years of Pulsars</title>
@@ -239,22 +239,28 @@
       <description>2026-12-11 | offline | global | meetings.aip.de · CADC Astronomy Meetings (RSS) | cost: unknown</description>
     </item>
     <item>
-      <title>BINA Seminar on 11th Dec at 2.30 PM (IST) titled - Uncovering the deep atmospheres and interiors of sub-Neptune exoplanets</title>
-      <link>https://www.astron-soc.in/node/1183</link>
-      <guid isPermaLink="false">9e59ebd4bbcfde17</guid>
-      <description>Date TBA | offline | india_other | ASI Announcements | cost: unknown</description>
-    </item>
-    <item>
       <title>Chasing Dreams and Conquering Heights: My Adventure to Everest Base Camp</title>
       <link>https://www.rri.res.in/events/chasing-dreams-and-conquering-heights-my-adventure-everest-base-camp</link>
       <guid isPermaLink="false">5c193aa6fab416ba</guid>
       <description>Date TBA | online | kolkata_howrah | RRI Bengaluru (Events) | cost: unknown</description>
     </item>
     <item>
+      <title>The 60th Fermilab Users and Affiliates Meeting</title>
+      <link>https://inspirehep.net/conferences/3196705</link>
+      <guid isPermaLink="false">02f65e6030f24167</guid>
+      <description>2027-06-21 to 2027-06-25 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
+    </item>
+    <item>
       <title>Jan 19-23, 2027 - Macau International Forum on Space and Planetary Sciences</title>
       <link>https://ifmacao.must.edu.mo/ifmacao</link>
       <guid isPermaLink="false">a0b640386fb08207</guid>
       <description>2027-01-19 to 2027-01-23 | offline | global | ifmacao.must.edu.mo · USRA / LPI Planetary Sciences (RSS) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Fundamental Physics from the Primordial Era with Galaxy Surveys</title>
+      <link>https://aspen27-primordial-galaxies.netlify.app</link>
+      <guid isPermaLink="false">30465acb3fac87a1</guid>
+      <description>2027-01-17 to 2027-01-22 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
     </item>
     <item>
       <title>The Cosmic Ray Connection: From Heliospheric Plasmas to Galaxies and Clusters</title>
@@ -267,6 +273,12 @@
       <link>https://www.mps.mpg.de/events/46608/3974399</link>
       <guid isPermaLink="false">65ba16d9a15dbda5</guid>
       <description>2026-12-07 | offline | global | mps.mpg.de · MPS Solar System Seminars (RSS) | cost: unknown</description>
+    </item>
+    <item>
+      <title>13th International Workshop on Charm Physics</title>
+      <link>https://indico.cern.ch/event/1720270</link>
+      <guid isPermaLink="false">415a20df15165c04</guid>
+      <description>2027-05-10 to 2027-05-14 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
     </item>
     <item>
       <title>Tutorial - Advanced General Relativity (Elective), PHYS 777</title>
@@ -291,18 +303,6 @@
       <link>https://events.perimeterinstitute.ca/event/2921</link>
       <guid isPermaLink="false">4e21d8f5a2389005</guid>
       <description>2027-02-02 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Tutorial - Advanced General Relativity (Elective), PHYS 777</title>
-      <link>https://events.perimeterinstitute.ca/event/2920</link>
-      <guid isPermaLink="false">e468ec72a8448f27</guid>
-      <description>2027-01-29 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Lecture - Advanced General Relativity (Elective), PHYS 777</title>
-      <link>https://events.perimeterinstitute.ca/event/2906</link>
-      <guid isPermaLink="false">fd1d0bb9768bc47b</guid>
-      <description>2027-01-27 | offline | global | Perimeter Institute (Indico) | cost: unknown</description>
     </item>
   </channel>
 </rss>

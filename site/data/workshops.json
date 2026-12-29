@@ -3220,22 +3220,6 @@
     "first_seen_utc": "2026-12-23T07:54:45Z"
   },
   {
-    "id": "6891f908a6dcfb64",
-    "title": "WBBSE Madhyamik Test Paper 2027 Release Today: Date & Details - Physics Wallah",
-    "source_name": "pw.live · Kolkata/WB Physics Workshops Alert",
-    "source_tier": 4,
-    "url": "https://www.pw.live/wbbse/exams/wbbse-madhyamik-test-paper-2027-notification",
-    "start_date": "2026-12-28",
-    "end_date": "2026-12-28",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-28T23:33:32Z"
-  },
-  {
     "id": "881eb423d4011407",
     "title": "14th Bangkok Workshop on High Energy Theory",
     "source_name": "INSPIRE-HEP Conferences (Global)",
@@ -7335,6 +7319,22 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-05T13:01:49Z"
+  },
+  {
+    "id": "a9f1347626950402",
+    "title": "[DPS Seminar] Prof. Sanathana Konugolu Venkata Sekar (Tyndall National Institute & School of Physics, University College Cork, Ireland) -- Light in Healthcare:",
+    "source_name": "IISER Kolkata Physics (Seminars)",
+    "source_tier": 2,
+    "url": "http://calendar.iiserkol.ac.in/view_event/1990337",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "west_bengal",
+    "location_text": "IISER Kolkata, Mohanpur",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2026-12-29T20:59:12Z"
   },
   {
     "id": "f75d81bb2cc614d2",

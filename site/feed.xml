@@ -5,12 +5,6 @@
     <link>./</link>
     <description>Verified astrophysics and physics workshops across Online, Kolkata/Howrah, and West Bengal.</description>
     <item>
-      <title>[DPS Seminar] Prof. Sanathana Konugolu Venkata Sekar (Tyndall National Institute &amp; School of Physics, University College Cork, Ireland) -- Light in Healthcare:</title>
-      <link>http://calendar.iiserkol.ac.in/view_event/1990337</link>
-      <guid isPermaLink="false">a9f1347626950402</guid>
-      <description>Date TBA | offline | west_bengal | IISER Kolkata Physics (Seminars) | cost: unknown</description>
-    </item>
-    <item>
       <title>Hedgehog mediated ordering in active and passive matter</title>
       <link>https://iacs.res.in/modules/seminar/images/fileupload_28-12-267528.pdf</link>
       <guid isPermaLink="false">601a20be44175a63</guid>
@@ -303,6 +297,12 @@
       <link>https://ifmacao.must.edu.mo/ifmacao</link>
       <guid isPermaLink="false">a0b640386fb08207</guid>
       <description>2027-01-19 to 2027-01-23 | offline | global | ifmacao.must.edu.mo · USRA / LPI Planetary Sciences (RSS) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Fundamental Physics from the Primordial Era with Galaxy Surveys</title>
+      <link>https://aspen27-primordial-galaxies.netlify.app</link>
+      <guid isPermaLink="false">30465acb3fac87a1</guid>
+      <description>2027-01-17 to 2027-01-22 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
     </item>
   </channel>
 </rss>

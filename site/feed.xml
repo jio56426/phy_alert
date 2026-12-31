@@ -5,6 +5,24 @@
     <link>./</link>
     <description>Verified astrophysics and physics workshops across Online, Kolkata/Howrah, and West Bengal.</description>
     <item>
+      <title>The 3rd Plasma Astrophysics School and Workshop (PASW27)</title>
+      <link>https://icisequynhon.com/conferences/2027/pasw27/index.html</link>
+      <guid isPermaLink="false">03150c738acadb0b</guid>
+      <description>2026-12-31 | offline | global | icisequynhon.com · CADC Astronomy Meetings (RSS) | cost: unknown</description>
+    </item>
+    <item>
+      <title>The 4th HUBS Workshop</title>
+      <link>https://conf.koushare.com/conf/hubs2027</link>
+      <guid isPermaLink="false">13a5fdbe38bb4b44</guid>
+      <description>2026-12-31 | offline | global | conf.koushare.com · CADC Astronomy Meetings (RSS) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Explore the stars, lunar craters, and planets up close at Science City , Kolkata</title>
+      <link>https://www.telegraphindia.com/my-kolkata/try-this/attend/explore-the-stars-lunar-craters-and-planets-up-close-at-science-city-kolkata/cid/2196778</link>
+      <guid isPermaLink="false">81508d9254aacafc</guid>
+      <description>2026-12-30 | offline | kolkata_howrah | Science City Kolkata · Birla &amp; Science City Alert | cost: unknown</description>
+    </item>
+    <item>
       <title>Large Language Models and Physics</title>
       <link>https://www.rri.res.in/events/large-language-models-and-physics</link>
       <guid isPermaLink="false">f1a07358cd6c7f9b</guid>
@@ -21,6 +39,12 @@
       <link>https://www.rri.res.in/events/what-future-laboratory-astrochemistry</link>
       <guid isPermaLink="false">79d1fc0450263bd7</guid>
       <description>Date TBA | online | india_other | RRI Bengaluru (Events) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Hedgehog mediated ordering in active and passive matter</title>
+      <link>https://iacs.res.in/modules/seminar/images/fileupload_28-12-267528.pdf</link>
+      <guid isPermaLink="false">601a20be44175a63</guid>
+      <description>2027-01-04 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
     </item>
     <item>
       <title>7th National Conference on REcent Trends in the study of Compact Objects: Theory and Observation (RETCO-VII) from 10-12 June, 2027 at IIT Hyderabad</title>
@@ -87,6 +111,12 @@
       <link>https://csp.res.in/docs/Seminar_Announcement.pdf</link>
       <guid isPermaLink="false">7f8c5b2e232cdf40</guid>
       <description>2026-12-23 | offline | kolkata_howrah | ICSP Mukundapur | cost: unknown</description>
+    </item>
+    <item>
+      <title>Quantum information processing with finite high dimension systems (qudits)</title>
+      <link>https://iacs.res.in/modules/seminar/images/fileupload_18-12-262922.pdf</link>
+      <guid isPermaLink="false">d915ce2e85b60e1b</guid>
+      <description>2026-12-21 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
     </item>
     <item>
       <title>Jul 26-30, 2027 - 89th Annual Meeting of the Meteoritical Society</title>
@@ -233,6 +263,12 @@
       <description>2027-02-08 to 2027-02-12 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
     </item>
     <item>
+      <title>Random matrix theory, quench dynamics and kinetic constraints</title>
+      <link>https://iacs.res.in/modules/seminar/images/fileupload_11-12-268596.pdf</link>
+      <guid isPermaLink="false">8f04e57b3d3be99a</guid>
+      <description>2026-12-17 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
+    </item>
+    <item>
       <title>60 Years of Pulsars</title>
       <link>https://pulsar2027.info</link>
       <guid isPermaLink="false">8288d8738e229b6c</guid>
@@ -267,42 +303,6 @@
       <link>https://www.rri.res.in/events/chasing-dreams-and-conquering-heights-my-adventure-everest-base-camp</link>
       <guid isPermaLink="false">5c193aa6fab416ba</guid>
       <description>Date TBA | online | kolkata_howrah | RRI Bengaluru (Events) | cost: unknown</description>
-    </item>
-    <item>
-      <title>The 60th Fermilab Users and Affiliates Meeting</title>
-      <link>https://inspirehep.net/conferences/3196705</link>
-      <guid isPermaLink="false">02f65e6030f24167</guid>
-      <description>2027-06-21 to 2027-06-25 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Jan 19-23, 2027 - Macau International Forum on Space and Planetary Sciences</title>
-      <link>https://ifmacao.must.edu.mo/ifmacao</link>
-      <guid isPermaLink="false">a0b640386fb08207</guid>
-      <description>2027-01-19 to 2027-01-23 | offline | global | ifmacao.must.edu.mo · USRA / LPI Planetary Sciences (RSS) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Fundamental Physics from the Primordial Era with Galaxy Surveys</title>
-      <link>https://aspen27-primordial-galaxies.netlify.app</link>
-      <guid isPermaLink="false">30465acb3fac87a1</guid>
-      <description>2027-01-17 to 2027-01-22 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
-    </item>
-    <item>
-      <title>The Cosmic Ray Connection: From Heliospheric Plasmas to Galaxies and Clusters</title>
-      <link>https://www.kitp.ucsb.edu/activities/cosmicrays-c27</link>
-      <guid isPermaLink="false">e1fb02b046cd0c6d</guid>
-      <description>2026-12-09 | offline | global | kitp.ucsb.edu · CADC Astronomy Meetings (RSS) | cost: unknown</description>
-    </item>
-    <item>
-      <title>IMPRS Defense: Towards realistic modeling of dust evolution in planet-forming disks: A Monte Carlo approach (Vignesh Vaikundaraman)</title>
-      <link>https://www.mps.mpg.de/events/46608/3974399</link>
-      <guid isPermaLink="false">65ba16d9a15dbda5</guid>
-      <description>2026-12-07 | offline | global | mps.mpg.de · MPS Solar System Seminars (RSS) | cost: unknown</description>
-    </item>
-    <item>
-      <title>13th International Workshop on Charm Physics</title>
-      <link>https://indico.cern.ch/event/1720270</link>
-      <guid isPermaLink="false">415a20df15165c04</guid>
-      <description>2027-05-10 to 2027-05-14 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
     </item>
   </channel>
 </rss>

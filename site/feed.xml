@@ -5,10 +5,22 @@
     <link>./</link>
     <description>Verified astrophysics and physics workshops across Online, Kolkata/Howrah, and West Bengal.</description>
     <item>
+      <title>Neutrino forces and where to find them</title>
+      <link>https://iacs.res.in/modules/seminar/images/fileupload_01-01-274794.pdf</link>
+      <guid isPermaLink="false">63ce388558599e2f</guid>
+      <description>2027-01-04 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Physical Processes in the Variable and Transient Universe</title>
+      <link>https://sites.google.com/unicam.it/astromarche4/overview</link>
+      <guid isPermaLink="false">d62bc9ec8d54a028</guid>
+      <description>2027-01-01 | offline | global | sites.google.com · CADC Astronomy Meetings (RSS) | cost: unknown</description>
+    </item>
+    <item>
       <title>Large Language Models and Physics</title>
       <link>https://www.rri.res.in/events/large-language-models-and-physics</link>
       <guid isPermaLink="false">f1a07358cd6c7f9b</guid>
-      <description>Date TBA | offline | india_other | RRI Bengaluru (Events) | cost: unknown</description>
+      <description>Date TBA | online | india_other | RRI Bengaluru (Events) | cost: unknown</description>
     </item>
     <item>
       <title>The Quantum Way of Doing Computations</title>
@@ -291,18 +303,6 @@
       <link>https://www.astron-soc.in/node/1183</link>
       <guid isPermaLink="false">9e59ebd4bbcfde17</guid>
       <description>Date TBA | offline | india_other | ASI Announcements | cost: unknown</description>
-    </item>
-    <item>
-      <title>Chasing Dreams and Conquering Heights: My Adventure to Everest Base Camp</title>
-      <link>https://www.rri.res.in/events/chasing-dreams-and-conquering-heights-my-adventure-everest-base-camp</link>
-      <guid isPermaLink="false">5c193aa6fab416ba</guid>
-      <description>Date TBA | online | kolkata_howrah | RRI Bengaluru (Events) | cost: unknown</description>
-    </item>
-    <item>
-      <title>The 60th Fermilab Users and Affiliates Meeting</title>
-      <link>https://inspirehep.net/conferences/3196705</link>
-      <guid isPermaLink="false">02f65e6030f24167</guid>
-      <description>2027-06-21 to 2027-06-25 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
     </item>
   </channel>
 </rss>

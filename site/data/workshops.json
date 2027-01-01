@@ -1,5 +1,23 @@
 [
   {
+    "id": "d62bc9ec8d54a028",
+    "title": "Physical Processes in the Variable and Transient Universe",
+    "source_name": "sites.google.com · CADC Astronomy Meetings (RSS)",
+    "source_tier": 1,
+    "url": "https://sites.google.com/unicam.it/astromarche4/overview",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-01",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "global",
+    "location_text": "",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2027-01-01T08:56:54Z"
+  },
+  {
     "id": "881eb423d4011407",
     "title": "14th Bangkok Workshop on High Energy Theory",
     "source_name": "INSPIRE-HEP Conferences (Global)",
@@ -51,6 +69,24 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:11Z"
+  },
+  {
+    "id": "63ce388558599e2f",
+    "title": "Neutrino forces and where to find them",
+    "source_name": "IACS Kolkata (Seminars)",
+    "source_tier": 2,
+    "url": "https://iacs.res.in/modules/seminar/images/fileupload_01-01-274794.pdf",
+    "start_date": "2027-01-04",
+    "end_date": "2027-01-04",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "kolkata_howrah",
+    "location_text": "Jadavpur, Kolkata",
+    "topics": [
+      "high-energy-physics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2027-01-01T08:56:55Z"
   },
   {
     "id": "21fc1c72776fc6a4",
@@ -3267,7 +3303,7 @@
     "start_date": null,
     "end_date": null,
     "registration_deadline": null,
-    "mode": "offline",
+    "mode": "online",
     "region_bucket": "india_other",
     "location_text": "RRI, Bengaluru",
     "topics": [],

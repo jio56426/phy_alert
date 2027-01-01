@@ -5,10 +5,22 @@
     <link>./</link>
     <description>Verified astrophysics and physics workshops across Online, Kolkata/Howrah, and West Bengal.</description>
     <item>
-      <title>Neutrino forces and where to find them</title>
-      <link>https://iacs.res.in/modules/seminar/images/fileupload_01-01-274794.pdf</link>
-      <guid isPermaLink="false">63ce388558599e2f</guid>
-      <description>2027-01-04 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
+      <title>One-Day Symposium on Introductory Payload and Satellite Technology on 11 January, 2027. (New)</title>
+      <link>https://csp.res.in/docs/Flyer_Sat_symposium.pdf</link>
+      <guid isPermaLink="false">6764b3477482e011</guid>
+      <description>2027-01-11 | offline | kolkata_howrah | ICSP Mukundapur | cost: unknown</description>
+    </item>
+    <item>
+      <title>Unravelling Accretion and Outflow Physics: Observational Insights and Future Perspectives</title>
+      <link>https://www.rri.res.in/events/unravelling-accretion-and-outflow-physics-observational-insights-and-future-perspectives</link>
+      <guid isPermaLink="false">ef8f7493f4e5e91b</guid>
+      <description>Date TBA | offline | india_other | RRI Bengaluru (Events) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Unseen and Unusual: Study and characterisation of galaxies near and far</title>
+      <link>https://www.rri.res.in/events/unseen-and-unusual-study-and-characterisation-galaxies-near-and-far</link>
+      <guid isPermaLink="false">b304d61dc70a3680</guid>
+      <description>Date TBA | offline | india_other | RRI Bengaluru (Events) | cost: unknown</description>
     </item>
     <item>
       <title>Physical Processes in the Variable and Transient Universe</title>
@@ -41,34 +53,10 @@
       <description>Date TBA | offline | west_bengal | IISER Kolkata Physics (Seminars) | cost: unknown</description>
     </item>
     <item>
-      <title>Hedgehog mediated ordering in active and passive matter</title>
-      <link>https://iacs.res.in/modules/seminar/images/fileupload_28-12-267528.pdf</link>
-      <guid isPermaLink="false">601a20be44175a63</guid>
-      <description>2027-01-04 | offline | kolkata_howrah | IACS Kolkata (Seminars) | cost: unknown</description>
-    </item>
-    <item>
-      <title>7th National Conference on REcent Trends in the study of Compact Objects: Theory and Observation (RETCO-VII) from 10-12 June, 2027 at IIT Hyderabad</title>
-      <link>https://www.astron-soc.in/node/1190</link>
-      <guid isPermaLink="false">8727cb0042da8a93</guid>
-      <description>2027-06-10 to 2027-06-12 | offline | india_other | ASI Announcements | cost: unknown</description>
-    </item>
-    <item>
-      <title>Workshop on Applications of AI in Astrophysics and Cosmology from 29th Mar to 09 Apr 2027 at ICTS Bengaluru</title>
-      <link>https://www.astron-soc.in/node/1192</link>
-      <guid isPermaLink="false">21f0db2c7a6c02f6</guid>
-      <description>2027-04-09 | offline | india_other | ASI Announcements | cost: unknown</description>
-    </item>
-    <item>
       <title>[DPS Seminar] Dr. Basudev Roy (IIT-Madras) -- Optical-scattering based fluctuation detection for mechanical phenotyping: Towards structured detection</title>
       <link>http://calendar.iiserkol.ac.in/view_event/1990145</link>
       <guid isPermaLink="false">9b7ea11557179399</guid>
       <description>Date TBA | offline | west_bengal | IISER Kolkata Physics (Seminars) | cost: unknown</description>
-    </item>
-    <item>
-      <title>Colloquium at the School of Astrophysics Date, Time &amp; Venue: January 06, 2:45 PM, AK Basak Auditorium Speaker: Prof. Subir Sarkar , Universi</title>
-      <link>https://www.presiuniv.ac.in/web/event_details.php</link>
-      <guid isPermaLink="false">b2174b2d8d2e0725</guid>
-      <description>Date TBA | offline | kolkata_howrah | Presidency University | cost: unknown</description>
     </item>
     <item>
       <title>Mar 14-16, 2028 - Evolution of (Exo-)planetary Atmospheres</title>
@@ -299,10 +287,22 @@
       <description>Date TBA | offline | west_bengal | IISER Kolkata Physics (Seminars) | cost: unknown</description>
     </item>
     <item>
-      <title>BINA Seminar on 11th Dec at 2.30 PM (IST) titled - Uncovering the deep atmospheres and interiors of sub-Neptune exoplanets</title>
-      <link>https://www.astron-soc.in/node/1183</link>
-      <guid isPermaLink="false">9e59ebd4bbcfde17</guid>
-      <description>Date TBA | offline | india_other | ASI Announcements | cost: unknown</description>
+      <title>The 60th Fermilab Users and Affiliates Meeting</title>
+      <link>https://inspirehep.net/conferences/3196705</link>
+      <guid isPermaLink="false">02f65e6030f24167</guid>
+      <description>2027-06-21 to 2027-06-25 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Jan 19-23, 2027 - Macau International Forum on Space and Planetary Sciences</title>
+      <link>https://ifmacao.must.edu.mo/ifmacao</link>
+      <guid isPermaLink="false">a0b640386fb08207</guid>
+      <description>2027-01-19 to 2027-01-23 | offline | global | ifmacao.must.edu.mo · USRA / LPI Planetary Sciences (RSS) | cost: unknown</description>
+    </item>
+    <item>
+      <title>Fundamental Physics from the Primordial Era with Galaxy Surveys</title>
+      <link>https://aspen27-primordial-galaxies.netlify.app</link>
+      <guid isPermaLink="false">30465acb3fac87a1</guid>
+      <description>2027-01-17 to 2027-01-22 | offline | global | INSPIRE-HEP Conferences (Global) | cost: unknown</description>
     </item>
   </channel>
 </rss>

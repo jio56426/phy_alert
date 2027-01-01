@@ -37,58 +37,6 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
-    "id": "601a20be44175a63",
-    "title": "Hedgehog mediated ordering in active and passive matter",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_28-12-267528.pdf",
-    "start_date": "2027-01-04",
-    "end_date": "2027-01-04",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-28T08:53:32Z"
-  },
-  {
-    "id": "a036df867e63a5dc",
-    "title": "Kodaikanal Winter School on Solar Physics from 04-09 Jan 2027 at KSO",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1156",
-    "start_date": "2027-01-04",
-    "end_date": "2027-01-09",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [
-      "solar-space"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T15:57:11Z"
-  },
-  {
-    "id": "63ce388558599e2f",
-    "title": "Neutrino forces and where to find them",
-    "source_name": "IACS Kolkata (Seminars)",
-    "source_tier": 2,
-    "url": "https://iacs.res.in/modules/seminar/images/fileupload_01-01-274794.pdf",
-    "start_date": "2027-01-04",
-    "end_date": "2027-01-04",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "Jadavpur, Kolkata",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2027-01-01T08:56:55Z"
-  },
-  {
     "id": "21fc1c72776fc6a4",
     "title": "Theory meeting experiments: particle astrophysics and cosmology",
     "source_name": "INSPIRE-HEP Conferences (Global)",
@@ -214,6 +162,24 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-17T07:49:27Z"
+  },
+  {
+    "id": "6764b3477482e011",
+    "title": "One-Day Symposium on Introductory Payload and Satellite Technology on 11 January, 2027. (New)",
+    "source_name": "ICSP Mukundapur",
+    "source_tier": 2,
+    "url": "https://csp.res.in/docs/Flyer_Sat_symposium.pdf",
+    "start_date": "2027-01-11",
+    "end_date": "2027-01-11",
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "kolkata_howrah",
+    "location_text": "Mukundapur, Kolkata",
+    "topics": [
+      "solar-space"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2027-01-01T21:03:02Z"
   },
   {
     "id": "3b0652282bdbfe52",
@@ -789,24 +755,6 @@
     "first_seen_utc": "2026-12-17T07:49:27Z"
   },
   {
-    "id": "772b05e9c9d0899c",
-    "title": "8th Indian Planetary Science Conference (IPSC-2027) from 27–30 Jan 2027 at PRL",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1175",
-    "start_date": "2027-01-27",
-    "end_date": "2027-01-30",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [
-      "solar-space"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T15:57:11Z"
-  },
-  {
     "id": "fd1d0bb9768bc47b",
     "title": "Lecture - Advanced General Relativity (Elective), PHYS 777",
     "source_name": "Perimeter Institute (Indico)",
@@ -1018,24 +966,6 @@
     "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
-    "id": "39508bd816414ba6",
-    "title": "Southern Regional Astronomy Meeting (RAM XII) from 4-6 Feb 2027 at University College, Trivandrum",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1164",
-    "start_date": "2027-02-04",
-    "end_date": "2027-02-06",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T15:57:11Z"
-  },
-  {
     "id": "ee88c7e25c39a6e4",
     "title": "Lecture - Quantum Field Theory II (Core), PHYS 603",
     "source_name": "Perimeter Institute (Indico)",
@@ -1106,40 +1036,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "b49f9d21a4a4820f",
-    "title": "5th IAGRG School on Gravitation and Cosmology from 8-19 Feb 2027 at IISER Kolkata",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1177",
-    "start_date": "2027-02-08",
-    "end_date": "2027-02-19",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "west_bengal",
-    "location_text": "India",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-05T12:33:29Z"
-  },
-  {
-    "id": "f8fb7f9964232e26",
-    "title": "AstroSat and XPoSat Workshop at Christ University from 8-12 Feb 2027",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1181",
-    "start_date": "2027-02-08",
-    "end_date": "2027-02-12",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T15:57:11Z"
   },
   {
     "id": "3af7eb12e05320bf",
@@ -1838,24 +1734,6 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
-    "id": "21f0db2c7a6c02f6",
-    "title": "Workshop on Applications of AI in Astrophysics and Cosmology from 29th Mar to 09 Apr 2027 at ICTS Bengaluru",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1192",
-    "start_date": "2027-04-09",
-    "end_date": "2027-04-09",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-25T08:10:22Z"
-  },
-  {
     "id": "b207b416d6921572",
     "title": "Apr 15-16, 2027 - 2nd Planetary Science Community Workshop 2027",
     "source_name": "planetaryworkshop.org · USRA / LPI Planetary Sciences (RSS)",
@@ -2230,22 +2108,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "8727cb0042da8a93",
-    "title": "7th National Conference on REcent Trends in the study of Compact Objects: Theory and Observation (RETCO-VII) from 10-12 June, 2027 at IIT Hyderabad",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1190",
-    "start_date": "2027-06-10",
-    "end_date": "2027-06-12",
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-25T08:10:22Z"
   },
   {
     "id": "79e6dfb5b052496c",
@@ -2992,40 +2854,6 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
-    "id": "c232c86be87865d9",
-    "title": "15th Aditya-L1 Support Cell Workshop Announcement - Revised dates",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1165",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [
-      "solar-space"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "077371fe871266fc",
-    "title": "ASI Annual Meetings",
-    "source_name": "ASI Meetings & Workshops",
-    "source_tier": 2,
-    "url": "http://astron-soc.in/annual_meetings",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "27b2d0e3886ea0f2",
     "title": "Advanced Detectors for Nuclear, High Energy and Astroparticle Physics",
     "source_name": "Bose Institute (CAPSS)",
@@ -3043,100 +2871,6 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "9e59ebd4bbcfde17",
-    "title": "BINA Seminar on 11th Dec at 2.30 PM (IST) titled - Uncovering the deep atmospheres and interiors of sub-Neptune exoplanets",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1183",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-11T06:50:49Z"
-  },
-  {
-    "id": "d7b3b33a9766690c",
-    "title": "Belgo-Indian Network for Astronomy and Astrophysics (BINA) seminar series",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1123",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "39b77002a2928814",
-    "title": "Call for abstracts: ASI Symposium 007 on Solar Eclipse Science",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1132",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [
-      "solar-space"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
-    "id": "5c193aa6fab416ba",
-    "title": "Chasing Dreams and Conquering Heights: My Adventure to Everest Base Camp",
-    "source_name": "RRI Bengaluru (Events)",
-    "source_tier": 2,
-    "url": "https://www.rri.res.in/events/chasing-dreams-and-conquering-heights-my-adventure-everest-base-camp",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "online",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "RRI, Bengaluru",
-    "topics": [
-      "high-energy-physics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-11T06:50:49Z"
-  },
-  {
-    "id": "b2174b2d8d2e0725",
-    "title": "Colloquium at the School of Astrophysics Date, Time & Venue: January 06, 2:45 PM, AK Basak Auditorium Speaker: Prof. Subir Sarkar , Universi",
-    "source_name": "Presidency University",
-    "source_tier": 2,
-    "url": "https://www.presiuniv.ac.in/web/event_details.php",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "College Street, Kolkata",
-    "topics": [
-      "astrophysics",
-      "computing-ml",
-      "gravitational-waves",
-      "high-energy-physics",
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-23T07:54:44Z"
   },
   {
     "id": "463deb638c4275d3",
@@ -3203,38 +2937,6 @@
     "mode": "offline",
     "region_bucket": "global",
     "location_text": "ICTP, Trieste (Public Events)",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-06T15:57:11Z"
-  },
-  {
-    "id": "a309c71b03731442",
-    "title": "Enigma of two-dimensional melting in disordered environments",
-    "source_name": "RRI Bengaluru (Events)",
-    "source_tier": 2,
-    "url": "https://www.rri.res.in/events/enigma-two-dimensional-melting-disordered-environments",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "kolkata_howrah",
-    "location_text": "RRI, Bengaluru",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-07T10:34:19Z"
-  },
-  {
-    "id": "403c0393408928aa",
-    "title": "General Body Meeting",
-    "source_name": "ASI Meetings & Workshops",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/general_body",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T15:57:11Z"
@@ -3325,24 +3027,6 @@
     "topics": [],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-06T17:19:59Z"
-  },
-  {
-    "id": "1df7927d1df09563",
-    "title": "New Online Seminar Series on Magnetism",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1142",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "online",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [
-      "quantum-condensed"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
   },
   {
     "id": "9a3c62ddf6ed3c6f",
@@ -3493,22 +3177,6 @@
     "first_seen_utc": "2026-12-06T17:19:59Z"
   },
   {
-    "id": "21bd1fe6d3fd40f2",
-    "title": "The ASI Symposium series",
-    "source_name": "ASI Meetings & Workshops",
-    "source_tier": 2,
-    "url": "https://astron-soc.in/symposia",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "a0e1b6ba62c00f7d",
     "title": "The Galaxy–IGM Ecosystem from Cosmic Dawn to Cosmic Noon: What do Multiscale Simulations Reveal?",
     "source_name": "RRI Bengaluru (Events)",
@@ -3546,24 +3214,6 @@
     "first_seen_utc": "2026-12-30T20:28:29Z"
   },
   {
-    "id": "39cd62e2cd13417a",
-    "title": "Three-Day Workshop on Simulating Relativistic Flows in Astrophysics",
-    "source_name": "ASI Announcements",
-    "source_tier": 2,
-    "url": "https://www.astron-soc.in/node/1146",
-    "start_date": null,
-    "end_date": null,
-    "registration_deadline": null,
-    "mode": "offline",
-    "region_bucket": "india_other",
-    "location_text": "India",
-    "topics": [
-      "astrophysics"
-    ],
-    "cost_hint": "unknown",
-    "first_seen_utc": "2026-12-04T15:51:56Z"
-  },
-  {
     "id": "1841e1a336165dea",
     "title": "Tracing Galaxy Assembly Across Cosmic Time: From Lyα Halos and Clumps to Black Holes and Discs",
     "source_name": "RRI Bengaluru (Events)",
@@ -3581,6 +3231,40 @@
     ],
     "cost_hint": "unknown",
     "first_seen_utc": "2026-12-17T07:49:27Z"
+  },
+  {
+    "id": "ef8f7493f4e5e91b",
+    "title": "Unravelling Accretion and Outflow Physics: Observational Insights and Future Perspectives",
+    "source_name": "RRI Bengaluru (Events)",
+    "source_tier": 2,
+    "url": "https://www.rri.res.in/events/unravelling-accretion-and-outflow-physics-observational-insights-and-future-perspectives",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "RRI, Bengaluru",
+    "topics": [],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2027-01-01T21:03:02Z"
+  },
+  {
+    "id": "b304d61dc70a3680",
+    "title": "Unseen and Unusual: Study and characterisation of galaxies near and far",
+    "source_name": "RRI Bengaluru (Events)",
+    "source_tier": 2,
+    "url": "https://www.rri.res.in/events/unseen-and-unusual-study-and-characterisation-galaxies-near-and-far",
+    "start_date": null,
+    "end_date": null,
+    "registration_deadline": null,
+    "mode": "offline",
+    "region_bucket": "india_other",
+    "location_text": "RRI, Bengaluru",
+    "topics": [
+      "astrophysics"
+    ],
+    "cost_hint": "unknown",
+    "first_seen_utc": "2027-01-01T21:03:02Z"
   },
   {
     "id": "d25eb1028ab2e04d",
